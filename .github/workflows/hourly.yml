@@ -20,12 +20,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-node@v5
         with:
-          python-version: '3.13'
-          cache: pip
-          cache-dependency-path: collector/requirements.txt
-      - run: pip install --quiet -r collector/requirements.txt
+          node-version: 22
+          cache: npm
+          cache-dependency-path: collector/package-lock.json
+      - run: npm ci --omit=dev
+        working-directory: collector
 
       # The stories live on their own branch. Commits here can then never get in the way
       # of the newsroom, which pushes feed.json to main.
@@ -43,7 +44,7 @@ jobs:
           fi
 
       - name: Collect the stories
-        run: python collector/collect.py out/hourly.json
+        run: node collector/cli.js out/hourly.json
 
       - name: Publish
         working-directory: out

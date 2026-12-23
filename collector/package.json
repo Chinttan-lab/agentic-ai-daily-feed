@@ -1,0 +1,20 @@
+{
+  "name": "agentic-ai-daily-collector",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "collect": "node cli.js",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "entities": "^9.0.0",
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
