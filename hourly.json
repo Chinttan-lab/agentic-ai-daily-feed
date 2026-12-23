@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T20:05:08+00:00",
+  "updated_at": "2026-12-23T21:07:07+00:00",
   "edition": "hourly",
-  "total_stories": 40,
+  "total_stories": 41,
   "stories": [
     {
       "id": "e6b031edacd4",
@@ -294,7 +294,7 @@
     {
       "id": "f4ae65540302",
       "headline": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "why_it_matters": "",
       "category": "Enterprise",
       "source_name": "Google",
@@ -362,6 +362,18 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-21T05:44:00+00:00"
+    },
+    {
+      "id": "3bd54d9379ab",
+      "headline": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+      "summary": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyber defence applications. Nadella, who also chairs Microsoft’s board, echoed concerns other industry leaders have voiced about the increasingly low barrier to […]",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/science-technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-21T03:00:22+00:00"
     },
     {
       "id": "6533b85e72a4",
