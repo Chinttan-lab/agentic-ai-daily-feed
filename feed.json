@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-22T21:29:47+00:00",
-  "edition": "evening_wrap",
-  "total_stories": 5,
+  "updated_at": "2026-12-23T08:46:19+00:00",
+  "edition": "morning_brief",
+  "total_stories": 10,
   "stories": [
+    {
+      "id": "c05100c725de",
+      "headline": "Google releases Gemini Helium and Titanium, a cybersecurity model for approved partners",
+      "summary": "Google shipped two models last week. Gemini Helium combines intelligence with speed and efficiency for high-volume workloads. Gemini Titanium is a frontier cybersecurity model available only to approved partners through Fairwind Beacon. Google says paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen and Neon began rolling out, and that Gemini app usage has reached all-time highs.",
+      "why_it_matters": "Teams running high-volume workloads have a new Google option to evaluate for speed and efficiency. Security teams may want to check whether they can qualify for partner access to Titanium.",
+      "category": "Models",
+      "source_name": "blog.google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
+      "edition": "morning_brief",
+      "published_at": "2026-12-23T08:46:19+00:00"
+    },
+    {
+      "id": "3ee7f1651226",
+      "headline": "Mistral adds $74.99 monthly Vibe Max plan with five times Pro usage",
+      "summary": "Mistral's pricing page lists a new Max plan for Vibe at $74.99 a month. It offers five times the usage of Pro, faster responses and priority access at peak times. Pro costs $14.99 a month and Team costs $24.99 per user a month. All three paid plans include Mistral 5 Flash and Nano, the company's newest models.",
+      "why_it_matters": "Heavy users of coding agents now have a higher-capacity tier to compare against rival subscription plans. Budget owners can weigh per-seat cost against usage limits for all-day coding work.",
+      "category": "Enterprise",
+      "source_name": "mistral.ai",
+      "source_url": "https://mistral.ai/pricing/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
+      "edition": "morning_brief",
+      "published_at": "2026-12-23T08:46:19+00:00"
+    },
+    {
+      "id": "bcb138e27759",
+      "headline": "OpenAI now requires approved safety cases for every research job involving inference",
+      "summary": "OpenAI says every research job involving inference must now be covered by an approved safety case before it can run, and a central system called Control Room enforces this automatically. Each case addresses model alignment, containment of the workload perimeter, and monitoring for undesired behavior. OpenAI also published a redacted safety case for a recent frontier training run and said the rollout slowed research.",
+      "why_it_matters": "The structure shows how a leading lab gates experimental workloads and is a reference for enterprises building review processes for agent deployments. OpenAI also says the process cost research speed, a trade-off that teams adopting similar controls should expect.",
+      "category": "Security",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
+      "edition": "morning_brief",
+      "published_at": "2026-12-23T08:46:19+00:00"
+    },
+    {
+      "id": "4a827bcadd8a",
+      "headline": "Cloudflare quietly removes its claim that customer data is never used for LLM training",
+      "summary": "Cloudflare's Responsible AI page previously said the company does not train large language models itself, so customers never need to worry their data is used for that. An archived snapshot from December 15 shows the sentence was removed. Commenters note Cloudflare released its own models in October and want clarity on how customer data is used.",
+      "why_it_matters": "Customers relying on that statement for data-handling assurances should check the contract terms for data processing, AI gateway and inference services rather than marketing pages. Vendors that change such language without explanation create compliance questions.",
+      "category": "Security",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51016411",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
+      "edition": "morning_brief",
+      "published_at": "2026-12-23T08:46:19+00:00"
+    },
+    {
+      "id": "67626c11204e",
+      "headline": "Liquid AI releases DFlash2 drafters to speed up LFM3 decoding on edge devices",
+      "summary": "Liquid AI released two speculative-decoding draft models, LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, tuned for 4-bit LFM3 on laptops and phones. Each drafter has 338.8M parameters and drafts 15 tokens in one pass. The target model verifies a tree of candidates, so output matches the target model alone while decoding runs faster.",
+      "why_it_matters": "Teams running small models on laptops and phones can get faster decoding without any change in output quality. That lowers the latency barrier for on-device agents.",
+      "category": "Open Source",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
+      "edition": "morning_brief",
+      "published_at": "2026-12-23T08:46:19+00:00"
+    },
     {
       "id": "679a6df9f788",
       "headline": "Claude Opus 5.6 requires data retention by default and drops schema guarantees",
