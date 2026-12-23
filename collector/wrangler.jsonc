@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agentic-ai-daily-news",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "triggers": { "crons": ["*/2 * * * *"] },
+  // Cloudflare creates this store on the first deploy, so it needs no id here.
+  "kv_namespaces": [{ "binding": "NEWS" }],
+  "observability": { "enabled": true }
+}

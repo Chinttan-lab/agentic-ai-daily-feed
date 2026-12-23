@@ -13,9 +13,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-node@v5
         with:
-          python-version: '3.13'
-      - run: pip install --quiet -r collector/requirements.txt
+          node-version: 22
+          cache: npm
+          cache-dependency-path: collector/package-lock.json
+      - run: npm ci
+        working-directory: collector
       # The tests use made-up feeds and never contact a publisher.
-      - run: python -m unittest discover -s collector -v
+      - run: npm test
+        working-directory: collector
+      - run: npx wrangler deploy --dry-run
+        working-directory: collector
