@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-23T21:07:07+00:00",
+  "updated_at": "2026-12-23T23:06:57+00:00",
   "edition": "hourly",
-  "total_stories": 41,
+  "total_stories": 42,
   "stories": [
+    {
+      "id": "d725068dc772",
+      "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-23T22:19:38+00:00"
+    },
     {
       "id": "e6b031edacd4",
       "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "why_it_matters": "",
       "category": "Agents",
       "source_name": "TechCrunch",
