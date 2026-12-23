@@ -8,5 +8,7 @@
   "triggers": { "crons": ["*/2 * * * *"] },
   // Cloudflare creates this store on the first deploy, so it needs no id here.
   "kv_namespaces": [{ "binding": "NEWS" }],
-  "observability": { "enabled": true }
+  // Keeps warnings about feeds, but no record of each request, because that would hold
+  // readers' details. The privacy policy says we keep none.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } }
 }
