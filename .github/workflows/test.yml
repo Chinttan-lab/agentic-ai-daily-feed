@@ -1,0 +1,21 @@
+name: Test
+
+on:
+  pull_request:
+    paths: [collector/**, .github/workflows/**]
+
+permissions:
+  contents: read
+
+jobs:
+  collector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: pip install --quiet -r collector/requirements.txt
+      # The tests use made-up feeds and never contact a publisher.
+      - run: python -m unittest discover -s collector -v
