@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T06:25:51+00:00",
+  "updated_at": "2026-12-24T14:11:35+00:00",
   "edition": "hourly",
-  "total_stories": 38,
+  "total_stories": 37,
   "stories": [
     {
       "id": "2a7763a2f0e8",
@@ -410,18 +410,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-21T14:34:10+00:00"
-    },
-    {
-      "id": "9935b53850ac",
-      "headline": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/voyager",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T14:00:00+00:00"
     },
     {
       "id": "0089c32502ed",
