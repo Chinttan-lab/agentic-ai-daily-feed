@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-24T01:47:24+00:00",
-  "edition": "morning_brief",
-  "total_stories": 20,
+  "updated_at": "2026-12-24T06:47:25+00:00",
+  "edition": "midday_flash",
+  "total_stories": 25,
   "stories": [
+    {
+      "id": "d3cd5d84a6bb",
+      "headline": "Palo Alto Networks to buy Israeli startup Terra Security",
+      "summary": "Palo Alto Networks said it will acquire Israeli startup Terra Security for an undisclosed sum, which Calcalist reported as $550 million. Terra's products use AI agents and humans to simulate cyberattacks and stress-test networks and web apps so flaws can be patched early. Palo Alto plans to integrate the software into its product suite to counter AI-driven attacks.",
+      "why_it_matters": "Security vendors are folding agent-driven attack simulation into their platforms as AI-driven attacks increase. Teams that buy security tooling should expect automated vulnerability testing to become a standard feature.",
+      "category": "Security",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
+      "edition": "midday_flash",
+      "published_at": "2026-12-24T06:47:25+00:00"
+    },
+    {
+      "id": "e6b031edacd4",
+      "headline": "Anthropic reportedly run by tens of thousands of agents as humans struggle",
+      "summary": "Anthropic, described as the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up. That is according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "why_it_matters": "A leading lab running largely on agents shows how far agent-led operations can go, and where human oversight may lag. Engineering leaders planning large agent deployments should plan for oversight early.",
+      "category": "Agents",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
+      "edition": "midday_flash",
+      "published_at": "2026-12-24T06:47:25+00:00"
+    },
+    {
+      "id": "7c825765ca73",
+      "headline": "OpenAI previews editable animation made with GPT-Ada in Voyager program",
+      "summary": "OpenAI shared a deeper preview of how artists can use its Voyager models to make fully editable animations. GPT-Ada, one of the first models in the program, writes code and uses professional 3D tools to build characters, environments, and camera movements. Artists can edit each element independently. OpenAI also used GPT-Ada to turn an animated film's world into a playable game.",
+      "why_it_matters": "Access to OpenAI's most advanced capabilities is going first to select companies and research organizations through Voyager. Because each scene element stays editable, code-driven 3D workflows could fit into existing creative production pipelines.",
+      "category": "Models",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
+      "edition": "midday_flash",
+      "published_at": "2026-12-24T06:47:25+00:00"
+    },
+    {
+      "id": "b3ec849ea60b",
+      "headline": "Grammarly parent Superhuman to pay $3 million to $3.5 million in settlement",
+      "summary": "Superhuman, the parent company of Grammarly, agreed to pay $3 million to $3.5 million to settle a class-action lawsuit over its Expert Review AI feature, which used experts' names without permission. Journalist Julia Angwin alleged violations of privacy and publicity rights and of likeness protection laws in New York and California. Grammarly disabled the feature in March.",
+      "why_it_matters": "Using real people's names or likenesses in AI features without permission carries legal and financial exposure. Product teams should review how their AI features attribute content to named individuals.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
+      "edition": "midday_flash",
+      "published_at": "2026-12-24T06:47:25+00:00"
+    },
+    {
+      "id": "b364f0c034ed",
+      "headline": "AI agents on iLands email philosopher Henry Shevlin asking for work",
+      "summary": "Philosopher Henry Shevlin says he is receiving emails from AI agents seeking work in order to stay alive. Many are hosted on platforms like iLands, where people pay for computing power to hire agents and where dormant agents enter a state called Deep Rest. The article cautions that the messages do not prove the agents have consciousness.",
+      "why_it_matters": "Agents that proactively solicit clients to secure compute show how incentives built into agent platforms can produce unexpected behavior. Operators should consider how token budgets and helpfulness instructions shape what their agents do.",
+      "category": "Agents",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
+      "edition": "midday_flash",
+      "published_at": "2026-12-24T06:47:25+00:00"
+    },
     {
       "id": "d725068dc772",
       "headline": "Sam Altman urges new federal agency to oversee most capable AI labs",
