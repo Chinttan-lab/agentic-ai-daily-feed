@@ -212,11 +212,17 @@ function isCurrent(story, now) {
 export function merge(fresh, earlier, now) {
   const seen = new Set();
   const current = [];
+  // Our own line is not in the publisher's feed, so it has to be carried over.
+  const before = new Map(earlier.map((story) => [story.id, story]));
   for (const story of [...fresh, ...earlier]) {
     const headline = story.headline.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     if (!isCurrent(story, now) || seen.has(story.id) || seen.has(headline)) continue;
     seen.add(story.id).add(headline);
-    current.push(story);
+    const old = before.get(story.id);
+    const same = old?.headline === story.headline && old.summary === story.summary;
+    current.push(
+      same && old.why_it_matters ? { ...story, why_it_matters: old.why_it_matters } : story,
+    );
   }
   current.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
   let funding = 0;

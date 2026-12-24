@@ -19,6 +19,16 @@ If a feed fails, the others still update. The watcher asks each publisher only f
 
 The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
+### Why it matters
+
+Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for one, from the headline and summary alone. The line goes in `why_it_matters`, apart from the publisher's words, which stay unchanged. The app must show it as ours and AI-written: TechCrunch's terms allow only its own feed content, unmodified.
+
+- A line is thrown away if it has a number the story does not, or the wrong length or format. After three such answers the story goes without.
+- If the Claude API fails, stories still publish at once, and the next check tries again. `/status` shows the error.
+- It needs the `ANTHROPIC_API_KEY` secret in this repository's Actions settings. The estimate is under $1 a month at 40 stories a day. Set a monthly limit in the Claude Console.
+- The GitHub backup writes no lines.
+- To read sample lines before a change goes live: `ANTHROPIC_API_KEY=... node try-why.js`.
+
 The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is free.
 
 ### Sources left out, as of 2026-12-24
