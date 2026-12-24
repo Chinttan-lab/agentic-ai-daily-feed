@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it, mock } from 'node:test';
 import { FEEDS, merge } from './collect.js';
-import { addWhy, check, MAX_PER_CHECK, MAX_TRIES } from './why.js';
+import { addWhy, MAX_PER_CHECK, MAX_TRIES, problem } from './why.js';
 import worker from './worker.js';
 
 const LINE = 'Teams that depend on one vendor may want to test how well their agents move to another.';
@@ -36,9 +36,9 @@ describe('checking a line', () => {
     ['drops markdown', `**${LINE}**.`, false],
     ['drops a cut-off sentence', LINE.slice(0, 60), false],
     ['drops a very long line', LINE.repeat(5), false],
-    ['drops an empty line', ' ', false],
+    ['drops an empty line', '', false],
   ]) {
-    it(name, () => assert.equal(check(line, story()), ok ? line : ''));
+    it(name, () => assert.equal(problem(line, story()) === '', ok));
   }
 });
 
@@ -70,6 +70,14 @@ describe('writing lines', () => {
     for (let n = 0; n < MAX_TRIES + 2; n += 1) ({ tries } = await addWhy([story()], tries, 'key'));
     assert.deepEqual(tries, { a: MAX_TRIES });
     assert.equal(requests.mock.callCount(), MAX_TRIES);
+  });
+
+  it('says what was wrong and asks once more', async () => {
+    const answers = ['It is worth $99M, which changes how small agent teams raise money.', LINE];
+    const requests = claude(() => reply(answers.shift()));
+    assert.equal((await addWhy([story()], {}, 'key')).stories[0].why_it_matters, LINE);
+    const { messages } = JSON.parse(requests.mock.calls[1].arguments[1].body);
+    assert.match(messages.at(-1).content, /has the number 99/);
   });
 
   it('does not count a failed request', async () => {

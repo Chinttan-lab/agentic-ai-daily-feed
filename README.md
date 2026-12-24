@@ -23,9 +23,9 @@ The collector reads feeds only, never article pages. The headline and summary ar
 
 Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for one, from the headline and summary alone. The line goes in `why_it_matters`, apart from the publisher's words, which stay unchanged. The app must show it as ours and AI-written: TechCrunch's terms allow only its own feed content, unmodified.
 
-- A line is thrown away if it has a number the story does not, or the wrong length or format. After three such answers the story goes without.
+- A line is thrown away if it has a number the story does not, or the wrong length or format. The model is told why and asked once more, over up to three checks. Then the story goes without.
 - If the Claude API fails, stories still publish at once, and the next check tries again. `/status` shows the error.
-- It needs the `ANTHROPIC_API_KEY` secret in this repository's Actions settings. The estimate is under $1 a month at 40 stories a day. Set a monthly limit in the Claude Console.
+- It needs the `ANTHROPIC_API_KEY` secret in this repository's Actions settings. There is no daily limit, so every story gets a line. The estimate is under $1 a month at 40 stories a day. Set a monthly limit in the Claude Console.
 - The GitHub backup writes no lines.
 - To read sample lines before a change goes live: `ANTHROPIC_API_KEY=... node try-why.js`.
 

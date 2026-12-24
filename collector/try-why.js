@@ -1,14 +1,27 @@
-// Prints lines for the newest live stories, to read before a change to why.js goes live:
+// Writes lines for every live story, to read before a change to why.js goes live:
 //   ANTHROPIC_API_KEY=... node try-why.js
 
-import { addWhy, MAX_PER_CHECK } from './why.js';
+import { addWhy, MAX_TRIES } from './why.js';
 
 const LIVE = 'https://agentic-ai-daily-news.agenticaidaily.workers.dev/hourly.json';
-const { stories } = await (await fetch(LIVE)).json();
-const newest = stories.slice(0, MAX_PER_CHECK).map((story) => ({ ...story, why_it_matters: '' }));
-const result = await addWhy(newest, {}, process.env.ANTHROPIC_API_KEY);
-for (const { headline, summary, why_it_matters } of result.stories) {
-  console.log(`\n${headline}\n  ${summary}\n  WHY: ${why_it_matters || '(none)'}`);
+let { stories } = await (await fetch(LIVE)).json();
+stories = stories.map((story) => ({ ...story, why_it_matters: '' }));
+const missing = () => stories.filter((story) => !story.why_it_matters).length;
+
+let tries = {};
+let error = null;
+const total = { input: 0, output: 0 };
+// Each round is one check by the watcher. The last ones only retry.
+for (let round = 0; round < 5 + MAX_TRIES && missing() && !error; round += 1) {
+  let usage;
+  ({ stories, tries, usage, error } = await addWhy(stories, tries, process.env.ANTHROPIC_API_KEY));
+  total.input += usage.input;
+  total.output += usage.output;
+  console.log(`Check ${round + 1}: ${missing()} left`);
 }
-console.log(`\n${result.written} of ${newest.length} written. Error: ${result.error ?? 'none'}`);
-if (result.error) process.exitCode = 1;
+for (const { headline, why_it_matters } of stories) {
+  console.log(`\n${headline}\n  WHY: ${why_it_matters || '(none)'}`);
+}
+console.log(`\n${stories.length} stories, ${missing()} without a line. Error: ${error ?? 'none'}`);
+console.log(`Tokens: ${total.input} in, ${total.output} out`);
+if (error) process.exitCode = 1;
