@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-24T14:11:35+00:00",
+  "updated_at": "2026-12-24T20:03:10+00:00",
   "edition": "hourly",
-  "total_stories": 37,
+  "total_stories": 35,
   "stories": [
+    {
+      "id": "f04b1baec72b",
+      "headline": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "id": "a185b8617d74",
+      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T15:00:00+00:00"
+    },
     {
       "id": "2a7763a2f0e8",
       "headline": "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds",
@@ -196,6 +220,25 @@
       "published_at": "2026-12-22T15:45:15+00:00"
     },
     {
+      "id": "e1e9289ade3d",
+      "headline": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+      "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-22T15:39:21+00:00",
+      "deal": {
+        "amount": "€2.6M",
+        "amount_note": "",
+        "round": "Pre-seed",
+        "lead": "LAUNCHub Ventures and Day One Capital",
+        "valuation": ""
+      }
+    },
+    {
       "id": "47faceabab2e",
       "headline": "Are we in the middle of the next crypto war?",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
@@ -256,6 +299,49 @@
       "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
+      "id": "5cb498a07628",
+      "headline": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+      "summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications. The round was led by Union Square Ventures (USV), Accel and […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-22T10:29:33+00:00",
+      "deal": {
+        "amount": "€23M",
+        "amount_note": "",
+        "round": "Seed",
+        "lead": "Union Square Ventures (USV) and others",
+        "valuation": ""
+      }
+    },
+    {
+      "id": "22eac318a94d",
+      "headline": "Quantum Systems raises Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+      "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-22T08:51:12+00:00"
+    },
+    {
+      "id": "ed7132372d4f",
+      "headline": "Wolters Kluwer acquires Rotterdam legal AI startup Zeno for up to €30M",
+      "summary": "Wolters Kluwer Legal & Regulatory has completed its purchase of Rotterdam legal AI startup Zeno for up to €30 million, with €20 million upfront and the balance deferred against performance targets.",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "Silicon Canals",
+      "source_url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-22T02:15:06+00:00"
+    },
+    {
       "id": "f0d10c283149",
       "headline": "Opening an OpenAI Office in Canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
@@ -304,112 +390,23 @@
       "published_at": "2026-12-21T20:14:47+00:00"
     },
     {
-      "id": "185177abc14d",
-      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
+      "id": "c5370798a0f3",
+      "headline": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […]",
       "why_it_matters": "",
-      "category": "Models",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
       "beehiiv_url": null,
       "edition": "hourly",
-      "published_at": "2026-12-21T19:30:00+00:00"
-    },
-    {
-      "id": "573baa22f4c7",
-      "headline": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T18:13:37+00:00"
-    },
-    {
-      "id": "0160cfa9012b",
-      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T18:05:35+00:00"
-    },
-    {
-      "id": "b2c1c3eca715",
-      "headline": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T17:42:29+00:00"
-    },
-    {
-      "id": "03c0ca85acbc",
-      "headline": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "why_it_matters": "",
-      "category": "Open Source",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T17:00:00+00:00"
-    },
-    {
-      "id": "817078e406db",
-      "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T16:42:11+00:00"
-    },
-    {
-      "id": "f4ae65540302",
-      "headline": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "id": "d0d62d9c79f1",
-      "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T14:52:36+00:00"
-    },
-    {
-      "id": "cc28d28f0738",
-      "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T14:34:10+00:00"
+      "published_at": "2026-12-21T10:27:15+00:00",
+      "deal": {
+        "amount": "€21M",
+        "amount_note": "",
+        "round": "Seed",
+        "lead": "Plural and Relentless",
+        "valuation": ""
+      }
     },
     {
       "id": "0089c32502ed",
@@ -421,7 +418,14 @@
       "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "beehiiv_url": null,
       "edition": "hourly",
-      "published_at": "2026-12-16T19:13:34+00:00"
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "deal": {
+        "amount": "$1B",
+        "amount_note": "",
+        "round": "",
+        "lead": "",
+        "valuation": "$20B"
+      }
     },
     {
       "id": "c29167878524",
