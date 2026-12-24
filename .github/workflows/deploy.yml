@@ -38,5 +38,16 @@ jobs:
       - run: npm test
         working-directory: collector
       - if: steps.secrets.outputs.ready
-        run: npm run deploy
         working-directory: collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then
+            secrets="$RUNNER_TEMP/secrets.json"
+            jq -n '{ANTHROPIC_API_KEY: env.ANTHROPIC_API_KEY}' > "$secrets"
+            npm run deploy -- --secrets-file "$secrets"
+            rm "$secrets"
+          else
+            echo "::warning::ANTHROPIC_API_KEY is not saved yet, so new stories get no Why it matters line"
+            npm run deploy
+          fi

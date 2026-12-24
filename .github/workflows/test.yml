@@ -25,3 +25,8 @@ jobs:
         working-directory: collector
       - run: npx wrangler deploy --dry-run
         working-directory: collector
+      # Shows sample "Why it matters" lines to read before merging. It costs well under a cent.
+      - run: if [ -n "$ANTHROPIC_API_KEY" ]; then node try-why.js; else echo "No key saved yet"; fi
+        working-directory: collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

@@ -19,6 +19,16 @@ If a feed fails, the others still update. The watcher asks each publisher only f
 
 The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
+### Why it matters
+
+Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for one, from the headline and summary alone. The line goes in `why_it_matters`, apart from the publisher's words, which stay unchanged. The app must show it as ours and AI-written: TechCrunch's terms allow only its own feed content, unmodified.
+
+- A line is thrown away if it has a number the story does not, or the wrong length or format. The model is told why and asked once more, over up to three checks. Then the story goes without.
+- If the Claude API fails, stories still publish at once, and the next check tries again. `/status` shows the error.
+- It needs the `ANTHROPIC_API_KEY` secret in this repository's Actions settings. There is no daily limit. On 2026-12-24 it wrote lines for all 44 live stories for about half a US cent, so 40 stories a day cost well under $1 a month. Set a monthly limit in the Claude Console.
+- The GitHub backup writes no lines.
+- To read sample lines before a change goes live: `ANTHROPIC_API_KEY=... node try-why.js`.
+
 ### Funding deals
 
 `deal.js` reads the round out of a funding story's headline and summary, for the app's funding cards, and puts it in a `deal` field: `amount`, `amount_note` ("Over", "Nearly", "About", "Up to"), `round`, `lead` and `valuation`. The last three are empty when the text does not say.
