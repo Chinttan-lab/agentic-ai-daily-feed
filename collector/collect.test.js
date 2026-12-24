@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it, mock } from 'node:test';
-import { categorize, collect, FEEDS, MAX_STORIES, merge, parseFeed } from './collect.js';
+import { categorize, collect, FEEDS, MAX_FUNDING, MAX_STORIES, merge, parseFeed } from './collect.js';
 import worker from './worker.js';
 
 const NOW = Date.UTC(2026, 11, 23, 20);
@@ -75,6 +75,26 @@ describe('reading a feed', () => {
     assert.deepEqual(stories, []);
   });
 
+  it('leaves out the line WordPress adds to a summary', () => {
+    const footer =
+      '&lt;p&gt;The post &lt;a href="https://example.com/a"&gt;A model ships&lt;/a&gt; appeared ' +
+      'first on &lt;a href="https://example.com"&gt;Example&lt;/a&gt;.&lt;/p&gt;';
+    const [result] = read([item({ summary: `&lt;p&gt;It is faster. […]&lt;/p&gt; ${footer}` })]);
+    assert.equal(result.summary, 'It is faster. […]');
+  });
+
+  it('drops sponsored posts, and files a funding feed under Funding', () => {
+    const stories = parseFeed(
+      { source: 'Example', aiOnly: true, category: 'Funding' },
+      rss(
+        item({ title: 'Catalonia backs an AI lab with €4.5 million' }),
+        item({ title: 'Come to our AI summit (Sponsored)' }),
+      ),
+      NOW,
+    );
+    assert.deepEqual(stories.map(({ category }) => category), ['Funding']);
+  });
+
   it('filters general feeds to AI', () => {
     const stories = read(
       [
@@ -121,6 +141,14 @@ describe('merging', () => {
   it('keeps funding longer', () => {
     const old = [story(1, 'Models', 240), story(2, 'Funding', 240), story(3, 'Funding', 528)];
     assert.deepEqual(ids(merge([], old, NOW)), ['2']);
+  });
+
+  it('leaves room for other topics', () => {
+    const rounds = Array.from({ length: MAX_FUNDING + 5 }, (_, n) => story(n, 'Funding', n));
+    const merged = merge(rounds, [story('m', 'Models', 70)], NOW);
+    assert.equal(merged.length, MAX_FUNDING + 1);
+    assert.equal(merged.at(-1).id, 'm');
+    assert.equal(merged.at(-2).id, String(MAX_FUNDING - 1));
   });
 
   it('drops other stories first when the list is full', () => {

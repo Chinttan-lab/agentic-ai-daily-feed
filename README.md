@@ -17,11 +17,11 @@ Public files for the Agentic AI Daily app.
 
 If a feed fails, the others still update. The watcher asks each publisher only for what changed since its last check.
 
-The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21.
+The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
 The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is free.
 
-### Sources left out, as of 2026-12-23
+### Sources left out, as of 2026-12-24
 
 | Source | Why |
 | --- | --- |
@@ -30,6 +30,9 @@ The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is
 | Bloomberg, Financial Times | Paywalled. Bloomberg's site also refuses automated readers |
 | Reuters | No official public feed found. Its terms (read in a 2021 copy) bar commercial use without written consent |
 | ET Entrepreneur | Its site refuses automated readers |
+| [AI Insider](https://theaiinsider.tech/terms-and-conditions/), [FinSMEs](https://www.finsmes.com/terms-conditions), [Tech Funding News](https://techfundingnews.com/terms-of-use/), [GeekWire](https://www.geekwire.com/termsofuse/), [Entrackr](https://entrackr.com/page/terms-of-use), [Inc42](https://inc42.com/terms-and-conditions/), [YourStory](https://yourstory.com/terms-and-conditions), [BetaKit](https://betakit.com/terms-of-use.md) | Funding news, but their terms bar automated reading, commercial reuse or both without written consent |
+| [Pulse 2.0](https://pulse2.com/terms-of-service/), [AlleyWatch](https://www.alleywatch.com/terms-and-conditions/), [VC News Daily](https://vcnewsdaily.com/terms.php), [The SaaS News](https://www.thesaasnews.com/terms-conditions/), [Startup Daily](https://www.startupdaily.net/terms-conditions/), [DealStreetAsia](https://www.dealstreetasia.com/rss-feeds/) | Funding news, but reuse or commercial use needs their permission |
+| GlobeNewswire | Its financing feed is mostly mining and drug companies: none of its 20 releases on 2026-12-21 was about AI |
 | VentureBeat | Has a feed, but its terms could not be read yet |
 | X | [Paid API](https://docs.x.com/x-api/getting-started/pricing), $0.005 for each post read |
 | Google News | [Terms](https://www.google.com/intl/en_us/terms_google_news.html) allow personal use only |
@@ -39,6 +42,10 @@ The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is
 [TechCrunch's feed terms](https://techcrunch.com/rss-terms-of-use) allow news readers, on condition that the text is unchanged, credited and linked, and that no advertising is put in the feed. Do not rewrite its text.
 
 The Tribune [offers its feeds publicly](https://www.tribuneindia.com/rss-feeds) and states no terms for them there or in its [terms page](https://www.tribuneindia.com/terms-and-condition). Its paid articles are skipped.
+
+[Silicon Canals' terms](https://siliconcanals.com/terms-conditions/) allow credited excerpts and links, and it offers its feed publicly. EU-Startups offers its feed in its site footer. No terms for it were found, and the site says "All rights reserved", so remove it if they ask.
+
+None of the sources' terms that were read allow their photos to be shown, so the collector ignores images. Google's [press page](https://www.blog.google/press/) allows only the images on that page.
 
 Before adding a source, read its terms.
 

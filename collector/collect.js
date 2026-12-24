@@ -13,7 +13,8 @@ import { XMLParser } from 'fast-xml-parser';
 const COMMUNITY = 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/';
 const TRIBUNE = 'https://publish.tribuneindia.com/newscategory/';
 
-// aiOnly keeps only stories about AI. A story in two feeds is kept from the first one listed.
+// aiOnly keeps only stories about AI. category files every story in a feed under one topic,
+// for feeds that hold nothing else. A story in two feeds is kept from the first one listed.
 export const FEEDS = [
   { source: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
   // These three publish no feed. The community feeds link to their own sites.
@@ -25,9 +26,16 @@ export const FEEDS = [
   { source: 'Mistral AI', url: 'https://mistral.ai/news/rss' },
   { source: 'NVIDIA', url: 'https://blogs.nvidia.com/feed/', aiOnly: true },
   { source: 'TechCrunch', url: 'https://techcrunch.com/category/artificial-intelligence/feed/' },
-  // These two bring the funding rounds.
+  // These four bring the funding rounds. Silicon Canals covers other tech news too.
   { source: 'TechCrunch', url: 'https://techcrunch.com/category/venture/feed/', aiOnly: true },
   { source: 'TechCrunch', url: 'https://techcrunch.com/tag/fundraising/feed/', aiOnly: true },
+  {
+    source: 'EU-Startups',
+    url: 'https://www.eu-startups.com/category/fundin/feed/',
+    aiOnly: true,
+    category: 'Funding',
+  },
+  { source: 'Silicon Canals', url: 'https://siliconcanals.com/feed/', aiOnly: true },
   { source: 'The Rundown AI', url: 'https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml' },
   { source: 'AI Weekly', url: 'https://aiweekly.co/feed' },
   { source: 'The Tribune', url: `${TRIBUNE}science-technology/feed/`, aiOnly: true },
@@ -37,6 +45,9 @@ export const FEEDS = [
 // Customer stories and paid articles are advertising rather than news.
 const SKIP_LINK =
   /\/customer-stories\/|\/customers\/|\/advertorial[-\w]*\/|\/brand-connect\/|\/impact-feature\//i;
+const SPONSORED = /[([]sponsored[)\]]/i;
+// WordPress adds this line to the end of a summary. It repeats the headline and the credit.
+const FEED_FOOTER = /\s*The post .+ appeared first on .+$/;
 
 const HOUR = 60 * 60 * 1000;
 const KEEP_DAYS = 3;
@@ -44,6 +55,8 @@ const KEEP_DAYS = 3;
 // wants news to be under 30 days old.
 const KEEP_FUNDING_DAYS = 21;
 export const MAX_STORIES = 80;
+// Leaves room for the other topics, because funding stories stay so much longer.
+export const MAX_FUNDING = 30;
 const MAX_SUMMARY = 600;
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; NewsFeedReader/1.0)';
@@ -128,15 +141,16 @@ function entryLink(entry) {
 }
 
 /** One feed entry as an app story, or null if it should not be shown. */
-function readEntry({ source, aiOnly }, entry, now) {
+function readEntry({ source, aiOnly, category }, entry, now) {
   const link = entryLink(entry);
   const title = plain(xmlText(entry.title));
   const date = entry.pubDate ?? entry.published ?? entry['dc:date'] ?? entry.updated;
   const published = Date.parse(xmlText(date).trim());
   if (!title || Number.isNaN(published)) return null;
   if (!/^https?:\/\//i.test(link) || !URL.canParse(link) || SKIP_LINK.test(link)) return null;
+  if (SPONSORED.test(title)) return null;
 
-  let summary = plain(xmlText(entry.description ?? entry.summary));
+  let summary = plain(xmlText(entry.description ?? entry.summary)).replace(FEED_FOOTER, '');
   // Some feeds repeat the headline here, and some put in the whole article. Neither is a
   // summary, and cutting an article short would change the publisher's words.
   if (summary === title || summary.length > MAX_SUMMARY) summary = '';
@@ -148,7 +162,7 @@ function readEntry({ source, aiOnly }, entry, now) {
     headline: title,
     summary,
     why_it_matters: '',
-    category: categorize(title, summary, tags),
+    category: category ?? categorize(title, summary, tags),
     source_name: source,
     source_url: link,
     beehiiv_url: null,
@@ -197,14 +211,18 @@ function isCurrent(story, now) {
 /** Newest first, one per address and headline. Fresh copies replace earlier ones. */
 export function merge(fresh, earlier, now) {
   const seen = new Set();
-  const kept = [];
+  const current = [];
   for (const story of [...fresh, ...earlier]) {
     const headline = story.headline.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     if (!isCurrent(story, now) || seen.has(story.id) || seen.has(headline)) continue;
     seen.add(story.id).add(headline);
-    kept.push(story);
+    current.push(story);
   }
-  kept.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+  current.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+  let funding = 0;
+  const kept = current.filter(
+    ({ category }) => category !== 'Funding' || (funding += 1) <= MAX_FUNDING,
+  );
   // When there are too many, drop the oldest other stories before any funding story.
   for (let i = kept.length - 1; i >= 0 && kept.length > MAX_STORIES; i -= 1) {
     if (kept[i].category !== 'Funding') kept.splice(i, 1);
