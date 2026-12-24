@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-23T16:20:46+00:00",
-  "edition": "evening_wrap",
-  "total_stories": 15,
+  "updated_at": "2026-12-24T01:47:24+00:00",
+  "edition": "morning_brief",
+  "total_stories": 20,
   "stories": [
+    {
+      "id": "d725068dc772",
+      "headline": "Sam Altman urges new federal agency to oversee most capable AI labs",
+      "summary": "OpenAI CEO Sam Altman called on the U.S. government to create a federal agency that protects the public from AI harms while ensuring people benefit. He said it should focus only on the most capable labs and on systems reasonably capable of causing catastrophic harm, requiring common capability limits and safety case requirements before advancing beyond them.",
+      "why_it_matters": "A regulator setting capability limits and safety case requirements for frontier labs could shape which models and features are available to enterprise customers. Teams building on frontier models should watch how the proposal develops.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
+      "edition": "morning_brief",
+      "published_at": "2026-12-24T01:47:24+00:00"
+    },
+    {
+      "id": "208aef7a332f",
+      "headline": "Cloudflare reports 3,000% jump in incident response calls since December 1",
+      "summary": "Cloudflare says calls to its incident response team have risen 3,000% since December 1 as attackers, including nation-states, use autonomous AI tools. The company says AI-powered attacks go first after the weakest defenses, increasingly hitting staging, development, test and quality assurance sites, and urges production-level security or an identity-gated edge for these non-production systems.",
+      "why_it_matters": "Non-production environments often lack the monitoring, patching and access controls of production systems, which makes them easy targets. Cloudflare says they now need production-level security or an identity-gated edge.",
+      "category": "Security",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
+      "edition": "morning_brief",
+      "published_at": "2026-12-24T01:47:24+00:00"
+    },
+    {
+      "id": "af2e248fe0da",
+      "headline": "Firecracker and gVisor take different approaches to isolating AI agent sandboxes",
+      "summary": "Firecracker gives each sandbox its own Linux kernel isolated by hardware virtualization, while gVisor gives each container a user-space kernel written in Go. The comparison calls gVisor the better choice for an agent with a fixed, tested toolchain, noting it runs on cloud VMs without KVM and gives the sandbox access to an NVIDIA GPU.",
+      "why_it_matters": "Agents that start databases, run test suites and build Docker images need their own Linux kernel, which favors Firecracker. Agents with a fixed toolchain or GPU needs may be better served by gVisor.",
+      "category": "Agents",
+      "source_name": "e2b.dev",
+      "source_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
+      "edition": "morning_brief",
+      "published_at": "2026-12-24T01:47:24+00:00"
+    },
+    {
+      "id": "eb2f1eaca185",
+      "headline": "Baseten details prefill-only inference for decision models and open-sources five of them",
+      "summary": "Baseten's Base Labs team has open-sourced five decision models built on Gemma 4 and Qwen3.5 backbones, ranging from 2B to 31B parameters. Decision models use only prefill with no decode phase. They take a state and a list of questions with options, then return a selection along with probabilities for the other options.",
+      "why_it_matters": "Fast, cheap decisions for tasks like model routing, web navigation and data labeling can be served with different inference engineering than standard LLMs. Teams running agent routing can evaluate these open models.",
+      "category": "Open Source",
+      "source_name": "baseten.co",
+      "source_url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
+      "edition": "morning_brief",
+      "published_at": "2026-12-24T01:47:24+00:00"
+    },
+    {
+      "id": "177aeaf039ab",
+      "headline": "Developers say OpenAI cyber safeguards block routine debugging and CTF work despite Daybreak access",
+      "summary": "Users report that an OpenAI model with Daybreak access refused to help break a trivial XOR challenge and stopped work on a Go binary after spotting cryptographic symbol names. Another user says a request to run an application with sanitizers to fix a customer crash was flagged for cybersecurity risk, prompting complaints about overbroad refusals.",
+      "why_it_matters": "Overbroad cyber safeguards can block legitimate engineering work such as crash debugging. Teams relying on these models for development should test their workflows for false refusals.",
+      "category": "Models",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51027707",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
+      "edition": "morning_brief",
+      "published_at": "2026-12-24T01:47:24+00:00"
+    },
     {
       "id": "1b674748035c",
       "headline": "Claude 5.6 drops guaranteed schema-valid JSON and still bills for failed structured outputs",
