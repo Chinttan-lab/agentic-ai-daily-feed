@@ -9,6 +9,7 @@
 import { createHash } from 'node:crypto';
 import { decodeHTML, decodeXML } from 'entities';
 import { XMLParser } from 'fast-xml-parser';
+import { addDeals } from './deal.js';
 
 const COMMUNITY = 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/';
 const TRIBUNE = 'https://publish.tribuneindia.com/newscategory/';
@@ -247,7 +248,7 @@ export async function collect(earlier = [], seen = {}, now = Date.now()) {
   );
   if (failed.length === FEEDS.length) throw new Error(`No feed could be read: ${failed[0].error}`);
 
-  const stories = merge(results.flatMap((result) => result.stories), earlier, now);
+  const stories = addDeals(merge(results.flatMap((result) => result.stories), earlier, now));
   return {
     feed: {
       updated_at: timestamp(now),
