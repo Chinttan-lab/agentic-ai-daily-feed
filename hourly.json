@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T23:06:57+00:00",
+  "updated_at": "2026-12-24T00:11:30+00:00",
   "edition": "hourly",
-  "total_stories": 42,
+  "total_stories": 36,
   "stories": [
     {
       "id": "d725068dc772",
@@ -398,78 +398,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-21T01:00:00+00:00"
-    },
-    {
-      "id": "7bcfd617ed67",
-      "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "324818f1b837",
-      "headline": "Updating Claude’s constitution",
-      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "dddb47cfb9be",
-      "headline": "Piloting a speed limit on AI self-improvement",
-      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "5685e97eef09",
-      "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "9eb53f07b39b",
-      "headline": "Getting the most out of Opus 5.6",
-      "summary": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Claude",
-      "source_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "cdbe1e428de9",
-      "headline": "Turn ideas into physical objects with Claude 3D Builds",
-      "summary": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Claude",
-      "source_url": "https://claude.com/resources/articles/claude-3d-builds",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
       "id": "0089c32502ed",
