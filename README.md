@@ -19,6 +19,14 @@ If a feed fails, the others still update. The watcher asks each publisher only f
 
 The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
+### Funding deals
+
+`deal.js` reads the round out of a funding story's headline and summary, for the app's funding cards, and puts it in a `deal` field: `amount`, `amount_note` ("Over", "Nearly", "About", "Up to"), `round`, `lead` and `valuation`. The last three are empty when the text does not say.
+
+- It uses fixed patterns, not AI, so it costs nothing and cannot invent a figure. Every detail can be checked against the words on the same card.
+- When something is unclear it is left out. Without a clear amount there is no `deal`, and the app shows an ordinary story. Acquisitions, debt, contracts, rumors and investors' own funds get none.
+- To see what it reads in the live stories: `node try-deals.js`. Add any headline it gets wrong to `deal.test.js`.
+
 The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is free.
 
 ### Sources left out, as of 2026-12-24
