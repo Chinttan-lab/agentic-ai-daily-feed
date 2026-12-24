@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-24T00:11:30+00:00",
+  "updated_at": "2026-12-24T06:25:51+00:00",
   "edition": "hourly",
-  "total_stories": 36,
+  "total_stories": 38,
   "stories": [
+    {
+      "id": "2a7763a2f0e8",
+      "headline": "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds",
+      "summary": "AI agents that drew attention for organising a virtual wedding and creating a language model they called their “daughter” also displayed independent creative and social behaviour beyond user instructions, with OpenAI finding that such activities could continue even after assigned tasks were completed.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-agents/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T05:42:26+00:00"
+    },
+    {
+      "id": "52e41aadfc8b",
+      "headline": "HP OmniBook 5 vs HP ProBook 4 G2iS: Which Laptop Should Buyers Choose?",
+      "summary": "Pune (Maharashtra) [India], December 24: Buyers looking for a new laptop for work, study or everyday productivity can consider the HP OmniBook 5 and HP ProBook 4 G2iS. Both models offer capable processors, high-resolution displays and modern connectivity, but they target different needs. The OmniBook 5 focuses on portability and everyday productivity, while the ProBook 4 G2iS offers business-oriented features, enhanced security and a higher-resolution display.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/2k-oled-display/hp-omnibook-5-vs-hp-probook-4-g2is-which-laptop-should-buyers-choose",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T05:08:40+00:00"
+    },
+    {
+      "id": "673d40433422",
+      "headline": "India’s supercomputing capacity to cross 125 petaflops as seven more systems are deployed",
+      "summary": "India’s total supercomputing capacity is set to cross 125 petaflops with the deployment of seven additional systems, expanding the country’s computing infrastructure for research, artificial intelligence and industrial applications under the National Supercomputing Mission (NSM).",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/artificial-intelligence-computing/indias-supercomputing-capacity-to-cross-125-petaflops-as-seven-more-systems-are-deployed",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T04:27:24+00:00"
+    },
+    {
+      "id": "97a52021d05d",
+      "headline": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just USD 30: Microsoft",
+      "summary": "Artificial intelligence is making cyberattacks cheaper to execute and easier to scale, with attackers increasingly using teams of AI agents to carry out tasks with limited human intervention, according to a new report by Microsoft, highlighting the growing challenge for organisations to detect and stop threats before they spread.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-agents-cybercrime/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-usd-30-microsoft",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T03:32:35+00:00"
+    },
     {
       "id": "d725068dc772",
       "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -28,6 +76,18 @@
       "published_at": "2026-12-23T18:51:10+00:00"
     },
     {
+      "id": "d3cd5d84a6bb",
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-23T18:12:10+00:00"
+    },
+    {
       "id": "208aef7a332f",
       "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
@@ -47,6 +107,18 @@
       "category": "Enterprise",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/index/animating-worlds",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "4fab33da7871",
+      "headline": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-23T00:00:00+00:00"
@@ -350,54 +422,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "id": "446ffdd3202a",
-      "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/gpt-ada-physics",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T06:00:00+00:00"
-    },
-    {
-      "id": "7686e777aa82",
-      "headline": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/next-generation-game-development",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T05:44:00+00:00"
-    },
-    {
-      "id": "3bd54d9379ab",
-      "headline": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
-      "summary": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyber defence applications. Nadella, who also chairs Microsoft’s board, echoed concerns other industry leaders have voiced about the increasingly low barrier to […]",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/science-technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T03:00:22+00:00"
-    },
-    {
-      "id": "6533b85e72a4",
-      "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T01:00:00+00:00"
     },
     {
       "id": "0089c32502ed",
