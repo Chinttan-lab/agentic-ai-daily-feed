@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T05:41:37+00:00",
+  "updated_at": "2026-12-25T12:37:54+00:00",
   "edition": "hourly",
-  "total_stories": 36,
+  "total_stories": 34,
   "stories": [
     {
       "id": "0fff48e53c8e",
@@ -345,30 +345,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-22T13:33:18+00:00"
-    },
-    {
-      "id": "2a519ed88fc7",
-      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-      "why_it_matters": "",
-      "category": "Open Source",
-      "source_name": "Mistral AI",
-      "source_url": "https://mistral.ai/news/mistral-discovery/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T12:00:42+00:00"
-    },
-    {
-      "id": "bcb138e27759",
-      "headline": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/openai-safety-cases-update",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
       "id": "5cb498a07628",
