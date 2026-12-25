@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-25T12:37:54+00:00",
+  "updated_at": "2026-12-25T19:00:41+00:00",
   "edition": "hourly",
-  "total_stories": 34,
+  "total_stories": 31,
   "stories": [
+    {
+      "id": "a979c6f17699",
+      "headline": "India’s digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
+      "summary": "India's experience in building one of the world's most extensive digital governance systems offers important lessons for developing countries, with artificial intelligence emerging as the next frontier for improving public services, according to a Gates Foundation report.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-public-services/indias-digital-governance-offers-lessons-for-global-south-ai-next-frontier-gates-foundation",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T09:27:28+00:00"
+    },
+    {
+      "id": "2e5406be4848",
+      "headline": "AI to change IT services’ business models, create bigger opportunities for India: Anand Mahindra",
+      "summary": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman Anand Mahindra said in his New Year message for 2027.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-disruption-technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T08:02:33+00:00"
+    },
+    {
+      "id": "0c896faf12c9",
+      "headline": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA",
+      "summary": "The forthcoming Economic Survey 2026-27 will have a dedicated chapter on artificial intelligence (AI) safety, regulation and ensuring human oversight in AI-driven decision-making, Chief Economic Adviser (CEA) V Anantha Nageswaran said on Friday.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-decision-making/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T07:58:28+00:00"
+    },
     {
       "id": "0fff48e53c8e",
       "headline": "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
@@ -256,42 +292,6 @@
       "published_at": "2026-12-22T20:43:51+00:00"
     },
     {
-      "id": "485b3725f878",
-      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T19:00:00+00:00"
-    },
-    {
-      "id": "fe5c30f30227",
-      "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T16:41:50+00:00"
-    },
-    {
-      "id": "1847ea4fb5a3",
-      "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T15:45:15+00:00"
-    },
-    {
       "id": "e1e9289ade3d",
       "headline": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
       "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge […]",
@@ -309,42 +309,6 @@
         "lead": "LAUNCHub Ventures and Day One Capital",
         "valuation": ""
       }
-    },
-    {
-      "id": "47faceabab2e",
-      "headline": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "id": "405742c61e44",
-      "headline": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "Google DeepMind",
-      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T14:02:46+00:00"
-    },
-    {
-      "id": "55d207cb0ca7",
-      "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T13:33:18+00:00"
     },
     {
       "id": "5cb498a07628",
