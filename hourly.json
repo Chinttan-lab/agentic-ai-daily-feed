@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-25T00:02:22+00:00",
+  "updated_at": "2026-12-25T05:41:37+00:00",
   "edition": "hourly",
-  "total_stories": 34,
+  "total_stories": 36,
   "stories": [
+    {
+      "id": "0fff48e53c8e",
+      "headline": "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
+      "summary": "The government has not maintained data on job losses or potential job displacement due to artificial intelligence (AI) in India, but said the technology is also creating new employment opportunities, with the country's IT industry continuing to be a net hirer.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-job-opportunities/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T04:32:32+00:00"
+    },
+    {
+      "id": "983f8d7060a3",
+      "headline": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch",
+      "summary": "Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence (AI) investment returns, elevated interest rates, geopolitical tensions and fiscal pressures weigh on credit conditions, according to Fitch Ratings.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-investment-returns/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T03:12:32+00:00"
+    },
+    {
+      "id": "db7981dbba6d",
+      "headline": "OpenAI’s Altman warns AI reached turning point, urges stronger federal oversight",
+      "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid […]",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/science-technology/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-25T02:43:05+00:00"
+    },
     {
       "id": "125c1291bcb9",
       "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -426,18 +462,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-16T15:15:05+00:00"
-    },
-    {
-      "id": "651af21b5cfa",
-      "headline": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "why_it_matters": "",
-      "category": "Funding",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-04T00:38:56+00:00"
     }
   ]
 }
