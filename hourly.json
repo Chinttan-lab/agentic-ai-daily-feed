@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-24T20:03:10+00:00",
+  "updated_at": "2026-12-25T00:02:22+00:00",
   "edition": "hourly",
-  "total_stories": 35,
+  "total_stories": 34,
   "stories": [
+    {
+      "id": "125c1291bcb9",
+      "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T22:32:42+00:00"
+    },
     {
       "id": "f04b1baec72b",
       "headline": "Why tech made us feel insane this year",
@@ -26,6 +38,30 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "id": "ad045f8031da",
+      "headline": "AI poses job risks for junior IT engineers, customer support staff: Govt",
+      "summary": "Artificial intelligence (AI) poses a risk to certain routine jobs in India's information technology (IT) sector, including junior quality assurance engineers and entry-level customer support staff, the Ministry of Labour and Employment informed the Rajya Sabha on Thursday.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-economy-jobs/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T13:13:28+00:00"
+    },
+    {
+      "id": "ead077d1fb14",
+      "headline": "Digital tourism push, Gen Z travellers and domestic demand to drive India’s tourism growth in 2027",
+      "summary": "Artificial Intelligence, human-centric travel experiences, changing consumer aspirations and exponential growth in domestic tourism are set to be the key drivers of the travel and tourism industry in 2027. These emerged as key takeaways at the third edition of BOTT Knowledge Conclave: Tourism@2027, which brought together policymakers, industry stalwarts and tourism association leaders in New […]",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/digital-tourism-push-gen-z-travellers-and-domestic-demand-to-drive-indias-tourism-growth-in-2027",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-24T12:41:36+00:00"
     },
     {
       "id": "2a7763a2f0e8",
@@ -340,54 +376,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-22T02:15:06+00:00"
-    },
-    {
-      "id": "f0d10c283149",
-      "headline": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "4c4137f7e110",
-      "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T21:55:48+00:00"
-    },
-    {
-      "id": "84fa61836dd1",
-      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T21:35:40+00:00"
-    },
-    {
-      "id": "ac92d9bcd184",
-      "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-21T20:14:47+00:00"
     },
     {
       "id": "c5370798a0f3",
