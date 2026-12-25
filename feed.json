@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-25T01:47:26+00:00",
-  "edition": "morning_brief",
-  "total_stories": 35,
+  "updated_at": "2026-12-25T06:47:30+00:00",
+  "edition": "midday_flash",
+  "total_stories": 40,
   "stories": [
+    {
+      "id": "34700f698502",
+      "headline": "FCC approves SpaceX plan for up to 1 million orbital data center satellites",
+      "summary": "The Federal Communications Commission approved SpaceX's plan to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit under its Starmind program. The move comes as people object to data centers being built near where they live while demand for compute keeps growing. The FCC said the plan would bring humanity closer to a Kardashev II civilization.",
+      "why_it_matters": "Regulators are now backing compute capacity in orbit, which could change long-term assumptions about where AI infrastructure gets built. Teams planning for compute supply should watch whether this offers an alternative to contested terrestrial sites.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
+      "edition": "midday_flash",
+      "published_at": "2026-12-25T06:47:30+00:00"
+    },
+    {
+      "id": "f04b1baec72b",
+      "headline": "Pentagon declares Anthropic a supply chain risk after dispute over Claude military use",
+      "summary": "Anthropic sought guarantees that the Pentagon would not use Claude to surveil Americans or operate fully autonomous weapons. The Pentagon objected and asked for use for any lawful purpose, which CEO Dario Amodei said he could not accept in good conscience. The Pentagon then labeled Anthropic a supply chain risk, a designation usually reserved for foreign adversaries, and struck a deal with OpenAI soon after.",
+      "why_it_matters": "Vendor usage terms can now carry government procurement consequences, which matters for any team that sells to or works with defense customers. Model-provider choice may depend on how a lab's usage restrictions line up with a customer's requirements.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
+      "edition": "midday_flash",
+      "published_at": "2026-12-25T06:47:30+00:00"
+    },
+    {
+      "id": "b5724d4598ae",
+      "headline": "Friend raises AI pendant subscription price to $999 per month",
+      "summary": "Friend, the startup behind an AI companionship pendant, has redesigned the product as a much more premium experience, according to founder Avi Schiffmann. The software and hardware package now costs $999 per month, a $750 jump from the previous $249 price. Existing pendant owners get the first three months free. The pendant originally cost $129. Friend previously bought 11,000 ads in the NYC subway.",
+      "why_it_matters": "The subscription increase shows how sharply AI hardware vendors may reprice once a product is positioned as premium. Anyone building on or buying AI wearables should expect pricing to change with little notice.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
+      "edition": "midday_flash",
+      "published_at": "2026-12-25T06:47:30+00:00"
+    },
+    {
+      "id": "7caa49f7c800",
+      "headline": "Meta says smart glasses hide faces and bystander audio before upload",
+      "summary": "A Meta spokesperson said the company's smart glasses have for years automatically hidden faces and bystander audio before data is sent to Meta's servers, significantly limiting the personal data it can collect. A reporter who has covered Meta's AI glasses closely for years said she had never heard Meta mention the feature. Meta reached out after Google's new smart glasses appeared.",
+      "why_it_matters": "Privacy claims about AI wearables are becoming a competitive point as rivals launch products. Buyers and compliance teams should look for documented, verifiable behavior rather than after-the-fact assurances.",
+      "category": "Security",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
+      "edition": "midday_flash",
+      "published_at": "2026-12-25T06:47:30+00:00"
+    },
+    {
+      "id": "6b157c7757c3",
+      "headline": "Alpha School's Timeback software replaces teachers at $40,000 to $75,000 tuition",
+      "summary": "Alpha School students start each morning by sitting down with a laptop and opening Timeback, a software platform said to double their learning compared with peers in normal school. Tuition typically runs between $40,000 and $75,000 a year. The school's owner claims the model makes the current K-12 system obsolete. Joe Liemandt called Timeback the best product he has built in four decades.",
+      "why_it_matters": "The model shows how far some organizations are pushing software-led delivery with little human involvement in the loop. Builders of AI products for education should expect scrutiny of such efficiency claims.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
+      "edition": "midday_flash",
+      "published_at": "2026-12-25T06:47:30+00:00"
+    },
     {
       "id": "a185b8617d74",
       "headline": "Things to-do app adds public beta MCP support for ChatGPT and Claude",
