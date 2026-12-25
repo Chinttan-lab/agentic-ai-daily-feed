@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-24T14:46:07+00:00",
-  "edition": "evening_wrap",
-  "total_stories": 30,
+  "updated_at": "2026-12-25T01:47:26+00:00",
+  "edition": "morning_brief",
+  "total_stories": 35,
   "stories": [
+    {
+      "id": "a185b8617d74",
+      "headline": "Things to-do app adds public beta MCP support for ChatGPT and Claude",
+      "summary": "Cultured Code released public beta Model Context Protocol support in its Things app, with one MCP server running on the user's Mac and another in the cloud. The local server gives AI apps full access to Things data. The cloud server can only create and edit to-dos and projects. Both require Things 3.26.",
+      "why_it_matters": "Productivity apps are increasingly exposing themselves to third-party AI agents through MCP, and the split between a read-write local server and a write-only cloud server is a useful permission pattern for teams building their own integrations.",
+      "category": "Agents",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
+      "edition": "morning_brief",
+      "published_at": "2026-12-25T01:47:26+00:00"
+    },
+    {
+      "id": "12e811458950",
+      "headline": "Open-source AI backers organize in Washington against bills like the TRACE Act",
+      "summary": "A coalition of researchers, nonprofits and companies, including Hugging Face, Mozilla and the Finney Foundation, is organizing to educate the incoming Congress on open-source AI and push back on legislation they see as misguided. They especially oppose the TRACE Act, which would require platforms like Hugging Face and GitHub to verify identities of people who upload or download certain AI models from US adversaries.",
+      "why_it_matters": "Identity-verification requirements for model downloads could change how teams source and host open models. Hugging Face's CEO also says regulatory delays on its sale to Nvidia are hurting open-source AI.",
+      "category": "Open Source",
+      "source_name": "semafor.com",
+      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
+      "edition": "morning_brief",
+      "published_at": "2026-12-25T01:47:26+00:00"
+    },
+    {
+      "id": "dfa29640967d",
+      "headline": "AI-enabled cyberattacks reported across regions, including suspected hack exposing 1 million residents' data",
+      "summary": "An AI incident tracker reported that Trend Micro found disclosed cyberattacks in Japan more than doubled in 2026. Hunt.io described AI agents targeting 130 defense suppliers in the US and Europe. A suspected AI hack of NHG Health in Singapore may have exposed data on more than 1 million residents.",
+      "why_it_matters": "AI-driven attacks are now hitting defense suppliers and healthcare providers at scale, which raises the bar for security teams defending production systems.",
+      "category": "Security",
+      "source_name": "singularityrecord.com",
+      "source_url": "https://singularityrecord.com",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
+      "edition": "morning_brief",
+      "published_at": "2026-12-25T01:47:26+00:00"
+    },
+    {
+      "id": "3f473db9be9b",
+      "headline": "$99 Violet Phone ships open-source VioletOS on the seL4 microkernel for vibe-coded apps",
+      "summary": "Immortal Protocols announced the $99 Violet Phone, which runs the open-source VioletOS on the seL4 microkernel as an alternative to iOS, Android and Linux. It ships with only six apps, including a browser and an agent app, so users are expected to build their own software with AI coding tools.",
+      "why_it_matters": "The device shows AI-generated software being treated as a core part of a consumer operating system rather than an add-on, though it remains a niche product.",
+      "category": "Open Source",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
+      "edition": "morning_brief",
+      "published_at": "2026-12-25T01:47:26+00:00"
+    },
+    {
+      "id": "3a72219d3dbc",
+      "headline": "Rabbit overhauls the R1 with OS3, an agentic operating system",
+      "summary": "Rabbit updated its R1 gadget with OS3, which it calls an agentic operating system and which launched on macOS, Windows and Linux in September. The R1 underwhelmed at its 2024 release, and the new software is a fundamental rethink of how the device should work now that AI agents have caught up to some of Rabbit's ambitions.",
+      "why_it_matters": "Dedicated AI hardware makers are shifting toward agent-based software to rescue earlier products, a sign of how agent capability is reshaping consumer device strategy.",
+      "category": "Agents",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
+      "edition": "morning_brief",
+      "published_at": "2026-12-25T01:47:26+00:00"
+    },
     {
       "id": "fd9eeb21f7a3",
       "headline": "Nvidia plans to become a frontier model company using open models",
