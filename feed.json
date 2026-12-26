@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-25T14:46:31+00:00",
-  "edition": "evening_wrap",
-  "total_stories": 42,
+  "updated_at": "2026-12-26T01:47:27+00:00",
+  "edition": "morning_brief",
+  "total_stories": 47,
   "stories": [
+    {
+      "id": "b41328d61c54",
+      "headline": "AI researchers are pace-quitting over safety fears, fueling push for regulation",
+      "summary": "AI researchers are leaving their jobs out of concern that development is moving faster than safety work, a trend described as pace-quitting. The departures are feeding a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "why_it_matters": "Talent attrition at AI labs and rising regulatory pressure could affect vendor roadmaps and compliance planning. Teams relying on frontier model providers should watch for policy shifts.",
+      "category": "Models",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
+      "edition": "morning_brief",
+      "published_at": "2026-12-26T01:47:27+00:00"
+    },
+    {
+      "id": "cb652fa73563",
+      "headline": "Rogue tool strips refusals from open-weight models by rotating MLP neurons",
+      "summary": "Rogue edits open-weight language models by finding the MLP neurons active when a model refuses and turning each one by 90 degrees. It needs no refusal vector, fine-tuning or gradient, and outputs a normal Hugging Face checkpoint. Version 0.1.1 requires users to supply their own prompt sets, and the evaluation uses 156 held-out harmful prompts.",
+      "why_it_matters": "Safeguards in open-weight models can be removed cheaply, which raises the risk for anyone deploying such models. The project itself warns that editing weights can weaken safeguards and reduce accuracy.",
+      "category": "Open Source",
+      "source_name": "github.com",
+      "source_url": "https://github.com/italianconcerto/roguelm",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
+      "edition": "morning_brief",
+      "published_at": "2026-12-26T01:47:27+00:00"
+    },
+    {
+      "id": "9e751a4d4497",
+      "headline": "Leo serves DeepSeek V4.1 Flash across two Mac Studio M5 Ultra machines",
+      "summary": "Leo is a Rust inference server on MLX that serves DeepSeek-V4.1-Flash-1214 across two Mac Studio M5 Ultra machines, each with a 64-core GPU and 256 GB of memory, linked by Thunderbolt 5 RDMA. It offers an OpenAI-compatible HTTP API with speculative decoding, supports only this model and hardware, and must be built from source.",
+      "why_it_matters": "Teams wanting private, local inference of a large model now have a reference setup using desktop hardware. The narrow support and build-from-source requirement limit it to experimentation for now.",
+      "category": "Open Source",
+      "source_name": "github.com",
+      "source_url": "https://github.com/cr0sh/leo-public",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
+      "edition": "morning_brief",
+      "published_at": "2026-12-26T01:47:27+00:00"
+    },
+    {
+      "id": "2cea4f6856f9",
+      "headline": "Microsprite pixel art editor lets Claude, ChatGPT and Cursor draw sprites via MCP",
+      "summary": "Microsprite is a free online sprite editor that connects to Claude, ChatGPT, Cursor or any MCP app, so users can request sprites in chat and have them saved to their account. The agent can only reach sprites in that account. A free account saves 20 sprites, and a one-time $10 pack adds 1,000 sprites and 500 MB of storage.",
+      "why_it_matters": "It is a concrete example of an MCP integration with account-scoped access for a creative tool. Product teams can use it as a pattern for exposing app features to agents.",
+      "category": "Agents",
+      "source_name": "microsprite.com",
+      "source_url": "https://microsprite.com/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
+      "edition": "morning_brief",
+      "published_at": "2026-12-26T01:47:27+00:00"
+    },
+    {
+      "id": "977dd5f6b313",
+      "headline": "Developers question whether Anthropic uses opted-out Claude traces to build RL environments",
+      "summary": "A user asked whether Anthropic can still use opted-out Claude traces to build reinforcement learning environments, pointing to privacy policy language that allows research use excluding model training. Commenters also debated whether subscriptions are subsidized relative to API pricing, with one reporting team members using 20-30x their seat cost in API-equivalent tokens.",
+      "why_it_matters": "Enterprises weighing data-handling terms need clarity on what opt-outs cover. The pricing debate also bears on how sustainable current subscription economics are.",
+      "category": "Enterprise",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
+      "edition": "morning_brief",
+      "published_at": "2026-12-26T01:47:27+00:00"
+    },
     {
       "id": "ffe6db58d84e",
       "headline": "Nvidia's board reinstates Jensen Huang as chief, then his congressional testimony draws criticism",
