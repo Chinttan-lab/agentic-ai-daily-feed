@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-26T16:30:11+00:00",
+  "updated_at": "2026-12-26T20:27:57+00:00",
   "edition": "hourly",
-  "total_stories": 33,
+  "total_stories": 32,
   "stories": [
+    {
+      "id": "c342217317bf",
+      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T18:25:12+00:00"
+    },
     {
       "id": "005ca0d69dd0",
       "headline": "CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology",
@@ -280,18 +292,6 @@
       "published_at": "2026-12-23T22:19:38+00:00"
     },
     {
-      "id": "e6b031edacd4",
-      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-23T18:51:10+00:00"
-    },
-    {
       "id": "d3cd5d84a6bb",
       "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
@@ -302,18 +302,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "id": "208aef7a332f",
-      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-23T16:43:29+00:00"
     },
     {
       "id": "e1e9289ade3d",
