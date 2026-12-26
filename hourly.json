@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-26T03:09:57+00:00",
+  "updated_at": "2026-12-26T10:21:27+00:00",
   "edition": "hourly",
-  "total_stories": 27,
+  "total_stories": 29,
   "stories": [
+    {
+      "id": "846f7c12c4c7",
+      "headline": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
+      "summary": "Retail banks may have to transform their mobile applications into conversational AI platforms to prevent independent technology companies from becoming the primary gateway to financial services, with 57 per cent of customers willing to consider using third-party AI agents if their banks do not offer similar services, according to a report by McKinsey.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-powered-banking-interfaces/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T09:52:28+00:00"
+    },
+    {
+      "id": "c3ea5fc58590",
+      "headline": "AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey",
+      "summary": "Artificial intelligence tools are expected to move beyond helping consumers discover and compare products to completing purchases on their behalf, creating a new competitive battleground for retailers and consumer brands as shopping increasingly shifts towards AI-powered platforms, McKinsey said in its latest report.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/agentic-commerce/ai-shopping-agents-set-to-reshape-consumer-buying-forcing-brands-to-rethink-digital-visibility-mckinsey",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T09:37:35+00:00"
+    },
     {
       "id": "b41328d61c54",
       "headline": "2026 was the year AI pace-quitting became a thing",
