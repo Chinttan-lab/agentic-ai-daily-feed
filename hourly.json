@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-26T10:21:27+00:00",
+  "updated_at": "2026-12-26T16:30:11+00:00",
   "edition": "hourly",
-  "total_stories": 29,
+  "total_stories": 33,
   "stories": [
+    {
+      "id": "005ca0d69dd0",
+      "headline": "CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology",
+      "summary": "CyberPeace has emphasised the need for human oversight of decisions made using artificial intelligence (AI), amid concerns that excessive reliance on automated tools could weaken independent judgment, critical thinking and essential human skills.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-oversight/cyberpeace-pushes-for-human-oversight-of-ai-driven-decisions-flags-risks-of-over-reliance-on-technology",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T14:17:28+00:00"
+    },
+    {
+      "id": "74b540c1fe82",
+      "headline": "STMicroelectronics bundles lasers, photonics and BiCMOS into ST Lumiere for AI data centres",
+      "summary": "STMicroelectronics launched ST Lumiere on 16 December, combining indium phosphide lasers, silicon photonics, BiCMOS and STM32 control chips for optical engines in AI data centres.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "Silicon Canals",
+      "source_url": "https://siliconcanals.com/stmicroelectronics-st-lumiere-optical-engines/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T12:22:13+00:00"
+    },
+    {
+      "id": "4143c2e1ca0f",
+      "headline": "AI pushes global 2026 venture capital mega rounds to record USD 410 billion: S&P Global",
+      "summary": "Artificial intelligence drove global venture capital and private equity mega rounds to a record USD 410.24 billion across 82 deals as of November 30, 2026, according to an S&P Global Market Intelligence report.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-venture-capital-funding/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T11:32:36+00:00"
+    },
+    {
+      "id": "be170cdeaf3d",
+      "headline": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report",
+      "summary": "Global capability centres (GCCs) of oil and gas companies in India are moving beyond traditional back-office functions to undertake high-value engineering, remote operations and artificial intelligence (AI)-driven work, according to McKinsey & Company's December 2026 energy compendium.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-in-oil-gas/oil-and-gas-gccs-in-india-moving-beyond-back-office-work-to-high-value-engineering-and-ai-report",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-26T11:07:26+00:00"
+    },
     {
       "id": "846f7c12c4c7",
       "headline": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
