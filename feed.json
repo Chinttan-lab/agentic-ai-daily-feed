@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:47:45+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2026-12-27T14:46:05+00:00",
+  "edition": "evening_wrap",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "eff873841054",
+      "headline": "Sanseidō Names 'Gyurareru', Slang for Being Outdone by AI, Word of Year",
+      "summary": "Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year for 2026. The verb describes humans being bested or overtaken by AI. It combines the gyu sound from the second syllable of singularity with a passive suffix, and gained traction as internet slang. The selection committee reportedly discussed whether lexicographers could be replaced next.",
+      "why_it_matters": "The choice shows that worry about AI replacing skilled work has moved into mainstream language in Japan. Leaders rolling out agents should expect employees to raise job-security concerns and plan their communication accordingly.",
+      "category": "Models",
+      "source_name": "nippon.com",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-73fc",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-27T14:46:05+00:00"
+    },
     {
       "id": "61370bd397a6",
       "headline": "North Korean hackers reportedly compromised Binance workers before $6.3 billion hack",
@@ -587,18 +599,6 @@
       "category": "Models",
       "source_name": "claude.com",
       "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6561",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-22T21:29:47+00:00"
-    },
-    {
-      "id": "55d207cb0ca7",
-      "headline": "Indian nonprofit asks regulator to block Meta's Muse on WhatsApp",
-      "summary": "Together We Fight Society filed a 505-page complaint with the Competition Commission of India. It asks the regulator to restrain Meta from offering Muse in WhatsApp unless third-party AI assistants and agents regain access. Meta launched Muse in India two days after cutting off third-party AI agents from the WhatsApp Business API. WhatsApp has more than 500 million users there.",
-      "why_it_matters": "Companies that serve customers through AI agents on WhatsApp's Business API face lost distribution and regulatory uncertainty. Plan for alternative channels while the complaint is pending.",
-      "category": "Enterprise",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6561",
       "edition": "evening_wrap",
       "published_at": "2026-12-22T21:29:47+00:00"
