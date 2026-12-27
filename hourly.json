@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T00:03:59+00:00",
+  "updated_at": "2026-12-27T05:29:49+00:00",
   "edition": "hourly",
-  "total_stories": 32,
+  "total_stories": 29,
   "stories": [
     {
       "id": "61370bd397a6",
@@ -254,42 +254,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-24T05:42:26+00:00"
-    },
-    {
-      "id": "52e41aadfc8b",
-      "headline": "HP OmniBook 5 vs HP ProBook 4 G2iS: Which Laptop Should Buyers Choose?",
-      "summary": "Pune (Maharashtra) [India], December 24: Buyers looking for a new laptop for work, study or everyday productivity can consider the HP OmniBook 5 and HP ProBook 4 G2iS. Both models offer capable processors, high-resolution displays and modern connectivity, but they target different needs. The OmniBook 5 focuses on portability and everyday productivity, while the ProBook 4 G2iS offers business-oriented features, enhanced security and a higher-resolution display.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/2k-oled-display/hp-omnibook-5-vs-hp-probook-4-g2is-which-laptop-should-buyers-choose",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T05:08:40+00:00"
-    },
-    {
-      "id": "673d40433422",
-      "headline": "India’s supercomputing capacity to cross 125 petaflops as seven more systems are deployed",
-      "summary": "India’s total supercomputing capacity is set to cross 125 petaflops with the deployment of seven additional systems, expanding the country’s computing infrastructure for research, artificial intelligence and industrial applications under the National Supercomputing Mission (NSM).",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/artificial-intelligence-computing/indias-supercomputing-capacity-to-cross-125-petaflops-as-seven-more-systems-are-deployed",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T04:27:24+00:00"
-    },
-    {
-      "id": "97a52021d05d",
-      "headline": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just USD 30: Microsoft",
-      "summary": "Artificial intelligence is making cyberattacks cheaper to execute and easier to scale, with attackers increasingly using teams of AI agents to carry out tasks with limited human intervention, according to a new report by Microsoft, highlighting the growing challenge for organisations to detect and stop threats before they spread.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-agents-cybercrime/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-usd-30-microsoft",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T03:32:35+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
