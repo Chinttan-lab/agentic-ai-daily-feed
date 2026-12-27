@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:06:06+00:00",
+  "updated_at": "2026-12-27T17:59:12+00:00",
   "edition": "hourly",
-  "total_stories": 29,
+  "total_stories": 27,
   "stories": [
+    {
+      "id": "c35754e170ee",
+      "headline": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "626a9cf1fa76",
+      "headline": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T14:50:31+00:00"
+    },
     {
       "id": "86fd21d462c8",
       "headline": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey",
@@ -206,54 +230,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "id": "f04b1baec72b",
-      "headline": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "id": "a185b8617d74",
-      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "id": "ad045f8031da",
-      "headline": "AI poses job risks for junior IT engineers, customer support staff: Govt",
-      "summary": "Artificial intelligence (AI) poses a risk to certain routine jobs in India's information technology (IT) sector, including junior quality assurance engineers and entry-level customer support staff, the Ministry of Labour and Employment informed the Rajya Sabha on Thursday.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-economy-jobs/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T13:13:28+00:00"
-    },
-    {
-      "id": "ead077d1fb14",
-      "headline": "Digital tourism push, Gen Z travellers and domestic demand to drive India’s tourism growth in 2027",
-      "summary": "Artificial Intelligence, human-centric travel experiences, changing consumer aspirations and exponential growth in domestic tourism are set to be the key drivers of the travel and tourism industry in 2027. These emerged as key takeaways at the third edition of BOTT Knowledge Conclave: Tourism@2027, which brought together policymakers, industry stalwarts and tourism association leaders in New […]",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/digital-tourism-push-gen-z-travellers-and-domestic-demand-to-drive-indias-tourism-growth-in-2027",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T12:41:36+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
