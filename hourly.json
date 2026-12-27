@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T17:59:12+00:00",
+  "updated_at": "2026-12-27T22:03:23+00:00",
   "edition": "hourly",
-  "total_stories": 27,
+  "total_stories": 29,
   "stories": [
+    {
+      "id": "20ffc8394e14",
+      "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T19:32:22+00:00"
+    },
     {
       "id": "c35754e170ee",
       "headline": "Asia-Pacific ends 2026 on high cyber alert",
@@ -26,6 +38,18 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "id": "509338d0fd74",
+      "headline": "India’s USD 315-bn IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs",
+      "summary": "India’s USD 315-billion technology industry is heading into 2027 at a critical inflection point, as artificial intelligence (AI) disrupts its traditional headcount-driven business model, restrictive US immigration policies threaten to raise delivery costs, and cautious client spending keeps growth expectations for major IT services companies in the low single digits. Yet, in an irony confronting […]",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-usd-315-bn-it-industry-faces-ai-led-disruption-in-2027-as-growth-slows-visa-curbs-raise-costs",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T13:06:43+00:00"
     },
     {
       "id": "86fd21d462c8",
