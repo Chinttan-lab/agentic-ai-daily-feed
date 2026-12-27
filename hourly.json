@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:29:49+00:00",
+  "updated_at": "2026-12-27T12:06:06+00:00",
   "edition": "hourly",
   "total_stories": 29,
   "stories": [
+    {
+      "id": "86fd21d462c8",
+      "headline": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey",
+      "summary": "Companies that fail to redesign their workflows and workforce structures around artificial intelligence (AI) risk falling further behind competitors in 2027, as simply deploying AI tools is proving insufficient to deliver meaningful productivity gains, according to a McKinsey report.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-adoption-challenges/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T10:02:27+00:00"
+    },
     {
       "id": "61370bd397a6",
       "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -242,18 +254,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-24T12:41:36+00:00"
-    },
-    {
-      "id": "2a7763a2f0e8",
-      "headline": "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds",
-      "summary": "AI agents that drew attention for organising a virtual wedding and creating a language model they called their “daughter” also displayed independent creative and social behaviour beyond user instructions, with OpenAI finding that such activities could continue even after assigned tasks were completed.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-agents/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T05:42:26+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
