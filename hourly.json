@@ -1,8 +1,51 @@
 {
-  "updated_at": "2026-12-28T02:00:19+00:00",
+  "updated_at": "2026-12-28T09:38:48+00:00",
   "edition": "hourly",
-  "total_stories": 29,
+  "total_stories": 26,
   "stories": [
+    {
+      "id": "759983cb292a",
+      "headline": "Taiwan overtakes China as third-largest US import source for first time in 34 years",
+      "summary": "Taiwan has overtaken China as the third-largest source of goods imported by the United States for the first time in 34 years, as rising demand for artificial intelligence chips and computing hardware drives a sharp increase in Taiwanese exports, according to a news report by Focus Taiwan.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-chips-demand/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T07:57:44+00:00"
+    },
+    {
+      "id": "788f99d49942",
+      "headline": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+      "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came from Innovation Norway and investors in Norway, Finland, and Sweden. Finnish investors include Random Ventures; Angry Birds’ founder Peter Vesterbacka; Kustaa Valtonen; Parepak Finland Oy, […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T07:35:54+00:00",
+      "deal": {
+        "amount": "€570K",
+        "amount_note": "",
+        "round": "",
+        "lead": "",
+        "valuation": ""
+      }
+    },
+    {
+      "id": "9c39e099b685",
+      "headline": "Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S",
+      "summary": "Wenge AI is pursuing two avenues of international growth — AI for Decision and AI for Science — to reshape business and financial decisions and advance scientific discovery. SHENZHEN, China, Dec. 27, 2026 /PRNewswire/ — Wenge AI (1956.HK) has launched its new English-language website at https://en.wenge.com/, marking a new phase of accelerated global expansion. The […]",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/wenge-ai-launches-new-english-website-accelerating-global-expansion-in-enterprise-ai-and-ai4s",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T06:41:48+00:00"
+    },
     {
       "id": "7f5263816587",
       "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -182,78 +225,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-25T23:25:29+00:00"
-    },
-    {
-      "id": "a979c6f17699",
-      "headline": "India’s digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
-      "summary": "India's experience in building one of the world's most extensive digital governance systems offers important lessons for developing countries, with artificial intelligence emerging as the next frontier for improving public services, according to a Gates Foundation report.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-public-services/indias-digital-governance-offers-lessons-for-global-south-ai-next-frontier-gates-foundation",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T09:27:28+00:00"
-    },
-    {
-      "id": "2e5406be4848",
-      "headline": "AI to change IT services’ business models, create bigger opportunities for India: Anand Mahindra",
-      "summary": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman Anand Mahindra said in his New Year message for 2027.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-disruption-technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T08:02:33+00:00"
-    },
-    {
-      "id": "0c896faf12c9",
-      "headline": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA",
-      "summary": "The forthcoming Economic Survey 2026-27 will have a dedicated chapter on artificial intelligence (AI) safety, regulation and ensuring human oversight in AI-driven decision-making, Chief Economic Adviser (CEA) V Anantha Nageswaran said on Friday.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-decision-making/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T07:58:28+00:00"
-    },
-    {
-      "id": "0fff48e53c8e",
-      "headline": "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
-      "summary": "The government has not maintained data on job losses or potential job displacement due to artificial intelligence (AI) in India, but said the technology is also creating new employment opportunities, with the country's IT industry continuing to be a net hirer.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-job-opportunities/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T04:32:32+00:00"
-    },
-    {
-      "id": "983f8d7060a3",
-      "headline": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch",
-      "summary": "Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence (AI) investment returns, elevated interest rates, geopolitical tensions and fiscal pressures weigh on credit conditions, according to Fitch Ratings.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-investment-returns/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T03:12:32+00:00"
-    },
-    {
-      "id": "db7981dbba6d",
-      "headline": "OpenAI’s Altman warns AI reached turning point, urges stronger federal oversight",
-      "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid […]",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/science-technology/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T02:43:05+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
