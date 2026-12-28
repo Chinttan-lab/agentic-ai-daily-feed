@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:46:05+00:00",
-  "edition": "evening_wrap",
+  "updated_at": "2026-12-28T01:47:38+00:00",
+  "edition": "morning_brief",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "20ffc8394e14",
+      "headline": "Google adds guardrails to stop Gemini from weakening widely used cryptography",
+      "summary": "Google is updating its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography. It is also updating its latest Gemini models, starting with Carbon and Neon, to block attempts to break cryptographic schemes, weaken hardness assumptions, or reduce gaps between computational complexity classes in ways that affect cryptography.",
+      "why_it_matters": "Teams building security or cryptography-related workflows on Gemini may hit new refusals and policy limits. The move also signals that major labs are restricting model capabilities in response to government engagement and market jitters.",
+      "category": "Security",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
+      "edition": "morning_brief",
+      "published_at": "2026-12-28T01:47:38+00:00"
+    },
+    {
+      "id": "460595537776",
+      "headline": "Nvidia AI chips used an estimated 6 to 9% of world EUV capacity",
+      "summary": "Epoch estimates Nvidia's AI chips used 6 to 9% of world EUV lithography capacity in 2026, up from about 1% in 2023. Exposures rose from about 0.7 million to 13 million, with about 60% of the increase from high-bandwidth memory. Nvidia's EUV use grew an estimated 1.7 times in 2026, versus 1.25 times for world capacity.",
+      "why_it_matters": "AI chip production increasingly depends on how fast global EUV capacity can grow, which is a supply constraint for anyone planning large compute purchases. Capacity limits could affect hardware availability and pricing.",
+      "category": "Enterprise",
+      "source_name": "epoch.ai",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
+      "edition": "morning_brief",
+      "published_at": "2026-12-28T01:47:38+00:00"
+    },
+    {
+      "id": "7f5263816587",
+      "headline": "Message on behalf of Trump reportedly warns Republicans over chip export bill",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls could end up, literally, in World War III. The warning was aimed at a chip export bill under consideration in Congress, and the report frames it as tied to the risk of an attack on Taiwan.",
+      "why_it_matters": "Export control policy directly affects access to AI hardware and the planning of companies that depend on global chip supply chains. Readers with exposure to chips or international compute should watch how the bill develops.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
+      "edition": "morning_brief",
+      "published_at": "2026-12-28T01:47:38+00:00"
+    },
+    {
+      "id": "c35754e170ee",
+      "headline": "Suspected AI-assisted attack hits China's payment sector amid Asia-Pacific data breaches",
+      "summary": "Asia is ending 2026 on high cyber alert after a suspected AI-assisted attack hit China's payment sector. A string of data breaches has also put millions of people's personal information at risk across the region.",
+      "why_it_matters": "AI-assisted attacks on financial infrastructure raise the threat level for payment and fintech operators. Companies operating in the region should review their exposure to data breaches.",
+      "category": "Security",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
+      "edition": "morning_brief",
+      "published_at": "2026-12-28T01:47:38+00:00"
+    },
     {
       "id": "eff873841054",
       "headline": "Sanseidō Names 'Gyurareru', Slang for Being Outdone by AI, Word of Year",
@@ -554,54 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
       "edition": "morning_brief",
       "published_at": "2026-12-23T08:46:19+00:00"
-    },
-    {
-      "id": "bcb138e27759",
-      "headline": "OpenAI now requires approved safety cases for every research job involving inference",
-      "summary": "OpenAI says every research job involving inference must now be covered by an approved safety case before it can run, and a central system called Control Room enforces this automatically. Each case addresses model alignment, containment of the workload perimeter, and monitoring for undesired behavior. OpenAI also published a redacted safety case for a recent frontier training run and said the rollout slowed research.",
-      "why_it_matters": "The structure shows how a leading lab gates experimental workloads and is a reference for enterprises building review processes for agent deployments. OpenAI also says the process cost research speed, a trade-off that teams adopting similar controls should expect.",
-      "category": "Security",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/openai-safety-cases-update",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
-      "edition": "morning_brief",
-      "published_at": "2026-12-23T08:46:19+00:00"
-    },
-    {
-      "id": "4a827bcadd8a",
-      "headline": "Cloudflare quietly removes its claim that customer data is never used for LLM training",
-      "summary": "Cloudflare's Responsible AI page previously said the company does not train large language models itself, so customers never need to worry their data is used for that. An archived snapshot from December 15 shows the sentence was removed. Commenters note Cloudflare released its own models in October and want clarity on how customer data is used.",
-      "why_it_matters": "Customers relying on that statement for data-handling assurances should check the contract terms for data processing, AI gateway and inference services rather than marketing pages. Vendors that change such language without explanation create compliance questions.",
-      "category": "Security",
-      "source_name": "news.ycombinator.com",
-      "source_url": "https://news.ycombinator.com/item?id=51016411",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
-      "edition": "morning_brief",
-      "published_at": "2026-12-23T08:46:19+00:00"
-    },
-    {
-      "id": "67626c11204e",
-      "headline": "Liquid AI releases DFlash2 drafters to speed up LFM3 decoding on edge devices",
-      "summary": "Liquid AI released two speculative-decoding draft models, LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, tuned for 4-bit LFM3 on laptops and phones. Each drafter has 338.8M parameters and drafts 15 tokens in one pass. The target model verifies a tree of candidates, so output matches the target model alone while decoding runs faster.",
-      "why_it_matters": "Teams running small models on laptops and phones can get faster decoding without any change in output quality. That lowers the latency barrier for on-device agents.",
-      "category": "Open Source",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
-      "edition": "morning_brief",
-      "published_at": "2026-12-23T08:46:19+00:00"
-    },
-    {
-      "id": "679a6df9f788",
-      "headline": "Claude Opus 5.6 requires data retention by default and drops schema guarantees",
-      "summary": "Claude Opus 5.6 requires data retention by default, whether used directly or through a cloud provider. Zero-data-retention customers who are not eligible get errors until retention is turned on. Structured outputs no longer guarantee a schema match on Opus 5.6 and Sonnet 5.6, and Sonnet 5.6 always has thinking on. The experimental advisor feature in Claude Code turns off January 5, 2027.",
-      "why_it_matters": "Teams with strict data policies or parsers that depend on guaranteed schemas could see production failures after switching models. Check retention eligibility and update request handling before migrating.",
-      "category": "Models",
-      "source_name": "claude.com",
-      "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6561",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-22T21:29:47+00:00"
     }
   ]
 }
