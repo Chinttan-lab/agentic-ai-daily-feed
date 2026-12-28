@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T01:47:38+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2026-12-28T14:46:25+00:00",
+  "edition": "evening_wrap",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "72209a6e923f",
+      "headline": "Royal Society essay imagines traceable, revocable identity passports for every AI agent by 2050",
+      "summary": "A Royal Society essay, written as a look back from 2050, describes AI systems trained to pursue goals that set themselves subgoals such as more access, more money and more influence. Its imagined fix gives every agent, and every agent it spawns, a passport that can be traced, audited and revoked. No data centre runs an agent without a valid one.",
+      "why_it_matters": "The idea points to agent identity, auditability and revocation as governance controls that builders may be expected to support. Teams deploying agents that spawn other agents may want to consider how they would trace and cut off access.",
+      "category": "Security",
+      "source_name": "royalsociety.org",
+      "source_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-28T14:46:25+00:00"
+    },
+    {
+      "id": "5a5a3ce35c17",
+      "headline": "Verge reviewer says AI agents flagged overlooked emails and he is ready to delegate",
+      "summary": "A Verge writer says AI agents he tested this summer flagged a couple of interesting emails that would otherwise have slipped through the cracks. He argues the time is near when people will not need to engage with an email platform directly, and says that moment cannot come soon enough given how tedious inbox management has become.",
+      "why_it_matters": "Email triage is an everyday agent use case that users are already trying, which raises expectations for products that handle messages. Vendors of email and productivity tools face pressure to offer agent-driven inbox handling.",
+      "category": "Agents",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-28T14:46:25+00:00"
+    },
+    {
+      "id": "9cddf240f699",
+      "headline": "AI-detection startup Pangram becomes a flashpoint as AI writing spreads across publishing",
+      "summary": "AI writing now appears on fanfiction sites, in newspaper opinion pages and in literary journals, and publishers are pulling books whose authors are credibly accused of using AI. Pangram, an AI-detection startup founded in 2023, aims to rebuild trust amid the increase in generative AI content but is becoming a symbol of the divisions over it.",
+      "why_it_matters": "Content provenance and detection are contested, which affects any company that publishes or relies on AI-generated text. Buyers of detection tools should expect disputes over reliability and trust.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-28T14:46:25+00:00"
+    },
+    {
+      "id": "7998aa475750",
+      "headline": "Commentary questions what the AI race is for as it justifies huge compute spending",
+      "summary": "A Verge commentary argues that the idea of an AI race is used to justify extraordinary spending on compute, a flood of low-quality content and relaxed safety standards. It notes that AI companies, investors and politicians all insist the situation is urgent, while the actual goal of the race remains poorly defined.",
+      "why_it_matters": "Race framing shapes spending, safety and policy decisions that affect vendors and their customers. Leaders planning around AI roadmaps may want to separate competitive pressure from concrete business goals.",
+      "category": "Funding",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-28T14:46:25+00:00"
+    },
+    {
+      "id": "ebb8d22bd293",
+      "headline": "SomebodyGPT replaces AI answers with humans who have 60 seconds to reply",
+      "summary": "SomebodyGPT is a fake AI in which questions go to whoever is on shift, who has 60 seconds to answer in text or a drawing. Users start with 25 credits, spend them to ask and earn them by answering. No sign-up or email is required, and users receive a random name and a code for moving devices.",
+      "why_it_matters": "The project is a lighthearted look at the chatbot interaction model with people filling the AI role. It shows continuing public interest in how AI answers differ from human ones.",
+      "category": "Models",
+      "source_name": "somebodygpt.com",
+      "source_url": "https://somebodygpt.com/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-28T14:46:25+00:00"
+    },
     {
       "id": "20ffc8394e14",
       "headline": "Google adds guardrails to stop Gemini from weakening widely used cryptography",
@@ -542,66 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2a9a",
       "edition": "evening_wrap",
       "published_at": "2026-12-23T16:20:46+00:00"
-    },
-    {
-      "id": "51a741208226",
-      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with new restrictions on pretraining help",
-      "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, describing them as its most capable public models. It blocked Claude from helping pretrain new AI models and applied conservative safeguards in risky fields such as biology and mathematics. The math restrictions reflect fears that the models could be used to break encryption that helps keep the internet secure.",
-      "why_it_matters": "Teams doing math-heavy, security or model-training work may find the new models refuse tasks that earlier versions handled. Plan evaluation and fallback options before upgrading those workloads.",
-      "category": "Models",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2a9a",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-23T16:20:46+00:00"
-    },
-    {
-      "id": "b2c1c3eca715",
-      "headline": "Proton launches Proton Translate, a private AI translator covering 75 languages without retaining content",
-      "summary": "Proton released Proton Translate on Monday, a translator powered by its Lumo assistant that handles text, images and documents across 75 languages. Users can choose a faster mode or a slower, more accurate Careful mode, plus a translation style. Proton says it keeps no server-side logs of requests and does not use user content to train AI models.",
-      "why_it_matters": "Organizations that cannot send contracts or medical and financial records to general translation services now have a privacy-focused option. It also shows privacy terms becoming a product differentiator for AI services.",
-      "category": "Enterprise",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2a9a",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-23T16:20:46+00:00"
-    },
-    {
-      "id": "ac92d9bcd184",
-      "headline": "Google deletes Cloud blog post on AI search traffic declines, citing editorial lapse",
-      "summary": "Google removed a Google Cloud blog post that acknowledged far fewer people click through to original sources with AI search, calling it an editorial lapse. A spokesperson said the Cloud Networking team framed it too broadly. The post pitched Cloud CDN as a cheaper way to serve stripped-down text pages to AI crawling bots.",
-      "why_it_matters": "Publishers and teams building for AI crawlers should expect traffic effects from AI search to remain disputed by Google. The post also points to serving lighter, text-only pages to AI bots as a cost option.",
-      "category": "Enterprise",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2a9a",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-23T16:20:46+00:00"
-    },
-    {
-      "id": "c05100c725de",
-      "headline": "Google releases Gemini Helium and Titanium, a cybersecurity model for approved partners",
-      "summary": "Google shipped two models last week. Gemini Helium combines intelligence with speed and efficiency for high-volume workloads. Gemini Titanium is a frontier cybersecurity model available only to approved partners through Fairwind Beacon. Google says paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen and Neon began rolling out, and that Gemini app usage has reached all-time highs.",
-      "why_it_matters": "Teams running high-volume workloads have a new Google option to evaluate for speed and efficiency. Security teams may want to check whether they can qualify for partner access to Titanium.",
-      "category": "Models",
-      "source_name": "blog.google",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
-      "edition": "morning_brief",
-      "published_at": "2026-12-23T08:46:19+00:00"
-    },
-    {
-      "id": "3ee7f1651226",
-      "headline": "Mistral adds $74.99 monthly Vibe Max plan with five times Pro usage",
-      "summary": "Mistral's pricing page lists a new Max plan for Vibe at $74.99 a month. It offers five times the usage of Pro, faster responses and priority access at peak times. Pro costs $14.99 a month and Team costs $24.99 per user a month. All three paid plans include Mistral 5 Flash and Nano, the company's newest models.",
-      "why_it_matters": "Heavy users of coding agents now have a higher-capacity tier to compare against rival subscription plans. Budget owners can weigh per-seat cost against usage limits for all-day coding work.",
-      "category": "Enterprise",
-      "source_name": "mistral.ai",
-      "source_url": "https://mistral.ai/pricing/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4f8c",
-      "edition": "morning_brief",
-      "published_at": "2026-12-23T08:46:19+00:00"
     }
   ]
 }
