@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T22:03:23+00:00",
+  "updated_at": "2026-12-28T02:00:19+00:00",
   "edition": "hourly",
   "total_stories": 29,
   "stories": [
+    {
+      "id": "7f5263816587",
+      "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-27T22:15:00+00:00"
+    },
     {
       "id": "20ffc8394e14",
       "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -242,18 +254,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-25T02:43:05+00:00"
-    },
-    {
-      "id": "125c1291bcb9",
-      "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-24T22:32:42+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
