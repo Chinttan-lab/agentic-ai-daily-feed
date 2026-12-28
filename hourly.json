@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T09:38:48+00:00",
+  "updated_at": "2026-12-28T20:19:58+00:00",
   "edition": "hourly",
-  "total_stories": 26,
+  "total_stories": 28,
   "stories": [
+    {
+      "id": "2962f1a0774c",
+      "headline": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "Google",
+      "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "11de23872692",
+      "headline": "AI’s wildest year, rewound",
+      "summary": "PLUS: Find the reply you owe with Copilot in Outlook",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Rundown AI",
+      "source_url": "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T10:00:00+00:00"
+    },
     {
       "id": "759983cb292a",
       "headline": "Taiwan overtakes China as third-largest US import source for first time in 34 years",
@@ -121,7 +145,7 @@
     {
       "id": "61370bd397a6",
       "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "why_it_matters": "",
       "category": "Security",
       "source_name": "TechCrunch",
