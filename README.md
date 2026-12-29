@@ -44,7 +44,7 @@ The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is
 `x.js` reads the X accounts of xAI, DeepSeek, Kimi, Manus and Perplexity, which publish no feed (Chintan's choice, 2026-12-29). It uses X's [paid API](https://docs.x.com/x-api/getting-started/pricing) and the `X_BEARER_TOKEN` secret.
 
 - The watcher looks for new posts every ten minutes. Once an hour it reads the last three days again, so deleted posts disappear. If that fails for a day, no posts are shown. `/status` gives the last check and any error.
-- A post, a picture and an account cost $0.005, $0.005 and $0.01, normally once a day each. The watcher adds this up and stops for the month at $10 (`MONTHLY_DOLLARS`). It is an estimate, so set a spending limit at X too.
+- A post, a picture and an account cost $0.005, $0.005 and $0.01, normally once a day each. The watcher adds this up and stops for the month at $10 (`MONTHLY_DOLLARS`). It is an estimate, so compare it with X's console now and then. Do not set a low spending limit there: the newsroom posts through the same X account, and could be blocked too.
 - Replies, reposts and quotes are left out, and so are posts too long to show whole on a small phone.
 - The "Try X" workflow shows what a change would find. Its logs are public, so it never prints the text of a post.
 
