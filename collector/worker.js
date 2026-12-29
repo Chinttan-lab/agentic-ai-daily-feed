@@ -4,6 +4,7 @@
 //   /x.json       posts from X, for the app alone: X does not allow a public copy of them
 //   /status       when it last checked, which feeds failed, and any error from Claude or X
 
+import { markBreaking } from './breaking.js';
 import { collect } from './collect.js';
 import { addWhy } from './why.js';
 import { currentPosts, updateX } from './x.js';
@@ -22,11 +23,15 @@ export default {
       earlier ? state?.seen : {},
     );
     if (failed.length) console.warn('Feeds skipped', failed);
-    const why = await addWhy(feed.stories, state?.tries, env.ANTHROPIC_API_KEY);
+    const breaking = await markBreaking(feed.stories, state?.judged, env.ANTHROPIC_API_KEY);
+    if (breaking.error) console.warn('Could not look for breaking news', breaking.error);
+    const why = await addWhy(breaking.stories, state?.tries, env.ANTHROPIC_API_KEY);
     if (why.error) console.warn('Some "Why it matters" lines failed', why.error);
     feed.stories = why.stories;
     // The stories go first: if this stops halfway, the next check reads the feeds again.
-    if (changed || why.written || !earlier) await env.NEWS.put('feed', JSON.stringify(feed));
+    if (changed || breaking.marked || why.written || !earlier) {
+      await env.NEWS.put('feed', JSON.stringify(feed));
+    }
     await env.NEWS.put(
       'state',
       JSON.stringify({
@@ -35,6 +40,8 @@ export default {
         seen,
         tries: why.tries,
         why_error: why.error,
+        judged: breaking.judged,
+        breaking_error: breaking.error,
       }),
     );
     const before = await env.NEWS.get('x', 'json');
@@ -78,6 +85,7 @@ export default {
           checked_at: state?.checked_at ?? null,
           failed: state?.failed ?? [],
           why_error: state?.why_error ?? null,
+          breaking_error: state?.breaking_error ?? null,
           x_checked_at: x?.read_at ? new Date(x.read_at).toISOString() : null,
           x_error: x?.error ?? null,
         },

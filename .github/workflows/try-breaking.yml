@@ -1,0 +1,29 @@
+name: Try breaking news
+
+# Replays past stories and lists the ones that would get the "Breaking" label. Each run costs
+# a few US cents, so it runs only when that code changes in a pull request, or by hand.
+on:
+  pull_request:
+    paths: [collector/breaking.js, collector/try-breaking.js, .github/workflows/try-breaking.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      # Past stories are in the history of the hourly branch.
+      - run: git fetch --quiet --depth=1000 origin hourly:hourly
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci
+        working-directory: collector
+      - run: if [ -n "$ANTHROPIC_API_KEY" ]; then node try-breaking.js; else echo "::warning::ANTHROPIC_API_KEY is not saved yet"; fi
+        working-directory: collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
