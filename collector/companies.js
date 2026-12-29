@@ -20,9 +20,10 @@ const FRESH = 3 * DAY;
 /** More new entries than this at once means that the page changed, not that much news came. */
 export const MAX_NEW = 6;
 export const MAX_TRIES = 3;
-const MAX_HEADLINE = 90;
-const MIN_SUMMARY = 80;
-const MAX_SUMMARY = 330;
+const MAX_HEADLINE = 70;
+const MIN_SUMMARY = 70;
+/** The card shows five lines. The publishers' own summaries may be cut there, but ours need not be. */
+const MAX_SUMMARY = 190;
 /** This many words in a row from the announcement would be copying. */
 const COPIED = 9;
 /** Enough of an announcement to know what it says. */
@@ -131,11 +132,12 @@ You get one announcement from a company's own site: the company, the title and t
 
 It is news when it brings something they would tell a colleague about: a new product, model, feature or endpoint, a real change in price or limits, or the end of something many people use. It is not news when it is a small fix, an error code, a rename, a documentation or parameter change, a new limit on a single model, a retirement of one old version, a customer story, an event or a promotion. When in doubt, it is not news.
 
-Headline: one plain sentence in sentence case, under 70 characters, with no full stop. Name the company or its product, and say what happened. When the company is given as "New name (old name)", use the new name.
+Headline: one plain sentence in sentence case, under 60 characters, with no full stop. Name the company or its product, and say what happened. When the company is given as "New name (old name)", use the new name.
 
-Summary: two or three plain sentences, 30 to 50 words in total.
-- Say what is new, then the one or two details that matter most, such as the price, the limits or who can use it.
+Summary: two short, plain sentences, 22 to 30 words and under 180 characters in total.
+- Say what is new, then the one detail that matters most, such as the price, the limits or who can use it.
 - Use only facts in the announcement. Copy names and numbers exactly. Add no background, dates or opinions.
+- Never say that something is new, added or better unless the announcement says so. A new version may only keep what the last one had.
 - Say who makes a claim: "Perplexity says it is faster", never "it is faster".
 - Write new sentences. Never reuse a run of words from the announcement.
 - Do not repeat the headline. No hype, no code, no Markdown, no web addresses.
