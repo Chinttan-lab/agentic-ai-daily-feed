@@ -1,0 +1,27 @@
+name: Try company stories
+
+# Shows what the company pages hold and what would be written from them. Runs only when that
+# code changes in a pull request, or by hand.
+on:
+  pull_request:
+    paths: [collector/companies.js, collector/try-companies.js, .github/workflows/try-companies.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci
+        working-directory: collector
+      - run: node try-companies.js
+        working-directory: collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
