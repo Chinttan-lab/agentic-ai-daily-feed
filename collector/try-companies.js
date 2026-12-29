@@ -3,7 +3,7 @@
 //   ANTHROPIC_API_KEY=... node try-companies.js
 
 import Anthropic from '@anthropic-ai/sdk';
-import { PAGES, readPage, readText, toStory, write } from './companies.js';
+import { PAGES, readPage, readWhole, toStory, write } from './companies.js';
 import { addWhy } from './why.js';
 
 const EACH = 8;
@@ -19,9 +19,9 @@ await Promise.all(
       lines.push(`${items.length} announcements`);
       const results = await Promise.all(
         items.slice(0, EACH).map(async (item) => {
-          const text = await readText(item);
-          const story = client && (await write(client, page.source, item.title, text));
-          return { item, text, story: story && toStory(page, item, story, item.date ?? Date.now()), raw: story };
+          const whole = await readWhole(item);
+          const story = client && (await write(client, page.source, whole));
+          return { item: whole, text: whole.text, story: story && toStory(page, whole, story, item.date ?? Date.now()), raw: story };
         }),
       );
       const { stories } = await addWhy(results.map(({ story }) => story).filter(Boolean), {}, key);
