@@ -41,13 +41,15 @@ jobs:
         working-directory: collector
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: |
-          if [ -n "$ANTHROPIC_API_KEY" ]; then
-            secrets="$RUNNER_TEMP/secrets.json"
-            jq -n '{ANTHROPIC_API_KEY: env.ANTHROPIC_API_KEY}' > "$secrets"
+          [ -n "$ANTHROPIC_API_KEY" ] || echo "::warning::ANTHROPIC_API_KEY is not saved yet, so new stories get no Why it matters line"
+          [ -n "$X_BEARER_TOKEN" ] || echo "::warning::X_BEARER_TOKEN is not saved yet, so there are no posts from X"
+          secrets="$RUNNER_TEMP/secrets.json"
+          jq -n '{ANTHROPIC_API_KEY: env.ANTHROPIC_API_KEY, X_BEARER_TOKEN: env.X_BEARER_TOKEN} | map_values(select(. != ""))' > "$secrets"
+          if [ "$(jq length "$secrets")" -gt 0 ]; then
             npm run deploy -- --secrets-file "$secrets"
-            rm "$secrets"
           else
-            echo "::warning::ANTHROPIC_API_KEY is not saved yet, so new stories get no Why it matters line"
             npm run deploy
           fi
+          rm "$secrets"

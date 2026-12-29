@@ -39,6 +39,22 @@ Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for on
 
 The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is free.
 
+### X
+
+`x.js` reads the X accounts of xAI, DeepSeek, Kimi, Manus and Perplexity, which publish no feed (Chintan's choice, 2026-12-29). It uses X's [paid API](https://docs.x.com/x-api/getting-started/pricing) and the `X_BEARER_TOKEN` secret.
+
+- The watcher looks for new posts every ten minutes. Once an hour it reads the last three days again, so deleted posts disappear. If that fails for a day, no posts are shown. `/status` gives the last check and any error.
+- A post, a picture and an account cost $0.005, $0.005 and $0.01, normally once a day each. The watcher adds this up and stops for the month at $10 (`MONTHLY_DOLLARS`). It is an estimate, so compare it with X's console now and then. Do not set a low spending limit there: the newsroom posts through the same X account, and could be blocked too.
+- Replies, reposts and quotes are left out, and so are posts too long to show whole on a small phone.
+- The "Try X" workflow shows what a change would find. Its logs are public, so it never prints the text of a post.
+
+X's [policy](https://docs.x.com/developer-terms/policy), [agreement](https://docs.x.com/developer-terms/agreement) and [display rules](https://docs.x.com/developer-terms/display-requirements), read 2026-12-29, ask for this:
+
+- Post text is not for public copies. Keep it out of this repository, its logs, the `hourly` branch and `hourly.json`. `/x.json` answers only the app's own requests. That header keeps out casual copying, but it is not a secret.
+- Each post is shown whole and unchanged, with the account's picture, name and @username, the X logo, the time, and a link to the post. No AI note, share or save button goes on it.
+- Ads are clearly separate from posts.
+- The use matches what the X developer account declared. Pay-per-use covers apps "with a limited number of end-users", and beyond that X asks for an Enterprise plan. Chintan will write to X about this once the app has a real user base.
+
 ### Sources left out, as of 2026-12-24
 
 | Source | Why |
@@ -52,10 +68,9 @@ The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is
 | [Pulse 2.0](https://pulse2.com/terms-of-service/), [AlleyWatch](https://www.alleywatch.com/terms-and-conditions/), [VC News Daily](https://vcnewsdaily.com/terms.php), [The SaaS News](https://www.thesaasnews.com/terms-conditions/), [Startup Daily](https://www.startupdaily.net/terms-conditions/), [DealStreetAsia](https://www.dealstreetasia.com/rss-feeds/) | Funding news, but reuse or commercial use needs their permission |
 | GlobeNewswire | Its financing feed is mostly mining and drug companies: none of its 20 releases on 2026-12-21 was about AI |
 | VentureBeat | Has a feed, but its terms could not be read yet |
-| X | [Paid API](https://docs.x.com/x-api/getting-started/pricing), $0.005 for each post read |
 | Google News | [Terms](https://www.google.com/intl/en_us/terms_google_news.html) allow personal use only |
 | PR Newswire, Tech.eu, [Crunchbase News](https://about.crunchbase.com/docs/terms-of-service), MIT Technology Review, SiliconANGLE | Terms bar commercial reuse |
-| xAI (Grok), DeepSeek, Kimi, Manus, Perplexity | No working feed found. Their news appears when a listed source covers it |
+| xAI (Grok), DeepSeek, Kimi, Manus, Perplexity | No working feed found, so their posts are read from [X](#x) |
 
 [TechCrunch's feed terms](https://techcrunch.com/rss-terms-of-use) allow news readers, on condition that the text is unchanged, credited and linked, and that no advertising is put in the feed. Do not rewrite its text.
 
