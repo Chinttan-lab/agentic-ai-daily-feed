@@ -3,6 +3,7 @@
 //   /hourly.json  the stories, for the app
 //   /status       when it last checked, which feeds and pages failed, and any error from Claude or X
 
+import { markBreaking } from './breaking.js';
 import { collect } from './collect.js';
 import { updateCompanies } from './companies.js';
 import { addWhy } from './why.js';
@@ -26,13 +27,22 @@ export default {
       earlier ? state?.seen : {},
     );
     if (failed.length) console.warn('Feeds skipped', failed);
-    const why = await addWhy(feed.stories, state?.tries, env.ANTHROPIC_API_KEY);
+    const breaking = await markBreaking(feed.stories, state?.judged, env.ANTHROPIC_API_KEY);
+    if (breaking.error) console.warn('Could not look for breaking news', breaking.error);
+    const why = await addWhy(breaking.stories, state?.tries, env.ANTHROPIC_API_KEY);
     if (why.error) console.warn('Some "Why it matters" lines failed', why.error);
     const x = await addPosts(why.stories, xBefore, env.X_BEARER_TOKEN);
     if (x.state?.error) console.warn('X failed', x.state.error);
     feed.stories = x.stories;
     // The stories go first: if this stops halfway, the next check reads the feeds again.
-    if (changed || companies.stories.length || why.written || x.changed || !earlier) {
+    if (
+      changed ||
+      companies.stories.length ||
+      breaking.marked ||
+      why.written ||
+      x.changed ||
+      !earlier
+    ) {
       await env.NEWS.put('feed', JSON.stringify(feed));
     }
     if (companies.state !== companiesBefore && companies.state.tried_at) {
@@ -49,6 +59,8 @@ export default {
         seen,
         tries: why.tries,
         why_error: why.error,
+        judged: breaking.judged,
+        breaking_error: breaking.error,
       }),
     );
   },
@@ -80,6 +92,7 @@ export default {
           checked_at: state?.checked_at ?? null,
           failed: state?.failed ?? [],
           why_error: state?.why_error ?? null,
+          breaking_error: state?.breaking_error ?? null,
           companies_checked_at: companies?.tried_at
             ? new Date(companies.tried_at).toISOString()
             : null,

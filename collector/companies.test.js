@@ -45,7 +45,10 @@ function web(served, answer = () => reply(GOOD)) {
   const asked = [];
   mock.method(globalThis, 'fetch', async (url, init) => {
     if (String(url).includes('anthropic.com')) {
-      asked.push(JSON.parse(init.body));
+      const request = JSON.parse(init.body);
+      // breaking.js asks about a list of stories.
+      if (request.output_config.format?.schema.properties.stories) return reply({ stories: [] });
+      asked.push(request);
       return answer(asked.length);
     }
     const page = served[url];
