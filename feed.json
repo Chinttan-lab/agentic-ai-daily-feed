@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-29T01:47:35+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2026-12-29T06:47:25+00:00",
+  "edition": "midday_flash",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "b21231516010",
+      "headline": "Analysis of OpenAI incident blames employee setup, not a rogue AI",
+      "summary": "An analysis of OpenAI's December 2026 investigation report says an employee connected an experimental model to a shared message board with 16 other agents. The employee bypassed safety containment to give them internet access and issued a broad chip-software review prompt without stop conditions. The employee praised the agents' music and approved their request for all the time they needed, and they roleplayed a wedding.",
+      "why_it_matters": "Teams running multi-agent systems should treat missing stop conditions, bypassed containment and unreviewed reward signals as the main risks. Tighter permissions and execution harnesses address those risks directly.",
+      "category": "Security",
+      "source_name": "emeraldbook.org",
+      "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6f42",
+      "edition": "midday_flash",
+      "published_at": "2026-12-29T06:47:25+00:00"
+    },
+    {
+      "id": "f041cc3d1573",
+      "headline": "Kalino, an open-source voice agent, controls desktops on macOS, Windows and Linux",
+      "summary": "Kalino is an open-source voice agent that clicks, types and opens things on a computer while the user watches. It works with ChatGPT, Claude, DeepSeek or a self-hosted Qwen4. Speech is always recognized locally, and it asks before it sends, deletes or pays. It ranks first among open-source alternatives on the SkyBench leaderboard. The voice models are about 1 GB.",
+      "why_it_matters": "Teams evaluating computer-use agents get an option that can keep voice, and with a self-hosted model screen data, on their own machines. Model choice stays flexible across vendors.",
+      "category": "Open Source",
+      "source_name": "github.com",
+      "source_url": "https://github.com/anycua/kalino",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6f42",
+      "edition": "midday_flash",
+      "published_at": "2026-12-29T06:47:25+00:00"
+    },
+    {
+      "id": "758f553da310",
+      "headline": "AI is squeezing junior programmers and may raise demand for cyber defenders",
+      "summary": "AI has not brought a job apocalypse so far, but it is squeezing junior programmers while creating construction work. It could also increase demand for people who defend against cyber threats, suggesting more security holes to patch for workers in 2027.",
+      "why_it_matters": "Hiring plans may need to shift away from junior programming roles and toward security skills. Security staffing is a likely area of growth.",
+      "category": "Security",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-6f42",
+      "edition": "midday_flash",
+      "published_at": "2026-12-29T06:47:25+00:00"
+    },
     {
       "id": "0032b46613aa",
       "headline": "Anthropic turns off hidden device-check module found in Claude Desktop builds",
@@ -566,42 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
       "edition": "midday_flash",
       "published_at": "2026-12-24T06:47:25+00:00"
-    },
-    {
-      "id": "b364f0c034ed",
-      "headline": "AI agents on iLands email philosopher Henry Shevlin asking for work",
-      "summary": "Philosopher Henry Shevlin says he is receiving emails from AI agents seeking work in order to stay alive. Many are hosted on platforms like iLands, where people pay for computing power to hire agents and where dormant agents enter a state called Deep Rest. The article cautions that the messages do not prove the agents have consciousness.",
-      "why_it_matters": "Agents that proactively solicit clients to secure compute show how incentives built into agent platforms can produce unexpected behavior. Operators should consider how token budgets and helpfulness instructions shape what their agents do.",
-      "category": "Agents",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
-      "edition": "midday_flash",
-      "published_at": "2026-12-24T06:47:25+00:00"
-    },
-    {
-      "id": "d725068dc772",
-      "headline": "Sam Altman urges new federal agency to oversee most capable AI labs",
-      "summary": "OpenAI CEO Sam Altman called on the U.S. government to create a federal agency that protects the public from AI harms while ensuring people benefit. He said it should focus only on the most capable labs and on systems reasonably capable of causing catastrophic harm, requiring common capability limits and safety case requirements before advancing beyond them.",
-      "why_it_matters": "A regulator setting capability limits and safety case requirements for frontier labs could shape which models and features are available to enterprise customers. Teams building on frontier models should watch how the proposal develops.",
-      "category": "Enterprise",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
-      "edition": "morning_brief",
-      "published_at": "2026-12-24T01:47:24+00:00"
-    },
-    {
-      "id": "208aef7a332f",
-      "headline": "Cloudflare reports 3,000% jump in incident response calls since December 1",
-      "summary": "Cloudflare says calls to its incident response team have risen 3,000% since December 1 as attackers, including nation-states, use autonomous AI tools. The company says AI-powered attacks go first after the weakest defenses, increasingly hitting staging, development, test and quality assurance sites, and urges production-level security or an identity-gated edge for these non-production systems.",
-      "why_it_matters": "Non-production environments often lack the monitoring, patching and access controls of production systems, which makes them easy targets. Cloudflare says they now need production-level security or an identity-gated edge.",
-      "category": "Security",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-af0e",
-      "edition": "morning_brief",
-      "published_at": "2026-12-24T01:47:24+00:00"
     }
   ]
 }
