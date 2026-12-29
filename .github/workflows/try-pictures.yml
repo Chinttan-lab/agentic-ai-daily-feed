@@ -4,7 +4,7 @@ name: Try story pictures
 on:
   push:
     branches: [claude/story-pictures]
-    paths: [collector/picture.js, collector/try-pictures.js, .github/workflows/try-pictures.yml]
+    paths: [collector/picture.js, collector/try-pictures.js, collector/samples/**, .github/workflows/try-pictures.yml]
 
 permissions:
   contents: read
@@ -22,15 +22,24 @@ jobs:
           node-version: 22
       - run: npm ci --ignore-scripts
         working-directory: collector
-      - run: node try-pictures.js
+      - name: Set up the temporary service, draw, and remove it
         working-directory: collector
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      - if: always()
-        uses: actions/upload-artifact@v5
-        with:
-          name: pictures
-          path: collector/pictures
-          retention-days: 3
+        run: |
+          name=agentic-ai-daily-picture-samples
+          config=samples/wrangler.jsonc
+          export SAMPLES_KEY=$(openssl rand -hex 24)
+          echo "::add-mask::$SAMPLES_KEY"
+          jq -n '{KEY: env.SAMPLES_KEY}' > "$RUNNER_TEMP/key.json"
+          trap 'npx wrangler delete $name --config $config --force' EXIT
+          npx wrangler deploy --config $config --secrets-file "$RUNNER_TEMP/key.json" | tee "$RUNNER_TEMP/out"
+          export SAMPLES_URL=$(grep -oE 'https://[^ ]+workers.dev' "$RUNNER_TEMP/out" | head -1)
+          # A new address takes a moment to start answering.
+          for i in $(seq 12); do
+            [ "$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "x-key: $SAMPLES_KEY" -d '{}' "$SAMPLES_URL")" = 400 ] && break
+            sleep 5
+          done
+          node try-pictures.js
