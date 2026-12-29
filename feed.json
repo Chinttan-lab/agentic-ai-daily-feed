@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-29T06:47:25+00:00",
-  "edition": "midday_flash",
+  "updated_at": "2026-12-29T14:46:40+00:00",
+  "edition": "evening_wrap",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "a086fe2d2e52",
+      "headline": "Google says attacker copied Gemini 4 Hydrogen and Carbon code in breach",
+      "summary": "Google disclosed that on December 24 and 25, 2026, an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Google blocked the access and found no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It is working with law enforcement.",
+      "why_it_matters": "Employee credentials in isolated test environments are a route to model code, so teams hosting models should review how those credentials are scoped and monitored. Google also says attempts to access, distill, or exfiltrate AI model code are occurring across the industry.}",
+      "category": "Security",
+      "source_name": "blog.google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8ef6",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-29T14:46:40+00:00"
+    },
+    {
+      "id": "e348331de84c",
+      "headline": "Anthropic ends Claude Desktop fraud test that reached under 10% of accounts",
+      "summary": "Anthropic removed a fraud prevention test from Claude Desktop that ran from December 15 to 27 on fewer than 10% of Free, Pro, Max, and Ultra accounts, and says it is deleting the collected data. It did not run on Team, Enterprise, API accounts, or Claude Code in the terminal. Anthropic admitted the code was broader than needed and urged users to update.",
+      "why_it_matters": "Personal-plan users on work devices may have been included, so IT teams should make sure Claude Desktop is updated, especially where updates are managed centrally. The episode shows how undisclosed data collection in AI desktop apps can quickly become a trust issue.}",
+      "category": "Security",
+      "source_name": "support.claude.com",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8ef6",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-29T14:46:40+00:00"
+    },
+    {
+      "id": "8b9d52501178",
+      "headline": "Sony updates PlayStation privacy policy to allow AI training on personal data",
+      "summary": "Sony's PlayStation privacy policy, Version 10 effective September 29, 2026, now says personal information may be used to develop and train AI and machine learning models. Sony only began notifying players in late December. PlayStation's privacy settings offer no dedicated opt-out for AI training, and Sony has not confirmed whether player data is already being used for training.",
+      "why_it_matters": "Companies that fold AI training into existing privacy terms face questions about notice timing and consent. Teams building on user data should check that their own policies and opt-out controls are clear before training.}",
+      "category": "Enterprise",
+      "source_name": "notebookcheck.net",
+      "source_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8ef6",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-29T14:46:40+00:00"
+    },
+    {
+      "id": "4ba18e54e15e",
+      "headline": "Democrats set to take up Big Tech and AI regulation from January 3rd",
+      "summary": "Democrats won majorities in both chambers of Congress in the 2026 midterms after campaigning heavily on accountability and affordability, including fears that AI data centers raise energy rates and that tech billionaires wield undue influence over policymaking. From January 3rd they get a chance to act on tech and AI regulation, with a real shot at passing legislation that reaches President Trump's desk.",
+      "why_it_matters": "A new congressional majority raises the chance of AI legislation reaching the president's desk, so compliance and policy teams should start tracking it.}",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8ef6",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-29T14:46:40+00:00"
+    },
+    {
+      "id": "b693adb911cd",
+      "headline": "Claude adds docs, sheets and slides to its library tab as an office suite",
+      "summary": "Claude's library tab now includes docs, sheets, and slides, giving users a place to build shareable documents alongside the chatbot. A reviewer who used the office suite for a week argues the setup is logical but that putting office tools inside the chatbot charts a direct course toward lower-quality, AI-generated output across the workplace.",
+      "why_it_matters": "Chat assistants are expanding into core productivity software, which puts them in more direct competition with established office suites. Buyers should weigh the convenience against concerns about output quality.}",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8ef6",
+      "edition": "evening_wrap",
+      "published_at": "2026-12-29T14:46:40+00:00"
+    },
     {
       "id": "b21231516010",
       "headline": "Analysis of OpenAI incident blames employee setup, not a rogue AI",
@@ -542,66 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4117",
       "edition": "evening_wrap",
       "published_at": "2026-12-24T14:46:07+00:00"
-    },
-    {
-      "id": "82d3a79dd2bc",
-      "headline": "Unredacted filing shows Meta employees knew AI answers could drive traffic from publishers",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta quotes Meta employees discussing risks their AI models posed to the websites used for training. One wrote that the company was benefitting from publisher content without sharing the benefits, another said it was disintermediating websites, and one said value to users opposes value to publishers.",
-      "why_it_matters": "Internal acknowledgment of harm to publishers strengthens the legal and reputational risk around training and serving AI answers from third-party content. Companies building on web content should review their sourcing and attribution exposure.",
-      "category": "Enterprise",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-4117",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-24T14:46:07+00:00"
-    },
-    {
-      "id": "d3cd5d84a6bb",
-      "headline": "Palo Alto Networks to buy Israeli startup Terra Security",
-      "summary": "Palo Alto Networks said it will acquire Israeli startup Terra Security for an undisclosed sum, which Calcalist reported as $550 million. Terra's products use AI agents and humans to simulate cyberattacks and stress-test networks and web apps so flaws can be patched early. Palo Alto plans to integrate the software into its product suite to counter AI-driven attacks.",
-      "why_it_matters": "Security vendors are folding agent-driven attack simulation into their platforms as AI-driven attacks increase. Teams that buy security tooling should expect automated vulnerability testing to become a standard feature.",
-      "category": "Security",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
-      "edition": "midday_flash",
-      "published_at": "2026-12-24T06:47:25+00:00"
-    },
-    {
-      "id": "e6b031edacd4",
-      "headline": "Anthropic reportedly run by tens of thousands of agents as humans struggle",
-      "summary": "Anthropic, described as the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up. That is according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "why_it_matters": "A leading lab running largely on agents shows how far agent-led operations can go, and where human oversight may lag. Engineering leaders planning large agent deployments should plan for oversight early.",
-      "category": "Agents",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
-      "edition": "midday_flash",
-      "published_at": "2026-12-24T06:47:25+00:00"
-    },
-    {
-      "id": "7c825765ca73",
-      "headline": "OpenAI previews editable animation made with GPT-Ada in Voyager program",
-      "summary": "OpenAI shared a deeper preview of how artists can use its Voyager models to make fully editable animations. GPT-Ada, one of the first models in the program, writes code and uses professional 3D tools to build characters, environments, and camera movements. Artists can edit each element independently. OpenAI also used GPT-Ada to turn an animated film's world into a playable game.",
-      "why_it_matters": "Access to OpenAI's most advanced capabilities is going first to select companies and research organizations through Voyager. Because each scene element stays editable, code-driven 3D workflows could fit into existing creative production pipelines.",
-      "category": "Models",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/animating-worlds",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
-      "edition": "midday_flash",
-      "published_at": "2026-12-24T06:47:25+00:00"
-    },
-    {
-      "id": "b3ec849ea60b",
-      "headline": "Grammarly parent Superhuman to pay $3 million to $3.5 million in settlement",
-      "summary": "Superhuman, the parent company of Grammarly, agreed to pay $3 million to $3.5 million to settle a class-action lawsuit over its Expert Review AI feature, which used experts' names without permission. Journalist Julia Angwin alleged violations of privacy and publicity rights and of likeness protection laws in New York and California. Grammarly disabled the feature in March.",
-      "why_it_matters": "Using real people's names or likenesses in AI features without permission carries legal and financial exposure. Product teams should review how their AI features attribute content to named individuals.",
-      "category": "Enterprise",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-7cf7",
-      "edition": "midday_flash",
-      "published_at": "2026-12-24T06:47:25+00:00"
     }
   ]
 }
