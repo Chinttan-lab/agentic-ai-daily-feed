@@ -136,7 +136,7 @@ Headline: one plain sentence in sentence case, under 60 characters, with no full
 
 Summary: two short, plain sentences, 22 to 30 words and under 180 characters in total.
 - Say what is new, then the one detail that matters most, such as the price, the limits or who can use it.
-- Use only facts in the announcement. Copy names and numbers exactly. Add no background, dates or opinions.
+- Use only facts in the announcement. Copy names and numbers exactly, and write amounts in digits, such as $5. Add no background, dates or opinions.
 - Never say that something is new, added or better unless the announcement says so. A new version may only keep what the last one had.
 - Say who makes a claim: "Perplexity says it is faster", never "it is faster".
 - Write new sentences. Never reuse a run of words from the announcement.
