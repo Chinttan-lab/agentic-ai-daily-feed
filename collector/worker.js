@@ -1,12 +1,14 @@
 // The round-the-clock watcher, run by Cloudflare. See wrangler.jsonc for the schedule.
 //
 //   /hourly.json  the stories, for the app
+//   /pictures/    the drawings for stories without a photo
 //   /status       when it last checked, which feeds and pages failed, and any error from Claude or X
 
 import { markBreaking } from './breaking.js';
 import { collect } from './collect.js';
 import { updateCompanies } from './companies.js';
 import { keep } from './kept.js';
+import { addPictures, pictureKey, pictureList } from './pictures.js';
 import { addWhy } from './why.js';
 import { addPosts } from './x.js';
 
@@ -14,11 +16,12 @@ const HEADERS = { 'access-control-allow-origin': '*', 'x-content-type-options': 
 
 export default {
   async scheduled(_event, env) {
-    const [earlier, state, companiesBefore, xBefore] = await Promise.all([
+    const [earlier, state, companiesBefore, xBefore, picturesBefore] = await Promise.all([
       env.NEWS.get('feed', 'json'),
       env.NEWS.get('state', 'json'),
       env.NEWS.get('companies', 'json'),
       env.NEWS.get('x', 'json'),
+      env.NEWS.get('pictures', 'json'),
     ]);
     const companies = await updateCompanies(companiesBefore, env.ANTHROPIC_API_KEY);
     if (companies.state.errors.length) console.warn('Company pages', companies.state.errors);
@@ -35,6 +38,7 @@ export default {
     const x = await addPosts(why.stories, xBefore, env.X_BEARER_TOKEN);
     if (x.state?.error) console.warn('X failed', x.state.error);
     feed.stories = x.stories;
+    feed.pictures = pictureList(picturesBefore);
     // The stories go first: if this stops halfway, the next check reads the feeds again.
     if (
       changed ||
@@ -64,6 +68,17 @@ export default {
         breaking_error: breaking.error,
       }),
     );
+
+    // Last, because drawing is slow and the stories must not wait for it.
+    const pictures = await addPictures(feed.stories, env);
+    if (pictures.state?.error) console.warn('Pictures failed', pictures.state.error);
+    const list = pictureList(pictures.state);
+    if (Object.keys(list).join() !== Object.keys(feed.pictures).join()) {
+      await env.NEWS.put('feed', JSON.stringify({ ...feed, pictures: list }));
+    }
+    if (JSON.stringify(pictures.state) !== JSON.stringify(picturesBefore)) {
+      await env.NEWS.put('pictures', JSON.stringify(pictures.state));
+    }
   },
 
   async fetch(request, env) {
@@ -82,11 +97,24 @@ export default {
         },
       });
     }
+    const id = /^\/pictures\/([\w-]{1,64})\.jpg$/.exec(pathname)?.[1];
+    if (id) {
+      const image = await env.NEWS.get(pictureKey(id), 'arrayBuffer');
+      if (!image) return new Response('Not found', { status: 404, headers: HEADERS });
+      return new Response(image, {
+        headers: {
+          ...HEADERS,
+          'content-type': 'image/jpeg',
+          'cache-control': 'public, max-age=604800, immutable',
+        },
+      });
+    }
     if (pathname === '/status') {
-      const [state, companies, x] = await Promise.all([
+      const [state, companies, x, pictures] = await Promise.all([
         env.NEWS.get('state', 'json'),
         env.NEWS.get('companies', 'json'),
         env.NEWS.get('x', 'json'),
+        env.NEWS.get('pictures', 'json'),
       ]);
       return Response.json(
         {
@@ -99,6 +127,8 @@ export default {
             : null,
           companies_failed: companies?.errors ?? [],
           x_error: x?.error ?? null,
+          pictures_today: pictures?.day === new Date().toISOString().slice(0, 10) ? pictures.count : 0,
+          pictures_error: pictures?.error ?? null,
         },
         { headers: { ...HEADERS, 'cache-control': 'no-store' } },
       );

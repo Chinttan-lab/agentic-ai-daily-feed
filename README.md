@@ -39,6 +39,16 @@ Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for on
 - The mark is ours and sits in its own field. The publisher's words stay unchanged.
 - To see which past stories would have been marked: `ANTHROPIC_API_KEY=... node try-breaking.js`, after fetching the `hourly` branch. The "Try breaking news" workflow does this when `breaking.js` changes in a pull request.
 
+### Pictures
+
+The app shows a stock photo when one suits a headline. For other stories `pictures.js` has a picture made (Chintan's choice, 2026-12-29), served at `/pictures/<story id>.jpg`. `pictures` in `/hourly.json` lists them, for edition stories too.
+
+- Claude Sonnet chooses a scene of plain objects that stands for the story, FLUX.2 klein draws it on Cloudflare, and Claude Haiku rejects a drawing with writing, people, logos or obvious mistakes. Never people, places or the news scene itself: nobody may take one for a news photo. The app labels each "AI picture".
+- `photo-rules.js` is a copy of the app's own list of headlines that have a photo. Copy changes over.
+- Limits: 15 tries a UTC day (`MAX_PER_DAY`), 2 for one story, and only stories under two days old. In samples on 2026-12-29 a scene cost about 0.6 US cents, and the drawing fits Cloudflare's free daily allowance. So the most it can cost is about $3 a month, and about $1.50 is expected.
+- A story without a picture keeps the app's headline poster. The GitHub backup makes none. `/status` shows the tries today and any error.
+- To read sample scenes before a change goes live: `ANTHROPIC_API_KEY=... node try-pictures.js`.
+
 ### Funding deals
 
 `deal.js` reads the round out of a funding story's headline and summary, for the app's funding cards, and puts it in a `deal` field: `amount`, `amount_note` ("Over", "Nearly", "About", "Up to"), `round`, `lead` and `valuation`. The last three are empty when the text does not say.
