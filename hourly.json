@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-29T20:33:47+00:00",
+  "updated_at": "2026-12-29T23:47:41+00:00",
   "edition": "hourly",
-  "total_stories": 36,
+  "total_stories": 37,
   "stories": [
+    {
+      "id": "38c697830291",
+      "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "id": "05ae997afa85",
+      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T20:15:00+00:00"
+    },
     {
       "id": "1b541ee49c95",
       "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -333,18 +357,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-27T10:02:27+00:00"
-    },
-    {
-      "id": "61370bd397a6",
-      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T21:30:32+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
