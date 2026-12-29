@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-29T10:44:12+00:00",
+  "updated_at": "2026-12-29T18:18:44+00:00",
   "edition": "hourly",
-  "total_stories": 30,
+  "total_stories": 33,
   "stories": [
+    {
+      "id": "1b541ee49c95",
+      "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "id": "74533c66aa4e",
+      "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "why_it_matters": "",
+      "category": "Open Source",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "id": "cfa353ab78cf",
+      "headline": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "e69ef195ac7c",
+      "headline": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "900408b2c0b8",
+      "headline": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+      "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T11:43:05+00:00"
+    },
+    {
+      "id": "8e994a8a2e4d",
+      "headline": "AI, digital lending and 5G to shape India’s technology sector in 2027 as focus shifts to business value",
+      "summary": "India's technology sector is set to enter 2027 with a sharper focus on translating technological advancements into measurable business outcomes, as artificial intelligence (AI), digital lending, telecom infrastructure and data-driven services reshape industries and business operations.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/5g-technology-india/ai-digital-lending-and-5g-to-shape-indias-technology-sector-in-2027-as-focus-shifts-to-business-value",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T10:17:50+00:00"
+    },
     {
       "id": "ec625fee365a",
       "headline": "AI’s year of math breakthroughs",
@@ -14,6 +86,18 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "id": "592b9065d16d",
+      "headline": "Nearly 40% of India’s data centre capacity is concentrated in water-stressed states: Report",
+      "summary": "The report, titled 'Data Centres & Communities: Enabling India's Digital Growth Through Responsible Coexistence', found that 39.2 per cent of the country's tracked data centre capacity and 41.8 per cent of its estimated water requirement are concentrated in highly water-stressed regions, including Tamil Nadu, Telangana, Uttar Pradesh, Karnataka and Delhi.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-cloud-computing/nearly-40-of-indias-data-centre-capacity-is-concentrated-in-water-stressed-states-report",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T09:52:48+00:00"
     },
     {
       "id": "98c3e913423c",
@@ -225,54 +309,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-26T18:25:12+00:00"
-    },
-    {
-      "id": "005ca0d69dd0",
-      "headline": "CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology",
-      "summary": "CyberPeace has emphasised the need for human oversight of decisions made using artificial intelligence (AI), amid concerns that excessive reliance on automated tools could weaken independent judgment, critical thinking and essential human skills.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-oversight/cyberpeace-pushes-for-human-oversight-of-ai-driven-decisions-flags-risks-of-over-reliance-on-technology",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T14:17:28+00:00"
-    },
-    {
-      "id": "74b540c1fe82",
-      "headline": "STMicroelectronics bundles lasers, photonics and BiCMOS into ST Lumiere for AI data centres",
-      "summary": "STMicroelectronics launched ST Lumiere on 16 December, combining indium phosphide lasers, silicon photonics, BiCMOS and STM32 control chips for optical engines in AI data centres.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "Silicon Canals",
-      "source_url": "https://siliconcanals.com/stmicroelectronics-st-lumiere-optical-engines/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T12:22:13+00:00"
-    },
-    {
-      "id": "4143c2e1ca0f",
-      "headline": "AI pushes global 2026 venture capital mega rounds to record USD 410 billion: S&P Global",
-      "summary": "Artificial intelligence drove global venture capital and private equity mega rounds to a record USD 410.24 billion across 82 deals as of November 30, 2026, according to an S&P Global Market Intelligence report.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-venture-capital-funding/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T11:32:36+00:00"
-    },
-    {
-      "id": "be170cdeaf3d",
-      "headline": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report",
-      "summary": "Global capability centres (GCCs) of oil and gas companies in India are moving beyond traditional back-office functions to undertake high-value engineering, remote operations and artificial intelligence (AI)-driven work, according to McKinsey & Company's December 2026 energy compendium.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-in-oil-gas/oil-and-gas-gccs-in-india-moving-beyond-back-office-work-to-high-value-engineering-and-ai-report",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T11:07:26+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
