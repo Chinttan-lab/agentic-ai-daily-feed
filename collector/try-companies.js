@@ -1,21 +1,43 @@
-// First look at the pages, to learn their layout.
-const UA = 'Mozilla/5.0 (compatible; NewsFeedReader/1.0)';
-const PAGES = [
-  ['https://spacexsi.com/news', 'html'],
-  ['https://spacexsi.com/news/grok-4-7', 'html'],
-  ['https://docs.grok.com/developers/release-notes.md', 'md'],
-  ['https://docs.perplexity.ai/docs/resources/changelog.md', 'md'],
-];
-for (const [url, kind] of PAGES) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) }).catch((e) => e);
-  if (r instanceof Error) { console.log(`\n##### ${url} FAILED ${r.message}`); continue; }
-  const text = await r.text();
-  console.log(`\n##### ${url} -> ${r.url} ${r.status} ${r.headers.get('content-type')} etag=${r.headers.get('etag')} length=${text.length}`);
-  if (kind === 'md') console.log(text.slice(0, 5000));
-  else {
-    console.log((text.match(/<(?:meta|title|link rel="(?:canonical|alternate))[^>]*>/g) ?? []).slice(0, 30).join('\n').slice(0, 4000));
-    const body = text.replace(/<(script|style|svg)\b[^]*?<\/\1>/g, '').replace(/ (class|style)="[^"]*"/g, '');
-    const at = Math.max(0, body.search(/<main|<h1/));
-    console.log(body.slice(at, at + 6000));
-  }
-}
+// Writes stories from the newest announcements on each page, to read before a change goes
+// live. It costs a few US cents at most:
+//   ANTHROPIC_API_KEY=... node try-companies.js
+
+import Anthropic from '@anthropic-ai/sdk';
+import { PAGES, readPage, readText, toStory, write } from './companies.js';
+import { addWhy } from './why.js';
+
+const EACH = 8;
+const key = process.env.ANTHROPIC_API_KEY;
+const client = key ? new Anthropic({ apiKey: key }) : null;
+if (!client) console.log('No key saved, so nothing is written');
+
+await Promise.all(
+  PAGES.map(async (page) => {
+    const lines = [`\n##### ${page.url}`];
+    try {
+      const items = await readPage(page);
+      lines.push(`${items.length} announcements`);
+      const results = await Promise.all(
+        items.slice(0, EACH).map(async (item) => {
+          const text = await readText(item);
+          const story = client && (await write(client, page.source, item.title, text));
+          return { item, text, story: story && toStory(page, item, story, item.date ?? Date.now()), raw: story };
+        }),
+      );
+      const { stories } = await addWhy(results.map(({ story }) => story).filter(Boolean), {}, key);
+      const why = new Map(stories.map((story) => [story.id, story.why_it_matters]));
+      for (const { item, text, story, raw } of results) {
+        lines.push(`\n- ${item.title} (${text.length} characters)`);
+        if (!story) lines.push(raw === false ? '  not news' : '  no usable story');
+        else {
+          lines.push(`  ${story.category} | ${story.headline}`, `  ${story.summary}`);
+          lines.push(`  WHY: ${why.get(story.id) || '(none)'}`, `  ${story.source_url}`);
+        }
+      }
+    } catch (error) {
+      lines.push(`FAILED: ${error.message}`);
+      process.exitCode = 1;
+    }
+    console.log(lines.join('\n'));
+  }),
+);
