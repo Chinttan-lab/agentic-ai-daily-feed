@@ -17,7 +17,7 @@ Public files for the Agentic AI Daily app.
 
 If a feed fails, the others still update. The watcher asks each publisher only for what changed since its last check.
 
-For publishers' feeds, the collector never opens article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
+For publishers' feeds, the collector never opens article pages. The headline and summary are the publisher's own words, with its name and a link. A story must link to one of the publisher's own sites, listed as `sites` beside each feed, so a feed that moves shows as failed in `/status`. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
 ### Why it matters
 

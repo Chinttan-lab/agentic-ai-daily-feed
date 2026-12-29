@@ -25,7 +25,7 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: collector/package-lock.json
-      - run: npm ci --omit=dev
+      - run: npm ci --omit=dev --ignore-scripts
         working-directory: collector
 
       # The stories live on their own branch. Commits here can then never get in the way

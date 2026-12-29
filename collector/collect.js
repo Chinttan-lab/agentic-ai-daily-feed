@@ -14,33 +14,79 @@ import { addDeals } from './deal.js';
 const COMMUNITY = 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/';
 const TRIBUNE = 'https://publish.tribuneindia.com/newscategory/';
 
-// aiOnly keeps only stories about AI. category files every story in a feed under one topic,
-// for feeds that hold nothing else. A story in two feeds is kept from the first one listed.
+// Every address on the .google ending belongs to Google.
+const GOOGLE = ['google', 'google.com'];
+
+// A story is used only if it links to one of its publisher's own sites. aiOnly keeps only
+// stories about AI. category files every story in a feed under one topic, for feeds that hold
+// nothing else. A story in two feeds is kept from the first one listed.
 export const FEEDS = [
-  { source: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
+  { source: 'OpenAI', sites: ['openai.com'], url: 'https://openai.com/news/rss.xml' },
   // These three publish no feed. The community feeds link to their own sites.
-  { source: 'Anthropic', url: `${COMMUNITY}feed_anthropic_news.xml` },
-  { source: 'Claude', url: `${COMMUNITY}feed_claude.xml` },
-  { source: 'AI at Meta', url: `${COMMUNITY}feed_meta_ai.xml` },
-  { source: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml' },
-  { source: 'Google', url: 'https://blog.google/innovation-and-ai/technology/ai/rss/' },
-  { source: 'Mistral AI', url: 'https://mistral.ai/news/rss' },
-  { source: 'NVIDIA', url: 'https://blogs.nvidia.com/feed/', aiOnly: true },
-  { source: 'TechCrunch', url: 'https://techcrunch.com/category/artificial-intelligence/feed/' },
+  { source: 'Anthropic', sites: ['anthropic.com'], url: `${COMMUNITY}feed_anthropic_news.xml` },
+  {
+    source: 'Claude',
+    sites: ['claude.com', 'claude.dev', 'anthropic.com'],
+    url: `${COMMUNITY}feed_claude.xml`,
+  },
+  { source: 'AI at Meta', sites: ['meta.com'], url: `${COMMUNITY}feed_meta_ai.xml` },
+  { source: 'Google DeepMind', sites: GOOGLE, url: 'https://deepmind.google/blog/rss.xml' },
+  {
+    source: 'Google',
+    sites: GOOGLE,
+    url: 'https://blog.google/innovation-and-ai/technology/ai/rss/',
+  },
+  { source: 'Mistral AI', sites: ['mistral.ai'], url: 'https://mistral.ai/news/rss' },
+  { source: 'NVIDIA', sites: ['nvidia.com'], url: 'https://blogs.nvidia.com/feed/', aiOnly: true },
+  {
+    source: 'TechCrunch',
+    sites: ['techcrunch.com'],
+    url: 'https://techcrunch.com/category/artificial-intelligence/feed/',
+  },
   // These four bring the funding rounds. Silicon Canals covers other tech news too.
-  { source: 'TechCrunch', url: 'https://techcrunch.com/category/venture/feed/', aiOnly: true },
-  { source: 'TechCrunch', url: 'https://techcrunch.com/tag/fundraising/feed/', aiOnly: true },
+  {
+    source: 'TechCrunch',
+    sites: ['techcrunch.com'],
+    url: 'https://techcrunch.com/category/venture/feed/',
+    aiOnly: true,
+  },
+  {
+    source: 'TechCrunch',
+    sites: ['techcrunch.com'],
+    url: 'https://techcrunch.com/tag/fundraising/feed/',
+    aiOnly: true,
+  },
   {
     source: 'EU-Startups',
+    sites: ['eu-startups.com'],
     url: 'https://www.eu-startups.com/category/fundin/feed/',
     aiOnly: true,
     category: 'Funding',
   },
-  { source: 'Silicon Canals', url: 'https://siliconcanals.com/feed/', aiOnly: true },
-  { source: 'The Rundown AI', url: 'https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml' },
-  { source: 'AI Weekly', url: 'https://aiweekly.co/feed' },
-  { source: 'The Tribune', url: `${TRIBUNE}science-technology/feed/`, aiOnly: true },
-  { source: 'The Tribune', url: `${TRIBUNE}business/feed/`, aiOnly: true },
+  {
+    source: 'Silicon Canals',
+    sites: ['siliconcanals.com'],
+    url: 'https://siliconcanals.com/feed/',
+    aiOnly: true,
+  },
+  {
+    source: 'The Rundown AI',
+    sites: ['therundown.ai', 'therundownai.beehiiv.com'],
+    url: 'https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml',
+  },
+  { source: 'AI Weekly', sites: ['aiweekly.co'], url: 'https://aiweekly.co/feed' },
+  {
+    source: 'The Tribune',
+    sites: ['tribuneindia.com'],
+    url: `${TRIBUNE}science-technology/feed/`,
+    aiOnly: true,
+  },
+  {
+    source: 'The Tribune',
+    sites: ['tribuneindia.com'],
+    url: `${TRIBUNE}business/feed/`,
+    aiOnly: true,
+  },
 ];
 
 // Customer stories and paid articles are advertising rather than news.
@@ -59,6 +105,9 @@ export const MAX_STORIES = 80;
 // Leaves room for the other topics, because funding stories stay so much longer.
 export const MAX_FUNDING = 30;
 const MAX_SUMMARY = 600;
+const MAX_HEADLINE = 300;
+/** Far more than any feed holds. Reading stops there. */
+const MAX_BYTES = 10_000_000;
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; NewsFeedReader/1.0)';
 
@@ -109,10 +158,15 @@ function xmlText(node) {
   return decodeXML(String(value['#text'] ?? '')) + list(value['#cdata']).join('');
 }
 
+// Control characters, and marks that make text read in a different order than it is written.
+const HIDDEN = /[\0-\x08\x0e-\x1f\x7f-\x9f\u202a-\u202e\u2066-\u2069]/g;
+
 /** Text without tags or doubled spaces. The words themselves are never changed. */
 export function plain(value) {
-  const text = value.replace(/<(script|style)\b[^]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ');
-  return decodeHTML(text).replace(/\s+/g, ' ').trim();
+  const text = value
+    .replace(/<(script|style)\b[^]*?(?:<\/\1>|$)/gi, ' ')
+    .replace(/<[^<>]+>/g, ' ');
+  return decodeHTML(text).replace(HIDDEN, '').replace(/\s+/g, ' ').trim();
 }
 
 /** The address without tracking tags or a trailing slash, to spot repeats. */
@@ -141,17 +195,41 @@ function entryLink(entry) {
   return (atom ? decodeXML(atom['@href']) : xmlText(entry.link)).trim();
 }
 
+/** The address if it is a safe one on the publisher's own site, else null. */
+export function ownLink(link, sites) {
+  if (!URL.canParse(link)) return null;
+  const url = new URL(link);
+  if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
+  const own = sites.some((site) => url.hostname === site || url.hostname.endsWith(`.${site}`));
+  return own ? url.href : null;
+}
+
+/** The text of an answer, unless it is far larger than it should be. */
+export async function readText(response, limit = MAX_BYTES) {
+  const decoder = new TextDecoder();
+  let size = 0;
+  let text = '';
+  for await (const chunk of response.body ?? []) {
+    size += chunk.byteLength;
+    if (size > limit) throw new Error('it is too large');
+    text += decoder.decode(chunk, { stream: true });
+  }
+  return text + decoder.decode();
+}
+
 /** One feed entry as an app story, or null if it should not be shown. */
-function readEntry({ source, aiOnly, category }, entry, now) {
-  const link = entryLink(entry);
+function readEntry({ source, sites, aiOnly, category }, entry, now) {
+  const link = ownLink(entryLink(entry), sites);
   const title = plain(xmlText(entry.title));
   const date = entry.pubDate ?? entry.published ?? entry['dc:date'] ?? entry.updated;
   const published = Date.parse(xmlText(date).trim());
-  if (!title || Number.isNaN(published)) return null;
-  if (!/^https?:\/\//i.test(link) || !URL.canParse(link) || SKIP_LINK.test(link)) return null;
+  if (!title || title.length > MAX_HEADLINE || Number.isNaN(published)) return null;
+  if (!link || SKIP_LINK.test(link)) return null;
   if (SPONSORED.test(title)) return null;
 
-  let summary = plain(xmlText(entry.description ?? entry.summary)).replace(FEED_FOOTER, '');
+  let summary = plain(xmlText(entry.description ?? entry.summary));
+  // Longer text is a whole article, footer or not.
+  if (summary.length < 5000) summary = summary.replace(FEED_FOOTER, '');
   // Some feeds repeat the headline here, and some put in the whole article. Neither is a
   // summary, and cutting an article short would change the publisher's words.
   if (summary === title || summary.length > MAX_SUMMARY) summary = '';
@@ -176,6 +254,10 @@ export function parseFeed(feed, xml, now) {
   const root = parser.parse(xml);
   const entries = list(root.rss?.channel?.item ?? root.feed?.entry ?? root['rdf:RDF']?.item);
   if (!entries.length) throw new Error('it has no entries');
+  // A changed address must show up as a failed feed, not as a publisher gone quiet.
+  if (!entries.some((entry) => ownLink(entryLink(entry), feed.sites))) {
+    throw new Error("no entry links to the publisher's own site");
+  }
   return entries.map((entry) => readEntry(feed, entry, now)).filter(Boolean);
 }
 
@@ -192,7 +274,7 @@ async function readFeed(feed, seen, now) {
     if (response.status === 304) return { stories: [], seen };
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return {
-      stories: parseFeed(feed, await response.text(), now),
+      stories: parseFeed(feed, await readText(response), now),
       seen: {
         etag: response.headers.get('etag'),
         modified: response.headers.get('last-modified'),

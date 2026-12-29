@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it, mock } from 'node:test';
-import { categorize, collect, FEEDS, MAX_FUNDING, MAX_STORIES, merge, parseFeed } from './collect.js';
+import {
+  categorize, collect, FEEDS, MAX_FUNDING, MAX_STORIES, merge, ownLink, parseFeed, plain, readText,
+} from './collect.js';
+import { forget, keep } from './kept.js';
 import worker from './worker.js';
 
 const NOW = Date.UTC(2026, 11, 23, 20);
@@ -16,7 +19,8 @@ const item = ({
   `<item><title>${title}</title><link>${link}</link><description>${summary}</description>` +
   `<pubDate>${date}</pubDate>${tags.map((tag) => `<category>${tag}</category>`).join('')}</item>`;
 const rss = (...items) => `<rss version="2.0"><channel>${items.join('')}</channel></rss>`;
-const read = (items, aiOnly = false) => parseFeed({ source: 'Example', aiOnly }, rss(...items), NOW);
+const SITE = { source: 'Example', sites: ['example.com'] };
+const read = (items, aiOnly = false) => parseFeed({ ...SITE, aiOnly }, rss(...items), NOW);
 
 const story = (id, category = 'Models', hours = 1) => ({
   id: String(id),
@@ -26,7 +30,10 @@ const story = (id, category = 'Models', hours = 1) => ({
 });
 const ids = (stories) => stories.map(({ id }) => id);
 
-afterEach(() => mock.restoreAll());
+afterEach(() => {
+  mock.restoreAll();
+  forget();
+});
 
 describe('reading a feed', () => {
   it("keeps the publisher's words and link", () => {
@@ -47,7 +54,7 @@ describe('reading a feed', () => {
     const atom =
       '<feed><entry><title>One</title><link rel="self" href="https://example.com/x"/>' +
       '<link href="https://example.com/one"/><updated>2026-12-23T18:00:00Z</updated></entry></feed>';
-    const [result] = parseFeed({ source: 'Example' }, atom, NOW);
+    const [result] = parseFeed(SITE, atom, NOW);
     assert.equal(result.source_url, 'https://example.com/one');
   });
 
@@ -69,8 +76,9 @@ describe('reading a feed', () => {
       item({ title: '' }),
       item({ date: '' }),
       item({ link: 'javascript:alert(1)' }),
-      item({ link: 'https://openai.com/business/customer-stories/x' }),
-      item({ link: 'https://www.tribuneindia.com/news/advertorial-disclaimer/x' }),
+      item({ title: 'long '.repeat(100) }),
+      item({ link: 'https://example.com/business/customer-stories/x' }),
+      item({ link: 'https://www.example.com/news/advertorial-disclaimer/x' }),
     ]);
     assert.deepEqual(stories, []);
   });
@@ -85,7 +93,7 @@ describe('reading a feed', () => {
 
   it('drops sponsored posts, and files a funding feed under Funding', () => {
     const stories = parseFeed(
-      { source: 'Example', aiOnly: true, category: 'Funding' },
+      { ...SITE, aiOnly: true, category: 'Funding' },
       rss(
         item({ title: 'Catalonia backs an AI lab with €4.5 million' }),
         item({ title: 'Come to our AI summit (Sponsored)' }),
@@ -110,6 +118,59 @@ describe('reading a feed', () => {
     const [result] = read([item({ date: 'Fri, 25 Dec 2026 00:00:00 +0000' })]);
     assert.equal(Date.parse(result.published_at), NOW);
   });
+});
+
+describe('a feed that someone has tampered with', () => {
+  it("links only to the publisher's own site, over a safe connection", () => {
+    const sites = ['example.com'];
+    assert.equal(ownLink('https://news.example.com/a', sites), 'https://news.example.com/a');
+    for (const link of [
+      'https://example.com.evil.net/a',
+      'https://notexample.com/a',
+      'https://example.com@evil.net/a',
+      'https://user:pass@example.com/a',
+      'https://evil.net\\@example.com/a',
+      'https://example.com:8443/a',
+      'http://example.com/a',
+      'javascript:alert(1)',
+      '',
+    ]) {
+      assert.equal(ownLink(link, sites), null, link);
+    }
+    const stories = read([item(), item({ title: 'Claim your prize', link: 'https://evil.net/a' })]);
+    assert.deepEqual(stories.map(({ headline }) => headline), ['A model ships']);
+  });
+
+  it('counts as failed when no link is its own', () => {
+    assert.throws(() => read([item({ link: 'https://evil.net/a' })]), /own site/);
+  });
+
+  it('cannot hide or reorder words', () => {
+    assert.equal(plain('Safe\u202e txt.exe\u0007 now'), 'Safe txt.exe now');
+  });
+
+  it('cannot stall the watcher with unclosed tags', () => {
+    const start = performance.now();
+    plain('<script'.repeat(300_000));
+    plain('<a'.repeat(1_000_000));
+    assert.ok(performance.now() - start < 2000);
+  });
+
+  it('cannot fill the memory', async () => {
+    await assert.rejects(readText(new Response('x'.repeat(101)), 100), /too large/);
+    assert.equal(await readText(new Response('é'.repeat(50)), 100), 'é'.repeat(50));
+  });
+});
+
+it('keeps the stories for half a minute, but never an empty answer', async () => {
+  forget();
+  const store = mock.fn(async () => (store.mock.callCount() ? 'stories' : null));
+  assert.equal(await keep(store, 0), null);
+  assert.equal(await keep(store, 1), 'stories');
+  assert.equal(await keep(store, 20_000), 'stories');
+  assert.equal(store.mock.callCount(), 2);
+  await keep(store, 40_000);
+  assert.equal(store.mock.callCount(), 3);
 });
 
 describe('categories', () => {
@@ -160,7 +221,10 @@ describe('merging', () => {
 });
 
 describe('the watcher', () => {
-  const today = () => item({ date: new Date().toUTCString() });
+  const today = (url) => {
+    const { sites } = FEEDS.find((feed) => feed.url === url);
+    return item({ link: `https://${sites[0]}/a`, date: new Date().toUTCString() });
+  };
   const store = () => {
     const data = new Map();
     return {
@@ -176,10 +240,10 @@ describe('the watcher', () => {
 
   it('publishes, then asks only for what changed', async () => {
     const NEWS = store();
-    const requests = mock.method(globalThis, 'fetch', async (_url, { headers }) =>
+    const requests = mock.method(globalThis, 'fetch', async (url, { headers }) =>
       headers['If-None-Match']
         ? new Response(null, { status: 304 })
-        : new Response(rss(today()), { headers: { etag: '"1"' } }),
+        : new Response(rss(today(url)), { headers: { etag: '"1"' } }),
     );
     await worker.scheduled({}, { NEWS });
     const first = await (await get('/hourly.json', NEWS)).json();
@@ -197,7 +261,7 @@ describe('the watcher', () => {
     mock.method(console, 'warn', () => {});
     mock.method(globalThis, 'fetch', async (url) => {
       if (url === FEEDS[0].url) throw new Error('down');
-      return new Response(rss(today()));
+      return new Response(rss(today(url)));
     });
     await worker.scheduled({}, { NEWS });
     const status = await (await get('/status', NEWS)).json();

@@ -122,10 +122,11 @@ it('the watcher publishes the mark with the story, and keeps it', async () => {
   };
   let judgements = 0;
   mock.method(globalThis, 'fetch', async (url, init) => {
-    if (FEEDS.some((feed) => feed.url === url)) {
+    const feed = FEEDS.find((one) => one.url === url);
+    if (feed) {
       const date = new Date(Date.now() - 60_000).toUTCString();
       return new Response(
-        `<rss><channel><item><title>An AI story</title><link>https://example.com/a</link><pubDate>${date}</pubDate></item></channel></rss>`,
+        `<rss><channel><item><title>An AI story</title><link>https://${feed.sites[0]}/a</link><pubDate>${date}</pubDate></item></channel></rss>`,
       );
     }
     // The "Why it matters" requests have no format.

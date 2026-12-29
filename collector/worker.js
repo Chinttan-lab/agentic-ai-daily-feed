@@ -6,6 +6,7 @@
 import { markBreaking } from './breaking.js';
 import { collect } from './collect.js';
 import { updateCompanies } from './companies.js';
+import { keep } from './kept.js';
 import { addWhy } from './why.js';
 import { addPosts } from './x.js';
 
@@ -71,7 +72,7 @@ export default {
     }
     const { pathname } = new URL(request.url);
     if (pathname === '/hourly.json') {
-      const feed = await env.NEWS.get('feed');
+      const feed = await keep(() => env.NEWS.get('feed'));
       if (!feed) return new Response('No stories yet', { status: 503, headers: HEADERS });
       return new Response(feed, {
         headers: {
