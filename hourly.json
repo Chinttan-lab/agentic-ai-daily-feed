@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-29T03:04:16+00:00",
+  "updated_at": "2026-12-29T10:44:12+00:00",
   "edition": "hourly",
   "total_stories": 30,
   "stories": [
+    {
+      "id": "ec625fee365a",
+      "headline": "AI’s year of math breakthroughs",
+      "summary": "PLUS: Explain a confusing business metric with AI",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Rundown AI",
+      "source_url": "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "id": "98c3e913423c",
+      "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+      "summary": "The growing use of artificial intelligence agents that can make decisions and execute actions with limited human intervention is raising fresh concerns over accountability, customer protection and the ability of banks to supervise automated systems, the Reserve Bank of India (RBI) has said.",
+      "why_it_matters": "",
+      "category": "Agents",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T07:42:48+00:00"
+    },
     {
       "id": "758f553da310",
       "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -249,30 +273,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-26T11:07:26+00:00"
-    },
-    {
-      "id": "846f7c12c4c7",
-      "headline": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
-      "summary": "Retail banks may have to transform their mobile applications into conversational AI platforms to prevent independent technology companies from becoming the primary gateway to financial services, with 57 per cent of customers willing to consider using third-party AI agents if their banks do not offer similar services, according to a report by McKinsey.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-powered-banking-interfaces/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T09:52:28+00:00"
-    },
-    {
-      "id": "c3ea5fc58590",
-      "headline": "AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey",
-      "summary": "Artificial intelligence tools are expected to move beyond helping consumers discover and compare products to completing purchases on their behalf, creating a new competitive battleground for retailers and consumer brands as shopping increasingly shifts towards AI-powered platforms, McKinsey said in its latest report.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/agentic-commerce/ai-shopping-agents-set-to-reshape-consumer-buying-forcing-brands-to-rethink-digital-visibility-mckinsey",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T09:37:35+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
