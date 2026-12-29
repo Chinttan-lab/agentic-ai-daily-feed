@@ -74,7 +74,8 @@ Site terms, read 2026-12-29. This is our own reading, not legal advice.
 
 `x.js` looks for xAI's own post about a story from its news page, and puts the post's address in `x_url` so that the app can link to it. It uses X's [paid API](https://docs.x.com/x-api/getting-started/pricing) and the `X_BEARER_TOKEN` secret.
 
-- It searches only while such a story is showing, about three days each. X charges $0.005 for a post, normally once a day, so this costs a few US cents a month.
+- It searches only while such a story is showing, about three days each. X charges $0.005 for a post, normally once a day, so this should cost a few US cents a month.
+- The watcher adds up what it reads and stops for the month before $10 (`MONTHLY_DOLLARS`, Chintan's limit). `/status` then shows "monthly limit reached". It is an estimate, so compare it with X's console now and then.
 - Do not set a low spending limit in X's console: the newsroom posts through the same X account, and could be blocked too.
 - Never write stories from the text of posts. X's [agreement](https://docs.x.com/developer-terms/agreement) allows changing posts only to format them, and bars derivative works. The text is never stored, logged or served.
 
