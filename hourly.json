@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T18:18:44+00:00",
+  "updated_at": "2026-12-29T20:33:47+00:00",
   "edition": "hourly",
-  "total_stories": 33,
+  "total_stories": 36,
   "stories": [
     {
       "id": "1b541ee49c95",
@@ -28,6 +28,30 @@
       "published_at": "2026-12-29T15:45:00+00:00"
     },
     {
+      "id": "ecc8e82112ee",
+      "headline": "US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions",
+      "summary": "US equity markets traded lower on Tuesday amid impending restrictions on advanced artificial intelligence (AI) chip exports to China, rising Treasury yields and geopolitical tensions between the United States and Cuba.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/dow-jones-industrial-average/us-markets-trade-lower-amid-ai-chip-export-concerns-rising-treasury-yields-and-geopolitical-tensions",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T15:27:46+00:00"
+    },
+    {
+      "id": "01753b2757b3",
+      "headline": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed",
+      "summary": "Google suffered a cyberattack on December 24 and 25, 2026, in which an attacker obtained copies of code from two of its widely available Gemini artificial intelligence (AI) models by exploiting a vulnerability involving an employee credential, parent company Alphabet Inc. disclosed in a regulatory filing on Tuesday.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-model-theft/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T15:13:01+00:00"
+    },
+    {
       "id": "cfa353ab78cf",
       "headline": "60 of our biggest announcements in 2026",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
@@ -50,6 +74,30 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "d8c3b5ec7b01",
+      "headline": "Parliamentary panel calls for AI-based surveillance, time-bound action to curb illegal mining",
+      "summary": "A Parliamentary Standing Committee has recommended strengthening India's mining surveillance mechanism through artificial intelligence (AI)-based change detection, satellite imagery and automated monitoring to ensure faster identification and enforcement action against illegal mining across the country.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-based-surveillance/parliamentary-panel-calls-for-ai-based-surveillance-time-bound-action-to-curb-illegal-mining",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T14:57:40+00:00"
+    },
+    {
+      "id": "2bd5854aae65",
+      "headline": "India’s limited exposure to AI stocks could become an advantage in 2027, but a global AI crash remains a risk: SBI MF",
+      "summary": "India's limited exposure to artificial intelligence (AI)-linked stocks, which contributed to the underperformance of its equity markets in 2026, could turn into an advantage in 2027 as global investors diversify away from technology stocks, according to a report by SBI Mutual Fund.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-investment-boom-risks/indias-limited-exposure-to-ai-stocks-could-become-an-advantage-in-2027-but-a-global-ai-crash-remains-a-risk-sbi-mf",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-29T13:27:49+00:00"
     },
     {
       "id": "900408b2c0b8",
@@ -297,18 +345,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-26T21:30:32+00:00"
-    },
-    {
-      "id": "c342217317bf",
-      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-26T18:25:12+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
