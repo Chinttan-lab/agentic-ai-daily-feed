@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it, mock } from 'node:test';
 import { FEEDS, merge } from './collect.js';
+import { forget } from './kept.js';
 import { addWhy, MAX_PER_CHECK, MAX_TRIES, problem } from './why.js';
 import worker from './worker.js';
 
@@ -104,10 +105,11 @@ it('the watcher publishes a story at once, and its line when Claude answers agai
   };
   let up = false;
   mock.method(globalThis, 'fetch', async (url) => {
-    if (!FEEDS.some((feed) => feed.url === url)) return up ? reply() : new Response('', { status: 400 });
+    const feed = FEEDS.find((one) => one.url === url);
+    if (!feed) return up ? reply() : new Response('', { status: 400 });
     const date = new Date(Date.now() - 60_000).toUTCString();
     return new Response(
-      `<rss><channel><item><title>An AI story</title><link>https://example.com/a</link><pubDate>${date}</pubDate></item></channel></rss>`,
+      `<rss><channel><item><title>An AI story</title><link>https://${feed.sites[0]}/a</link><pubDate>${date}</pubDate></item></channel></rss>`,
     );
   });
   const get = async (path) =>
@@ -120,6 +122,7 @@ it('the watcher publishes a story at once, and its line when Claude answers agai
 
   up = true;
   await worker.scheduled({}, env);
+  forget(); // Half a minute passes.
   assert.equal((await get('/hourly.json')).stories[0].why_it_matters, LINE);
   assert.equal((await get('/status')).why_error, null);
 });

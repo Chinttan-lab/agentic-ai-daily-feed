@@ -210,8 +210,8 @@ describe('the watcher', () => {
     const env = { NEWS: NEWS_STORE, ANTHROPIC_API_KEY: 'key' };
     // What the X cards left behind.
     data.set('x', JSON.stringify({ posts: [{ text: 'A post' }], tried_at: 5 }));
-    const feed = `<rss><channel><item><title>A</title><link>https://example.com/a</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
-    const feeds = Object.fromEntries(FEEDS.map(({ url }) => [url, feed]));
+    const feed = (site) => `<rss><channel><item><title>A</title><link>https://${site}/a</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+    const feeds = Object.fromEntries(FEEDS.map(({ url, sites }) => [url, feed(sites[0])]));
     mock.method(console, 'warn', () => {});
     web({ ...feeds, ...pages() });
     await worker.scheduled({}, env);

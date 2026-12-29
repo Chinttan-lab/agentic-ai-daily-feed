@@ -7,7 +7,7 @@
 import { createHash } from 'node:crypto';
 import Anthropic from '@anthropic-ai/sdk';
 import { decodeHTML } from 'entities';
-import { plain } from './collect.js';
+import { plain, readText } from './collect.js';
 import { numbers } from './why.js';
 
 const MODEL = 'claude-haiku-5-5';
@@ -101,7 +101,7 @@ async function get(url) {
     signal: AbortSignal.timeout(20_000),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  return response.text();
+  return readText(response);
 }
 
 export async function readPage(page) {
