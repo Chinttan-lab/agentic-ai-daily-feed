@@ -213,7 +213,7 @@ function isCurrent(story, now) {
 export function merge(fresh, earlier, now) {
   const seen = new Set();
   const current = [];
-  // Our own line is not in the publisher's feed, so it has to be carried over.
+  // Our own line and our "Breaking" mark are not in the publisher's feed, so they are carried over.
   const before = new Map(earlier.map((story) => [story.id, story]));
   for (const story of [...fresh, ...earlier]) {
     const headline = story.headline.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -221,9 +221,11 @@ export function merge(fresh, earlier, now) {
     seen.add(story.id).add(headline);
     const old = before.get(story.id);
     const same = old?.headline === story.headline && old.summary === story.summary;
-    current.push(
-      same && old.why_it_matters ? { ...story, why_it_matters: old.why_it_matters } : story,
-    );
+    current.push({
+      ...story,
+      ...(same && old.why_it_matters && { why_it_matters: old.why_it_matters }),
+      ...(old?.breaking_until && { breaking_until: old.breaking_until }),
+    });
   }
   current.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
   let funding = 0;

@@ -29,6 +29,16 @@ Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for on
 - The GitHub backup writes no lines.
 - To read sample lines before a change goes live: `ANTHROPIC_API_KEY=... node try-why.js`.
 
+### Breaking news
+
+`breaking.js` marks the rare major story with `breaking_until`, a time four hours ahead. Until then the app gives it a red "Breaking" label and pins it to the top of "All" (Chintan's choice, 2026-12-29).
+
+- Claude Haiku judges each new story once, from the headline and summary. The kinds that can count are listed at the top of the file: a flagship model launch, a round or takeover of $1 billion or more, a serious breach, a law or order that is decided, a big outage, or a chief executive leaving.
+- Code keeps the limits: at most 2 in any 24 hours, only news under 6 hours old, and one mark for one event. Feeds that give only a date get 24 hours.
+- If the Claude API fails nothing is marked, stories still publish, and `/status` shows `breaking_error`. The GitHub backup marks nothing.
+- The mark is ours and sits in its own field. The publisher's words stay unchanged.
+- To see which past stories would have been marked: `ANTHROPIC_API_KEY=... node try-breaking.js`, after fetching the `hourly` branch. The "Try breaking news" workflow does this when `breaking.js` changes in a pull request.
+
 ### Funding deals
 
 `deal.js` reads the round out of a funding story's headline and summary, for the app's funding cards, and puts it in a `deal` field: `amount`, `amount_note` ("Over", "Nearly", "About", "Up to"), `round`, `lead` and `valuation`. The last three are empty when the text does not say.
