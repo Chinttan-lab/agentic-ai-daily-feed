@@ -17,7 +17,7 @@ Public files for the Agentic AI Daily app.
 
 If a feed fails, the others still update. The watcher asks each publisher only for what changed since its last check.
 
-The collector reads feeds only, never article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
+For publishers' feeds, the collector never opens article pages. The headline and summary are the publisher's own words, with its name and a link. Stories stay for 3 days, and funding stories for 21, up to the newest 30.
 
 ### Why it matters
 
@@ -49,21 +49,34 @@ Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for on
 
 The watcher needs Cloudflare's Workers Paid plan, from $5 a month. The backup is free.
 
+### Stories from company pages
+
+`companies.js` writes short stories about xAI's (now SpaceXSI) and Perplexity's own announcements, because those companies publish no feed. Chintan chose this on 2026-12-29, in place of cards that showed posts from X.
+
+- Every ten minutes the watcher reads xAI's [news](https://spacexsi.com/news) and [release notes](https://docs.grok.com/developers/release-notes), and Perplexity's [changelog](https://docs.perplexity.ai/docs/resources/changelog). For each new entry, Claude Haiku decides whether it is news and writes a headline and summary in our own words.
+- These stories have `ai_written: true`, and the app must say so. The source is always credited and linked.
+- A story is thrown away if it has a number that the announcement does not, or nine words in a row from it. The model is told why and asked once more, over up to three checks.
+- The changelogs give no day, so the first look at a page only notes what is there. When more than six entries are new at once, the page was probably rebuilt, and none is used.
+- `/status` shows the last check and any page that failed. The GitHub backup does not write these stories.
+- To read samples before a change goes live: `ANTHROPIC_API_KEY=... node try-companies.js`. The "Try company stories" workflow does the same.
+
+Site terms, read 2026-12-29. This is our own reading, not legal advice.
+
+| Company | Used | Why |
+| --- | --- | --- |
+| xAI (SpaceXSI) | Yes | [robots.txt](https://spacexsi.com/robots.txt) signals `ai-input=yes`. Its [usage policy](https://spacexsi.com/legal/acceptable-use-policy) bars "unauthorized" automated access, so stop if it objects. |
+| Perplexity | Yes | The [robots.txt](https://docs.perplexity.ai/robots.txt) of its docs signals `ai-input=yes`. Its main terms could not be opened. |
+| DeepSeek | No | [Terms](https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html), 3.5(3), bar robots that copy its content. Permission to be asked. |
+| Kimi | No | [Terms](https://platform.kimi.ai/docs/agreement/modeluse.md), 3.4(9), bar extracting data other than through the API, and cover its website and docs. Permission to be asked. |
+| Manus | No | Its terms would not load |
+
 ### X
 
-`x.js` reads the X accounts of xAI, DeepSeek, Kimi, Manus and Perplexity, which publish no feed (Chintan's choice, 2026-12-29). It uses X's [paid API](https://docs.x.com/x-api/getting-started/pricing) and the `X_BEARER_TOKEN` secret.
+`x.js` looks for xAI's own post about a story from its news page, and puts the post's address in `x_url` so that the app can link to it. It uses X's [paid API](https://docs.x.com/x-api/getting-started/pricing) and the `X_BEARER_TOKEN` secret.
 
-- The watcher looks for new posts every ten minutes. Once an hour it reads the last three days again, so deleted posts disappear. If that fails for a day, no posts are shown. `/status` gives the last check and any error.
-- A post, a picture and an account cost $0.005, $0.005 and $0.01, normally once a day each. The watcher adds this up and stops for the month at $10 (`MONTHLY_DOLLARS`). It is an estimate, so compare it with X's console now and then. Do not set a low spending limit there: the newsroom posts through the same X account, and could be blocked too.
-- Replies, reposts and quotes are left out, and so are posts too long to show whole on a small phone.
-- The "Try X" workflow shows what a change would find. Its logs are public, so it never prints the text of a post.
-
-X's [policy](https://docs.x.com/developer-terms/policy), [agreement](https://docs.x.com/developer-terms/agreement) and [display rules](https://docs.x.com/developer-terms/display-requirements), read 2026-12-29, ask for this:
-
-- Post text is not for public copies. Keep it out of this repository, its logs, the `hourly` branch and `hourly.json`. `/x.json` answers only the app's own requests. That header keeps out casual copying, but it is not a secret.
-- Each post is shown whole and unchanged, with the account's picture, name and @username, the X logo, the time, and a link to the post. No AI note, share or save button goes on it.
-- Ads are clearly separate from posts.
-- The use matches what the X developer account declared. Pay-per-use covers apps "with a limited number of end-users", and beyond that X asks for an Enterprise plan. Chintan will write to X about this once the app has a real user base.
+- It searches only while such a story is showing, about three days each. X charges $0.005 for a post, normally once a day, so this costs a few US cents a month.
+- Do not set a low spending limit in X's console: the newsroom posts through the same X account, and could be blocked too.
+- Never write stories from the text of posts. X's [agreement](https://docs.x.com/developer-terms/agreement) allows changing posts only to format them, and bars derivative works. The text is never stored, logged or served.
 
 ### Sources left out, as of 2026-12-24
 
@@ -80,7 +93,7 @@ X's [policy](https://docs.x.com/developer-terms/policy), [agreement](https://doc
 | VentureBeat | Has a feed, but its terms could not be read yet |
 | Google News | [Terms](https://www.google.com/intl/en_us/terms_google_news.html) allow personal use only |
 | PR Newswire, Tech.eu, [Crunchbase News](https://about.crunchbase.com/docs/terms-of-service), MIT Technology Review, SiliconANGLE | Terms bar commercial reuse |
-| xAI (Grok), DeepSeek, Kimi, Manus, Perplexity | No working feed found, so their posts are read from [X](#x) |
+| DeepSeek, Kimi, Manus | No working feed found. See [Stories from company pages](#stories-from-company-pages) |
 
 [TechCrunch's feed terms](https://techcrunch.com/rss-terms-of-use) allow news readers, on condition that the text is unchanged, credited and linked, and that no advertising is put in the feed. Do not rewrite its text.
 
