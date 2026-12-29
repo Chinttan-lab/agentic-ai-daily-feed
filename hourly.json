@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T20:19:58+00:00",
+  "updated_at": "2026-12-29T03:04:16+00:00",
   "edition": "hourly",
-  "total_stories": 28,
+  "total_stories": 30,
   "stories": [
+    {
+      "id": "758f553da310",
+      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "id": "f1ea883f1206",
+      "headline": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T21:27:00+00:00"
+    },
+    {
+      "id": "20ef8f16fc8b",
+      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-28T20:33:01+00:00"
+    },
     {
       "id": "2962f1a0774c",
       "headline": "6 ways to stick to your 2027 resolutions with Search",
@@ -237,18 +273,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-26T09:37:35+00:00"
-    },
-    {
-      "id": "b41328d61c54",
-      "headline": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-25T23:25:29+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
