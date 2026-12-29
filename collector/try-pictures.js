@@ -9,12 +9,14 @@ const FEEDS = [
   'https://raw.githubusercontent.com/Chinttan-lab/agentic-ai-daily-feed/main/feed.json',
 ];
 const WANTED = [
-  [/word-guessing game/, ['still', 'paper']],
-  [/cheaper to use, and pricier/, ['still', 'paper']],
+  [/word-guessing game/, ['still']],
+  [/cheaper to use, and pricier/, ['still']],
   [/pace-quitting/, ['still']],
   [/open versus closed/, ['still']],
   [/replaces AI answers with humans/, ['still']],
   [/autonomous AI agents gain ground in banking/, ['still']],
+  [/flagged overlooked emails/, ['still']],
+  [/Rogue tool strips refusals/, ['still']],
 ];
 
 async function draw(prompt) {
