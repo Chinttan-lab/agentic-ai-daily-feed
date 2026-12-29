@@ -6,7 +6,8 @@
 
 import { ACCOUNTS, DOLLARS_PER_POST, DOLLARS_PER_USER, readAccounts, readPosts } from './x.js';
 
-const DAYS = 3;
+// X searches back 7 days at most.
+const DAYS = 6;
 const token = process.env.X_BEARER_TOKEN?.trim();
 if (!token) throw new Error('X_BEARER_TOKEN is not set');
 
