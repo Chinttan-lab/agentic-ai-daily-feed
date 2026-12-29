@@ -1,0 +1,36 @@
+name: Try story pictures
+
+# Makes a few sample pictures to judge. Nothing here changes the live service.
+on:
+  push:
+    branches: [claude/story-pictures]
+    paths: [collector/picture.js, collector/try-pictures.js, .github/workflows/try-pictures.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+        working-directory: collector
+      - run: node try-pictures.js
+        working-directory: collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: pictures
+          path: collector/pictures
+          retention-days: 3
