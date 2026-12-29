@@ -1,29 +1,22 @@
-// Checks the X key and shows how much the accounts post, before anything goes live:
+// Checks the X key and what the app would show, before a change to x.js goes live:
 //   X_BEARER_TOKEN=... node try-x.js
 //
-// One run costs at most about 62 US cents. This repository's logs are public and X does not
-// allow its posts to be copied there, so this prints counts and links, never the text.
+// One run costs a few US cents, and never more than about $1.10. This repository's logs are
+// public and X does not allow its posts to be copied there, so this never prints the text.
 
-import { ACCOUNTS, DOLLARS_PER_POST, DOLLARS_PER_USER, readAccounts, readPosts } from './x.js';
+import { updateX } from './x.js';
 
-// X searches back 7 days at most.
-const DAYS = 6;
-const token = process.env.X_BEARER_TOKEN?.trim();
-if (!token) throw new Error('X_BEARER_TOKEN is not set');
-
-const found = await readAccounts(token);
-const { posts, more } = await readPosts(token, Date.now() - DAYS * 24 * 60 * 60 * 1000);
-
-for (const name of ACCOUNTS) {
-  const user = found.find(({ username }) => username.toLowerCase() === name.toLowerCase());
-  if (!user) {
-    console.log(`\n@${name}: NOT FOUND`);
-    continue;
-  }
-  const own = posts.filter(({ author_id }) => author_id === user.id);
-  console.log(`\n@${name}: ${own.length} posts, verified: ${user.verified_type}`);
-  for (const { id, created_at } of own) console.log(`  ${created_at} https://x.com/i/status/${id}`);
+const { posts, read = [], dollars, error } = await updateX(null, process.env.X_BEARER_TOKEN?.trim());
+if (error) throw new Error(`X: ${error}`);
+for (const { id, author, text, links, media, edited, published_at } of posts) {
+  const parts = [
+    `${text.length} characters`,
+    `${links.length} links`,
+    media ? `${media.count} ${media.video ? 'video' : 'photo'}, ${media.width}x${media.height}` : 'no media',
+    author.picture ? 'profile picture' : 'NO PROFILE PICTURE',
+    ...(edited ? ['edited'] : []),
+  ];
+  console.log(`${published_at} @${author.username} https://x.com/i/status/${id}: ${parts.join(', ')}`);
 }
-const cost = posts.length * DOLLARS_PER_POST + found.length * DOLLARS_PER_USER;
-console.log(`\n${posts.length}${more ? ' or more' : ''} posts in ${DAYS} days.`);
-console.log(`This run cost about $${cost.toFixed(2)} at X's listed prices.`);
+const found = read.filter((key) => key.startsWith('post:')).length;
+console.log(`${posts.length} of ${found} posts fit a card. Cost at X's listed prices: $${(dollars ?? 0).toFixed(3)}`);

@@ -1,10 +1,12 @@
 // The round-the-clock watcher, run by Cloudflare. See wrangler.jsonc for the schedule.
 //
 //   /hourly.json  the stories, for the app
-//   /status       when it last checked, which feeds failed, and any error from the Claude API
+//   /x.json       posts from X, for the app alone: X does not allow a public copy of them
+//   /status       when it last checked, which feeds failed, and any error from Claude or X
 
 import { collect } from './collect.js';
 import { addWhy } from './why.js';
+import { currentPosts, updateX } from './x.js';
 
 const HEADERS = { 'access-control-allow-origin': '*', 'x-content-type-options': 'nosniff' };
 
@@ -35,6 +37,12 @@ export default {
         why_error: why.error,
       }),
     );
+    const before = await env.NEWS.get('x', 'json');
+    const x = await updateX(before, env.X_BEARER_TOKEN);
+    if (x.tried_at !== (before?.tried_at ?? 0)) {
+      if (x.error) console.warn('X failed', x.error);
+      await env.NEWS.put('x', JSON.stringify(x));
+    }
   },
 
   async fetch(request, env) {
@@ -53,13 +61,25 @@ export default {
         },
       });
     }
+    if (pathname === '/x.json') {
+      if (request.headers.get('x-app') !== 'agentic-ai-daily') {
+        return new Response('For the Agentic AI Daily app only', { status: 403 });
+      }
+      const posts = currentPosts(await env.NEWS.get('x', 'json'));
+      return Response.json({ posts }, { headers: { 'cache-control': 'no-store' } });
+    }
     if (pathname === '/status') {
-      const state = await env.NEWS.get('state', 'json');
+      const [state, x] = await Promise.all([
+        env.NEWS.get('state', 'json'),
+        env.NEWS.get('x', 'json'),
+      ]);
       return Response.json(
         {
           checked_at: state?.checked_at ?? null,
           failed: state?.failed ?? [],
           why_error: state?.why_error ?? null,
+          x_checked_at: x?.read_at ? new Date(x.read_at).toISOString() : null,
+          x_error: x?.error ?? null,
         },
         { headers: { ...HEADERS, 'cache-control': 'no-store' } },
       );
