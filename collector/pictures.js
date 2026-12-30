@@ -214,8 +214,8 @@ export async function addPictures(hourly, env, now = Date.now()) {
           state.tries[story.id] -= 1;
         } else {
           console.warn('No picture', story.id, reason.message);
-          // A rejected picture is the check doing its work, not a fault.
-          if (!/^rejected|^no scene/.test(reason.message)) state.error = reason.message.slice(0, 120);
+          // A picture turned down by our check, or by Cloudflare's own filter, is not a fault.
+          if (!/^rejected|^no scene|been flagged/.test(reason.message)) state.error = reason.message.slice(0, 120);
         }
       }
     }),
