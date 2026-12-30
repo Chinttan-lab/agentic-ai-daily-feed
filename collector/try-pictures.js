@@ -29,9 +29,9 @@ let failed = 0;
 await Promise.all(
   STORIES.flatMap(({ index, setups, ...story }) =>
     setups.map(async (setup) => {
-      const [name, effort] = setup.split('-');
+      const [name, effort, lively] = setup.split('-');
       try {
-        const { idea, scene, usage } = await planScene(client, story, MODELS[name], effort);
+        const { idea, scene, usage } = await planScene(client, story, MODELS[name], effort, lively === 'lively');
         const image = await draw(`${scene} ${LOOKS.still}`);
         const check = await checkPicture(client, image);
         const { headline } = story;
