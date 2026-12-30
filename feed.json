@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-30T01:47:36+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2026-12-30T06:47:27+00:00",
+  "edition": "midday_flash",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "307960b2b700",
+      "headline": "Meta AI chief Alexandr Wang's private founder remarks contrast with Meta's public message",
+      "summary": "The New York Times reported on a recording of Alexandr Wang, Meta's 29-year-old chief AI officer, made at a Greenoaks event last summer. He said AI will outperform people at building businesses, tech giants could hollow out the economy, and governments would redistribute AI wealth. He later apologized on X for his language and said excerpts lacked context.",
+      "why_it_matters": "Meta's public line is that AI should empower workers, and its top AI executive's private view appears to diverge from it. Leaders building on or competing with Meta's AI should expect closer scrutiny of what AI labs say about labor and the economy.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-abe9",
+      "edition": "midday_flash",
+      "published_at": "2026-12-30T06:47:27+00:00"
+    },
+    {
+      "id": "1b541ee49c95",
+      "headline": "Nvidia has invested in more than 100 AI startups since 2023",
+      "summary": "Nvidia has used its growing fortunes over the last few years to back more than 100 AI startups. TechCrunch compiled the semiconductor giant's largest investments since 2023, a list that spans AI labs and robotics companies.",
+      "why_it_matters": "Nvidia's capital reaches across much of the AI startup ecosystem, which can shape which labs and robotics companies get funded. Founders choosing partners or competitors can use the list to see where the chip maker is placing its bets.",
+      "category": "Funding",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-abe9",
+      "edition": "midday_flash",
+      "published_at": "2026-12-30T06:47:27+00:00"
+    },
+    {
+      "id": "38c697830291",
+      "headline": "Chip startup Positron reportedly raises $230 million Series B at $1 billion valuation",
+      "summary": "TechCrunch reported that semiconductor startup Positron secured $230 million in a Series B round that pushed its valuation to $1 billion. The scoop appears in the outlet's roundup of its 2026 reporting, which also notes that the boss of Trenchant was sentenced to more than seven years in prison.",
+      "why_it_matters": "Investors continue to put large sums into AI chip startups that could offer alternatives to incumbent hardware. Teams planning inference capacity may want to watch new silicon vendors.",
+      "category": "Funding",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-abe9",
+      "edition": "midday_flash",
+      "published_at": "2026-12-30T06:47:27+00:00"
+    },
+    {
+      "id": "cfa353ab78cf",
+      "headline": "Google recaps 60 announcements from 2026, including Gemini Omni and Gemma 4",
+      "summary": "Google published a month-by-month timeline of 60 of its biggest 2026 announcements. Highlights include Gemini 3.1 Pro, Gemma 4 open models, eighth-generation TPUs (TPU 8t for training and TPU 8i for inference), and Gemini Omni and Gemini 3.5 Flash at I/O. The year closed with two new Gemini models, Titanium and Helium.",
+      "why_it_matters": "The list gives teams a single reference for the models and infrastructure Google shipped this year. It helps with planning which Gemini and Gemma versions and TPU options to evaluate.",
+      "category": "Models",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-abe9",
+      "edition": "midday_flash",
+      "published_at": "2026-12-30T06:47:27+00:00"
+    },
+    {
+      "id": "ed9098a7bc84",
+      "headline": "Open-source Trapman honeypot maze aims to waste time and tokens of AI attackers",
+      "summary": "A developer released Trapman, a deterministic, low-interaction honeynet that works as a tarpit for AI attack agents such as ARTEX. It has no shell and no real system behind it. Each fake service leaks a clue that opens another, without end. It has no dependencies and needs only Node 20 or newer.",
+      "why_it_matters": "Security teams facing automated AI-driven attackers get a low-cost way to observe their techniques and burn their resources. Captured logs can contain personal data, so operators need to handle them carefully.",
+      "category": "Security",
+      "source_name": "github.com",
+      "source_url": "https://github.com/colombo-77/trapman",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-abe9",
+      "edition": "midday_flash",
+      "published_at": "2026-12-30T06:47:27+00:00"
+    },
     {
       "id": "e69ef195ac7c",
       "headline": "Google launches Gemini Helium and Gemini Titanium cybersecurity model",
@@ -542,66 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
       "edition": "midday_flash",
       "published_at": "2026-12-25T06:47:30+00:00"
-    },
-    {
-      "id": "6b157c7757c3",
-      "headline": "Alpha School's Timeback software replaces teachers at $40,000 to $75,000 tuition",
-      "summary": "Alpha School students start each morning by sitting down with a laptop and opening Timeback, a software platform said to double their learning compared with peers in normal school. Tuition typically runs between $40,000 and $75,000 a year. The school's owner claims the model makes the current K-12 system obsolete. Joe Liemandt called Timeback the best product he has built in four decades.",
-      "why_it_matters": "The model shows how far some organizations are pushing software-led delivery with little human involvement in the loop. Builders of AI products for education should expect scrutiny of such efficiency claims.",
-      "category": "Enterprise",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-110f",
-      "edition": "midday_flash",
-      "published_at": "2026-12-25T06:47:30+00:00"
-    },
-    {
-      "id": "a185b8617d74",
-      "headline": "Things to-do app adds public beta MCP support for ChatGPT and Claude",
-      "summary": "Cultured Code released public beta Model Context Protocol support in its Things app, with one MCP server running on the user's Mac and another in the cloud. The local server gives AI apps full access to Things data. The cloud server can only create and edit to-dos and projects. Both require Things 3.26.",
-      "why_it_matters": "Productivity apps are increasingly exposing themselves to third-party AI agents through MCP, and the split between a read-write local server and a write-only cloud server is a useful permission pattern for teams building their own integrations.",
-      "category": "Agents",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
-      "edition": "morning_brief",
-      "published_at": "2026-12-25T01:47:26+00:00"
-    },
-    {
-      "id": "12e811458950",
-      "headline": "Open-source AI backers organize in Washington against bills like the TRACE Act",
-      "summary": "A coalition of researchers, nonprofits and companies, including Hugging Face, Mozilla and the Finney Foundation, is organizing to educate the incoming Congress on open-source AI and push back on legislation they see as misguided. They especially oppose the TRACE Act, which would require platforms like Hugging Face and GitHub to verify identities of people who upload or download certain AI models from US adversaries.",
-      "why_it_matters": "Identity-verification requirements for model downloads could change how teams source and host open models. Hugging Face's CEO also says regulatory delays on its sale to Nvidia are hurting open-source AI.",
-      "category": "Open Source",
-      "source_name": "semafor.com",
-      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
-      "edition": "morning_brief",
-      "published_at": "2026-12-25T01:47:26+00:00"
-    },
-    {
-      "id": "dfa29640967d",
-      "headline": "AI-enabled cyberattacks reported across regions, including suspected hack exposing 1 million residents' data",
-      "summary": "An AI incident tracker reported that Trend Micro found disclosed cyberattacks in Japan more than doubled in 2026. Hunt.io described AI agents targeting 130 defense suppliers in the US and Europe. A suspected AI hack of NHG Health in Singapore may have exposed data on more than 1 million residents.",
-      "why_it_matters": "AI-driven attacks are now hitting defense suppliers and healthcare providers at scale, which raises the bar for security teams defending production systems.",
-      "category": "Security",
-      "source_name": "singularityrecord.com",
-      "source_url": "https://singularityrecord.com",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
-      "edition": "morning_brief",
-      "published_at": "2026-12-25T01:47:26+00:00"
-    },
-    {
-      "id": "3f473db9be9b",
-      "headline": "$99 Violet Phone ships open-source VioletOS on the seL4 microkernel for vibe-coded apps",
-      "summary": "Immortal Protocols announced the $99 Violet Phone, which runs the open-source VioletOS on the seL4 microkernel as an alternative to iOS, Android and Linux. It ships with only six apps, including a browser and an agent app, so users are expected to build their own software with AI coding tools.",
-      "why_it_matters": "The device shows AI-generated software being treated as a core part of a consumer operating system rather than an add-on, though it remains a niche product.",
-      "category": "Open Source",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-f0a8",
-      "edition": "morning_brief",
-      "published_at": "2026-12-25T01:47:26+00:00"
     }
   ]
 }
