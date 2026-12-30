@@ -7,12 +7,17 @@ import { checkPicture, LOOKS, newClient, planScene } from './picture.js';
 const STORIES = JSON.parse(readFileSync(new URL('./samples/stories.json', import.meta.url)));
 
 const { ANTHROPIC_API_KEY, SAMPLES_URL, SAMPLES_KEY } = process.env;
-async function draw(prompt) {
+async function draw(prompt, tries = 12) {
   const response = await fetch(SAMPLES_URL, {
     method: 'POST',
     headers: { 'x-key': SAMPLES_KEY, 'content-type': 'application/json' },
     body: JSON.stringify({ prompt }),
   });
+  // A new address does not answer everywhere at once.
+  if (response.status === 404 && tries > 1) {
+    await new Promise((resolve) => setTimeout(resolve, 4000));
+    return draw(prompt, tries - 1);
+  }
   const answer = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(`HTTP ${response.status} ${answer.error ?? ''}`);
   return answer.image;
