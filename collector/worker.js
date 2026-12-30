@@ -129,6 +129,10 @@ export default {
           x_error: x?.error ?? null,
           pictures_today: pictures?.day === new Date().toISOString().slice(0, 10) ? pictures.count : 0,
           pictures_error: pictures?.error ?? null,
+          // US cents that Claude cost for pictures this month.
+          pictures_cents: Math.round((pictures?.spent ?? 0) * 1000) / 10,
+          // Stories of the last 24 hours that readers see without any picture.
+          pictures_missing: pictures?.missing ?? [],
         },
         { headers: { ...HEADERS, 'cache-control': 'no-store' } },
       );
