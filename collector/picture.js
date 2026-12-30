@@ -97,12 +97,12 @@ export async function planScene(client, { headline, summary }, model = MODEL, ef
 
 export const newClient = (apiKey) => new Anthropic({ apiKey, timeout: 60_000, maxRetries: 1 });
 
-const CHECK = `This picture is about to go on a news story, labeled as made by AI. Look for:
-- writing of any kind: letters, numbers or marks that look like them, even garbled or partly hidden
-- a person, or a human face, hand or body (a toy robot is fine)
-- a logo, brand or flag
+const CHECK = `This picture is about to go on a news story in a phone app, labeled as made by AI. It is shown about 6 cm wide. Judge what a reader would notice at that size, at a normal glance. Look for:
+- writing: letters, words or numbers that stand out, also garbled ones. Specks, scratches, texture, plain dial ticks and faint marks that nobody would notice are fine, and so are the ridges and patterns on coins and chips
+- a person, or a human face, hand or body (a toy or a robot is fine, whatever its face)
+- a real company's logo or brand, or a flag
 - a weapon, blood or injury
-- an object so broken or misshapen that it looks like a mistake
+- a main object so broken or misshapen that it looks like a mistake
 
 Reply OK if there is none of these. Otherwise reply NO and what you see, in a few words.`;
 
