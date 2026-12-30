@@ -150,6 +150,16 @@ describe('pictures', () => {
     assert.equal((await checkNow([story('a')])).state.error, 'out of capacity');
   });
 
+  it("does not count the drawing service's own filter as a fault", async () => {
+    const { checkNow } = setUp({
+      draw: async () => {
+        throw new Error('3030: Your output has been flagged. Please choose another prompt');
+      },
+    });
+    const { state } = await checkNow([story('a')]);
+    assert.deepEqual([state.made, state.tries.a, state.error], [{}, 1, null]);
+  });
+
   it('tries again later when Claude fails, and draws nothing meanwhile', async () => {
     const { run, checkNow } = setUp({ claude: 529 });
     const { state } = await checkNow([story('a')]);
