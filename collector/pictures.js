@@ -26,7 +26,7 @@ export const MAX_PER_CHECK = 3;
 /** Drawing is free, so a scene gets a few chances before Claude is paid for another. */
 export const DRAWINGS = 3;
 /** A story that gets no usable picture keeps the app's headline poster. */
-export const MAX_TRIES = 3;
+export const MAX_TRIES = 5;
 const DAY = 24 * 60 * 60 * 1000;
 const NEW_FOR = 2 * DAY;
 /** Longer than an edition stays in its file. The picture itself is kept a day more. */
@@ -68,12 +68,12 @@ Scene: one sentence of 15 to 40 words that starts with the main object`;
 const LOOK =
   'Editorial still life, photographed in a studio on a seamless paper background of one rich color. Soft window light, gentle shadow, fine natural detail, the main object large and centered, calm and elegant composition. No text, no letters, no logos, no people.';
 
-const CHECK = `This picture is about to go on a news story, labeled as made by AI. Look for:
-- writing of any kind: letters, numbers or marks that look like them, even garbled or partly hidden
-- a person, or a human face, hand or body (a toy robot is fine)
-- a logo, brand or flag
+const CHECK = `This picture is about to go on a news story in a phone app, labeled as made by AI. It is shown about 6 cm wide. Judge what a reader would notice at that size, at a normal glance. Look for:
+- writing: letters, words or numbers that stand out, also garbled ones. Specks, scratches, texture, plain dial ticks and faint marks that nobody would notice are fine, and so are the ridges and patterns on coins and chips
+- a person, or a human face, hand or body (a toy or a robot is fine, whatever its face)
+- a real company's logo or brand, or a flag
 - a weapon, blood or injury
-- an object so broken or misshapen that it looks like a mistake
+- a main object so broken or misshapen that it looks like a mistake
 
 Reply OK if there is none of these. Otherwise reply NO and what you see, in a few words.`;
 
