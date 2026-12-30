@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-29T23:47:41+00:00",
+  "updated_at": "2026-12-30T05:56:09+00:00",
   "edition": "hourly",
-  "total_stories": 37,
+  "total_stories": 39,
   "stories": [
+    {
+      "id": "87c08f838af2",
+      "headline": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+      "summary": "Artificial intelligence could become more capable than humans by the end of 2027, with advanced systems also expected to take over most tasks performed by digital knowledge workers within months, Microsoft AI CEO Mustafa Suleyman has predicted, while calling for greater global cooperation to ensure the technology remains safe.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-capabilities-2027/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T02:27:33+00:00"
+    },
+    {
+      "id": "307960b2b700",
+      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T00:02:26+00:00"
+    },
     {
       "id": "38c697830291",
       "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
