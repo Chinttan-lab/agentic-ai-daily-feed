@@ -3,7 +3,15 @@ import { afterEach, describe, it, mock } from 'node:test';
 import { FEEDS } from './collect.js';
 import { forget } from './kept.js';
 import { hasPhoto } from './photo-rules.js';
-import { addPictures, MAX_PER_CHECK, MAX_PER_DAY, MAX_TRIES } from './pictures.js';
+import {
+  addPictures,
+  DRAWINGS,
+  MAX_OLDER_PER_DAY,
+  MAX_PER_CHECK,
+  MAX_PER_DAY,
+  MAX_PER_MONTH,
+  MAX_TRIES,
+} from './pictures.js';
 import worker from './worker.js';
 
 const NOW = Date.parse('2026-12-29T15:20:00Z');
@@ -19,7 +27,7 @@ const story = (id, extra = {}) => ({
 });
 const many = (count) => Array.from({ length: count }, (_, index) => story(`s${index}`));
 
-function setUp({ editions = [], verdict = 'OK', claude = 200, draw } = {}) {
+function setUp({ editions = [], verdict = 'OK', claude = 200, draw, tokens = 100 } = {}) {
   const data = new Map();
   const NEWS = {
     put: async (key, value) => data.set(key, value),
@@ -43,14 +51,16 @@ function setUp({ editions = [], verdict = 'OK', claude = 200, draw } = {}) {
     if (claude !== 200) return new Response('{}', { status: claude });
     const text = body.system
       ? 'Idea: A thing happened\nScene: A large red ball resting on a small blue cushion.'
-      : verdict;
+      : typeof verdict === 'function'
+        ? verdict()
+        : verdict;
     return Response.json({
       id: 'msg_1',
       type: 'message',
       role: 'assistant',
       content: [{ type: 'text', text }],
       stop_reason: 'end_turn',
-      usage: {},
+      usage: { input_tokens: tokens, output_tokens: tokens },
     });
   });
   const env = { NEWS, AI: { run }, ANTHROPIC_API_KEY: 'key' };
@@ -113,7 +123,7 @@ describe('pictures', () => {
     const stories = many(MAX_PER_DAY + 5);
     await checkNow(stories);
     assert.equal(run.mock.callCount(), MAX_PER_CHECK);
-    for (let round = 0; round < 10; round += 1) await checkNow(stories);
+    for (let round = 0; round < MAX_PER_DAY; round += 1) await checkNow(stories);
     assert.equal(run.mock.callCount(), MAX_PER_DAY);
     await checkNow(stories, NOW + 24 * HOUR);
     assert.equal(run.mock.callCount(), MAX_PER_DAY + MAX_PER_CHECK);
@@ -131,13 +141,67 @@ describe('pictures', () => {
     assert.equal(saved, 1);
   });
 
+  it('draws a scene again when the first drawing is rejected', async () => {
+    const verdicts = ['NO: letters', 'OK'];
+    const { asked, checkNow } = setUp({ verdict: () => verdicts.shift() });
+    const { state, added } = await checkNow([story('a')]);
+    assert.deepEqual([added, state.count, state.missing], [1, 1, []]);
+    assert.equal(asked.filter((body) => body.system).length, 1);
+  });
+
+  it('tells the next try what was wrong, and lists the story as missing', async () => {
+    const { asked, checkNow } = setUp({ verdict: 'NO: marks on the coins' });
+    const { state } = await checkNow([story('a')]);
+    assert.deepEqual(state.missing, [
+      { id: 'a', tries: 1, problem: 'rejected: NO: marks on the coins' },
+    ]);
+    await checkNow([story('a')]);
+    const scenes = asked.filter((body) => body.system).map((body) => body.messages[0].content);
+    assert.doesNotMatch(scenes[0], /marks on the coins/);
+    assert.match(scenes[1], /marks on the coins/);
+  });
+
+  it('keeps room in the day for new stories when there is a backlog', async () => {
+    const { run, checkNow } = setUp();
+    const old = many(20).map((one) => ({
+      ...one,
+      published_at: new Date(NOW - 30 * HOUR).toISOString(),
+    }));
+    for (let round = 0; round < 10; round += 1) await checkNow(old);
+    assert.equal(run.mock.callCount(), MAX_OLDER_PER_DAY);
+    const { state } = await checkNow([...old, story('new')]);
+    assert.ok(state.made.new);
+  });
+
+  it("never spends more than the month's money, and starts again the next month", async () => {
+    const { checkNow, run } = setUp({ tokens: 3000 });
+    let state;
+    for (let day = 1; day <= 31; day += 1) {
+      const at = Date.parse(`2027-01-${String(day).padStart(2, '0')}T12:00:00Z`);
+      const stories = many(MAX_PER_DAY).map((one) => ({
+        ...one,
+        id: `${one.id}-${day}`,
+        source_url: `https://example.com/${one.id}-${day}`,
+        published_at: new Date(at - HOUR).toISOString(),
+      }));
+      for (let round = 0; round < 10; round += 1) ({ state } = await checkNow(stories, at));
+    }
+    assert.ok(state.spent > MAX_PER_MONTH * 0.95 && state.spent <= MAX_PER_MONTH, state.spent);
+    const before = run.mock.callCount();
+    await checkNow(
+      [story('feb', { published_at: '2027-02-01T11:00:00Z' })],
+      Date.parse('2027-02-01T12:00:00Z'),
+    );
+    assert.equal(run.mock.callCount(), before + 1);
+  });
+
   it('throws away a rejected picture, and gives up after a few tries', async () => {
     const { data, run, checkNow } = setUp({ verdict: 'NO: garbled letters on a sign' });
-    for (let round = 0; round < 5; round += 1) {
+    for (let round = 0; round < MAX_TRIES + 2; round += 1) {
       const { state } = await checkNow([story('a')]);
       assert.deepEqual([state.made, state.error], [{}, null]);
     }
-    assert.equal(run.mock.callCount(), MAX_TRIES);
+    assert.equal(run.mock.callCount(), MAX_TRIES * DRAWINGS);
     assert.equal(data.has('picture:a'), false);
   });
 
@@ -163,7 +227,7 @@ describe('pictures', () => {
   it('tries again later when Claude fails, and draws nothing meanwhile', async () => {
     const { run, checkNow } = setUp({ claude: 529 });
     const { state } = await checkNow([story('a')]);
-    assert.deepEqual([state.tries.a, state.error], [0, 'Claude: HTTP 529']);
+    assert.deepEqual([state.tries.a, state.count, state.error], [0, 0, 'Claude: HTTP 529']);
     assert.equal(run.mock.callCount(), 0);
   });
 
@@ -202,6 +266,7 @@ it('the watcher lists the picture with the stories, and serves it', async () => 
   assert.equal((await get('/pictures/..%2Ffeed.jpg')).status, 404);
   const status = await (await get('/status')).json();
   assert.deepEqual([status.pictures_today, status.pictures_error], [1, null]);
+  assert.deepEqual(status.pictures_missing, []);
   // The next check keeps the list.
   await worker.scheduled({}, env);
   assert.equal(run.mock.callCount(), 1);

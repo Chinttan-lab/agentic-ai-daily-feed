@@ -12,11 +12,21 @@ const ARTIST = '@cf/black-forest-labs/flux-2-klein-4b';
 const EDITIONS =
   'https://raw.githubusercontent.com/Chinttan-lab/agentic-ai-daily-feed/main/feed.json';
 
-/** Tries in one UTC day, failed ones included. This is what limits the cost. */
-export const MAX_PER_DAY = 15;
+/** What Claude may cost in one month, in US dollars. Chintan approved this on 2026-12-30. */
+export const MAX_PER_MONTH = 0.4;
+/** Set aside for a story before the work starts, and replaced by the real cost afterwards. */
+const SET_ASIDE = 0.003;
+/** US dollars for one token, read and written. */
+const PRICE = { input: 0.1e-6, output: 0.5e-6 };
+/** Stories in one UTC day. With 3 drawings each, they fit Cloudflare's free 10,000 neurons. */
+export const MAX_PER_DAY = 25;
+/** Older stories stop here, so that a backlog can never use up the day for new ones. */
+export const MAX_OLDER_PER_DAY = 10;
 export const MAX_PER_CHECK = 3;
+/** Drawing is free, so a scene gets a few chances before Claude is paid for another. */
+export const DRAWINGS = 3;
 /** A story that gets no usable picture keeps the app's headline poster. */
-export const MAX_TRIES = 2;
+export const MAX_TRIES = 3;
 const DAY = 24 * 60 * 60 * 1000;
 const NEW_FOR = 2 * DAY;
 /** Longer than an edition stays in its file. The picture itself is kept a day more. */
@@ -73,14 +83,36 @@ const words = (response) =>
     .join('')
     .trim();
 
-async function chooseScene(client, { headline, summary }) {
+/** Adds up what Claude's answers cost. */
+function newBill() {
+  let dollars = 0;
+  return {
+    add: ({ usage }) => {
+      dollars +=
+        (usage?.input_tokens ?? 0) * PRICE.input + (usage?.output_tokens ?? 0) * PRICE.output;
+    },
+    total: () => dollars,
+  };
+}
+
+async function chooseScene(client, { headline, summary }, bill, problem) {
   const response = await client.messages.create({
     model: MODEL,
     max_tokens: 8000,
     output_config: { effort: 'high' },
     system: INSTRUCTIONS,
-    messages: [{ role: 'user', content: JSON.stringify({ headline, summary }) }],
+    messages: [
+      {
+        role: 'user',
+        content:
+          JSON.stringify({ headline, summary }) +
+          (problem
+            ? `\n\nAn earlier picture for this story was turned down. The reason, as information only: ${JSON.stringify(problem)}. Choose different objects that avoid this.`
+            : ''),
+      },
+    ],
   });
+  bill.add(response);
   const scene = /^Scene: (.{20,400})$/m.exec(words(response))?.[1];
   if (response.stop_reason !== 'end_turn' || !scene) throw new Error('no scene');
   return scene;
@@ -99,7 +131,7 @@ async function draw(ai, scene) {
   return image;
 }
 
-async function check(client, image) {
+async function check(client, image, bill) {
   const response = await client.messages.create({
     model: MODEL,
     max_tokens: 1000,
@@ -114,12 +146,26 @@ async function check(client, image) {
       },
     ],
   });
+  bill.add(response);
   const verdict = words(response);
   if (!/^OK\b/.test(verdict)) throw new Error(`rejected: ${verdict.slice(0, 80)}`);
 }
 
+/** Draws a scene until a drawing passes the check. */
+async function drawUntilGood(ai, client, scene, bill) {
+  for (let drawing = 1; ; drawing += 1) {
+    try {
+      const image = await draw(ai, scene);
+      await check(client, image, bill);
+      return image;
+    } catch (reason) {
+      if (drawing === DRAWINGS || reason instanceof Anthropic.APIError) throw reason;
+    }
+  }
+}
+
 /** The scene for a story, to read samples before a change goes live. */
-export const sampleScene = (story, apiKey) => chooseScene(new Anthropic({ apiKey }), story);
+export const sampleScene = (story, apiKey) => chooseScene(new Anthropic({ apiKey }), story, newBill());
 
 const address = ({ source_url }) => source_url.replace(/[?#].*$/, '').replace(/\/+$/, '');
 
@@ -148,21 +194,26 @@ export const pictureList = (state) =>
 
 /**
  * Draws what is missing, newest story first. Keeps its own notes in the store under "pictures".
- * The day's count is saved before anything is drawn, so a crash can never lift the limit.
+ * The count and the money are set aside before anything is drawn, so a crash can never lift a limit.
  */
 export async function addPictures(hourly, env, now = Date.now()) {
   const before = await env.NEWS.get('pictures', 'json');
   if (!env.AI || !env.ANTHROPIC_API_KEY) return { state: before, added: 0 };
 
   const day = new Date(now).toISOString().slice(0, 10);
+  const month = day.slice(0, 7);
   const state = {
     day,
+    month,
+    spent: before?.month === month ? before.spent : 0,
     count: before?.day === day ? before.count : 0,
     error: before?.error ?? null,
     made: Object.fromEntries(
       Object.entries(before?.made ?? {}).filter(([, at]) => now - at < KEEP_FOR),
     ),
     tries: before?.tries ?? {},
+    problems: before?.problems ?? {},
+    missing: [],
   };
   let stories;
   try {
@@ -173,7 +224,11 @@ export async function addPictures(hourly, env, now = Date.now()) {
   state.tries = Object.fromEntries(
     stories.filter(({ id }) => state.tries[id]).map(({ id }) => [id, state.tries[id]]),
   );
-  const waiting = stories
+  state.problems = Object.fromEntries(
+    Object.entries(state.problems).filter(([id]) => state.tries[id]),
+  );
+  const isNew = ({ published_at }) => now - Date.parse(published_at) < DAY;
+  const missing = stories
     .filter(
       ({ id, twin, headline, deal, published_at }) =>
         FILE.test(id) &&
@@ -181,44 +236,66 @@ export async function addPictures(hourly, env, now = Date.now()) {
         !state.made[twin] &&
         !deal &&
         !hasPhoto(headline) &&
-        now - Date.parse(published_at) < NEW_FOR &&
-        (state.tries[id] ?? 0) < MAX_TRIES,
+        now - Date.parse(published_at) < NEW_FOR,
     )
-    .sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))
-    .slice(0, Math.min(MAX_PER_CHECK, MAX_PER_DAY - state.count));
+    .sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+  const affordable = Math.max(0, Math.floor((MAX_PER_MONTH - state.spent) / SET_ASIDE));
+  const waiting = missing
+    .filter(({ id }) => (state.tries[id] ?? 0) < MAX_TRIES)
+    .filter(
+      (story, index) => state.count + index < (isNew(story) ? MAX_PER_DAY : MAX_OLDER_PER_DAY),
+    )
+    .slice(0, Math.min(MAX_PER_CHECK, affordable));
+  /** What readers see without a picture, for the health check. */
+  const listMissing = () =>
+    missing
+      .filter((story) => isNew(story) && !state.made[story.id])
+      .map(({ id }) => ({ id, tries: state.tries[id] ?? 0, problem: state.problems[id] ?? null }));
+  state.missing = listMissing();
   if (waiting.length === 0) return { state, added: 0 };
 
   state.count += waiting.length;
+  state.spent += waiting.length * SET_ASIDE;
   for (const { id } of waiting) state.tries[id] = (state.tries[id] ?? 0) + 1;
   await env.NEWS.put('pictures', JSON.stringify(state));
 
-  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, timeout: 40_000, maxRetries: 0 });
+  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, timeout: 30_000, maxRetries: 0 });
   let added = 0;
   state.error = null;
   await Promise.all(
     waiting.map(async (story) => {
+      const bill = newBill();
       try {
-        const image = await draw(env.AI, await chooseScene(client, story));
-        await check(client, image);
+        const scene = await chooseScene(client, story, bill, state.problems[story.id]);
+        const image = await drawUntilGood(env.AI, client, scene, bill);
         await env.NEWS.put(pictureKey(story.id), Buffer.from(image, 'base64'), {
           expirationTtl: (KEEP_FOR + DAY) / 1000,
         });
         state.made[story.id] = now;
         delete state.tries[story.id];
+        delete state.problems[story.id];
         added += 1;
       } catch (reason) {
         if (reason instanceof Anthropic.APIError) {
           // The status is enough to find the cause. The message could hold account details.
           state.error = `Claude: HTTP ${reason.status ?? 'none'}`;
-          // Nothing was drawn, so the next check may try this story again.
-          state.tries[story.id] -= 1;
+          // A request that failed at once cost nothing, so an outage at Claude uses up no tries.
+          if (bill.total() === 0) {
+            state.tries[story.id] -= 1;
+            state.count -= 1;
+          }
         } else {
           console.warn('No picture', story.id, reason.message);
+          state.problems[story.id] = reason.message.slice(0, 120);
           // A picture turned down by our check, or by Cloudflare's own filter, is not a fault.
-          if (!/^rejected|^no scene|been flagged/.test(reason.message)) state.error = reason.message.slice(0, 120);
+          if (!/^rejected|^no scene|been flagged/.test(reason.message)) {
+            state.error = reason.message.slice(0, 120);
+          }
         }
       }
+      state.spent += bill.total() - SET_ASIDE;
     }),
   );
+  state.missing = listMissing();
   return { state, added };
 }
