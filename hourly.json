@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-30T13:59:50+00:00",
+  "updated_at": "2026-12-30T20:38:31+00:00",
   "edition": "hourly",
   "total_stories": 44,
   "stories": [
+    {
+      "id": "a6093672ac79",
+      "headline": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+      "summary": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the full list of participating investors remains undisclosed, reporting identifies US venture capital […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T16:25:54+00:00"
+    },
+    {
+      "id": "4dd29b0c4f5b",
+      "headline": "Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
+      "summary": "Alibaba's ATH has introduced Qwen-Image-3.5, a new artificial intelligence model for image generation and editing, with capabilities including multi-turn editing, support for up to 10 reference images and native transparency, aimed at improving applications across advertising, product photography, storyboarding and social media.",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-image-generation/alibaba-launches-qwen-image-3-5-with-support-for-500-image-edits-multilingual-text-generation",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T15:47:39+00:00"
+    },
+    {
+      "id": "fd4f1e2541cf",
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T15:27:00+00:00"
+    },
     {
       "id": "3896c2560aac",
       "headline": "Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts",
@@ -405,42 +441,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-27T22:15:00+00:00"
-    },
-    {
-      "id": "20ffc8394e14",
-      "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-27T19:32:22+00:00"
-    },
-    {
-      "id": "c35754e170ee",
-      "headline": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-27T17:00:00+00:00"
-    },
-    {
-      "id": "626a9cf1fa76",
-      "headline": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "Google DeepMind",
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-27T14:50:31+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
