@@ -43,9 +43,10 @@ Publishers supply no "Why it matters" line, so `why.js` asks Claude Haiku for on
 
 The app shows a stock photo when one suits a headline. For other stories `pictures.js` has a picture made (Chintan's choice, 2026-12-29), served at `/pictures/<story id>.jpg`. `pictures` in `/hourly.json` lists them, for edition stories too.
 
-- Claude Sonnet chooses a scene of plain objects that stands for the story, FLUX.2 klein draws it on Cloudflare, and Claude Haiku rejects a drawing with writing, people, logos or obvious mistakes. Never people, places or the news scene itself: nobody may take one for a news photo. The app labels each "AI picture".
+- Claude Haiku chooses a scene of plain objects that stands for the story, FLUX.2 klein draws it on Cloudflare, and Haiku then rejects a drawing with writing, people, logos or obvious mistakes. Never people, places or the news scene itself: nobody may take one for a news photo. The app labels each "AI picture".
 - `photo-rules.js` is a copy of the app's own list of headlines that have a photo. Copy changes over.
-- Limits: 15 tries a UTC day (`MAX_PER_DAY`), 2 for one story, and only stories under two days old. In samples on 2026-12-29 a scene cost about 0.6 US cents, and the drawing fits Cloudflare's free daily allowance. So the most it can cost is about $3 a month, and about $1.50 is expected.
+- Limits: 15 tries a UTC day (`MAX_PER_DAY`), 2 for one story, and only stories under two days old. In samples on 2026-12-30 a scene and its check cost about 0.09 US cents, and the drawing fits Cloudflare's free daily allowance. So about 25 cents a month is expected, and 40 cents is the most it can cost.
+- Chintan asked for a cheaper way (2026-12-30). Claude Sonnet cost about seven times as much, for scenes that tell a little more. Haiku needs the parts of the instructions about color and something happening: without them its scenes were dull.
 - A story without a picture keeps the app's headline poster. The GitHub backup makes none. `/status` shows the tries today and any error.
 - To read sample scenes before a change goes live: `ANTHROPIC_API_KEY=... node try-pictures.js`.
 

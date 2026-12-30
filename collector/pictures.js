@@ -7,8 +7,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { hasPhoto } from './photo-rules.js';
 
-const WRITER = 'claude-sonnet-5-6';
-const CHECKER = 'claude-haiku-5-5';
+const MODEL = 'claude-haiku-5-5';
 const ARTIST = '@cf/black-forest-labs/flux-2-klein-4b';
 const EDITIONS =
   'https://raw.githubusercontent.com/Chinttan-lab/agentic-ai-daily-feed/main/feed.json';
@@ -29,21 +28,24 @@ The reader sees the picture and the headline together for two seconds. They must
 
 Work like this:
 1. Say what happened in plain words, as you would tell a friend.
-2. Think of three pictures. Each shows ONE main object that everyone knows and that belongs to the story, large in the frame, with ONE visible twist that tells what happened. A second object is allowed only if the twist needs it.
+2. Think of five pictures. Each shows ONE main object that everyone knows and that belongs to the story, large in the frame, with ONE visible twist that tells what happened. A second object is allowed only if the twist needs it.
 3. For each, ask what a stranger would say they see. Drop any that needs an explanation, looks like clutter, or could stand for a hundred other stories.
-4. Choose the clearest.
+4. Choose the one that is both clear and lively. Suppose a stranger sees it beside this headline and five other headlines from the same day: they should match it to this one.
+
+Make it lively. The twist is something happening or a strong contrast, plain even at thumb size: lifted, tipped, chased, outgrown, hidden, leaking, racing, blocked. An object that only sits there is not a picture of news. Give the main object a bright, friendly color and name it. Avoid gray, beige, concrete and plain furniture.
 
 Examples of the right kind:
 - Chip export ban: a computer chip locked inside a small steel cage.
 - App raises its price: a price tag so big that it dwarfs the phone it hangs from.
 - Company deletes user data: a paper folder half fed through a shredder, with blank strips curling out.
-- AI writes most of the code: a mechanical keyboard with its keys pressed down by a small wind-up machine.
+- A small rival beats the giant: a tiny orange toy car crossing a ribbon ahead of a huge blue toy truck.
+- An AI helper does the boring work: a yellow toy robot pushing a mountain of white paper with a broom.
 - Startup shuts down: a shop's roller shutter pulled down over a tiny toy storefront.
 
 The image model draws only what you name, so describe shape, material, color, size and position exactly, and use objects it can draw well. Never rely on something small, on a subtle state, or on an object's label.
 
 - No people, faces, hands or bodies. No real person, company, product, logo, brand, flag, map or real building.
-- No words, letters or numbers anywhere: any screen, page, tile, key or tag is blank.
+- No words, letters or numbers anywhere: any screen, page, tile or tag is blank. The image model scribbles on some things even so. So never use a clock, stopwatch, dial, ruler, keyboard, sign, newspaper or calendar. An hourglass is fine.
 - No brains, glowing networks, chess pieces or light bulbs. A plain toy robot is fine when the story is about AI doing something itself.
 - No weapons, blood, injury or disaster. For a sad story, choose something calm.
 - Never show the scene of the news itself. The picture must not look like evidence.
@@ -73,9 +75,9 @@ const words = (response) =>
 
 async function chooseScene(client, { headline, summary }) {
   const response = await client.messages.create({
-    model: WRITER,
-    max_tokens: 4000,
-    output_config: { effort: 'medium' },
+    model: MODEL,
+    max_tokens: 8000,
+    output_config: { effort: 'high' },
     system: INSTRUCTIONS,
     messages: [{ role: 'user', content: JSON.stringify({ headline, summary }) }],
   });
@@ -99,7 +101,7 @@ async function draw(ai, scene) {
 
 async function check(client, image) {
   const response = await client.messages.create({
-    model: CHECKER,
+    model: MODEL,
     max_tokens: 1000,
     output_config: { effort: 'low' },
     messages: [
