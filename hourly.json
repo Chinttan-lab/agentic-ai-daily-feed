@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-30T05:56:09+00:00",
+  "updated_at": "2026-12-30T13:59:50+00:00",
   "edition": "hourly",
-  "total_stories": 39,
+  "total_stories": 44,
   "stories": [
+    {
+      "id": "3896c2560aac",
+      "headline": "Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts",
+      "summary": "India's startup ecosystem demonstrated resilience in 2026, with funding remaining steady at around USD 12 billion and the addition of 13 new unicorns, even as global geopolitical uncertainty weighed on broader investment activity, according to experts.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/13-new-unicorns/indian-startups-see-steady-funding-of-usd-12-billion-add-13-unicorns-in-2026-experts",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T13:47:30+00:00"
+    },
+    {
+      "id": "f72059ff98bd",
+      "headline": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+      "summary": "The Reserve Bank of India (RBI) has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced Artificial Intelligence (AI) tools, according to a Reuters report.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-led-threats/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T12:58:40+00:00"
+    },
+    {
+      "id": "048e988d0071",
+      "headline": "Existing Data Centre Policy Well-Crafted to Spur Investment and Protect Residential Communities: Empower India Report Calls for Evidence-Led Framework for Sustainable Growth",
+      "summary": "The study maps 290 data-centre facilities across 13 states, highlights the need for an evidence-led framework and recommends a phased approach to balancing infrastructure growth with community interests National, 30 December 2026: Artificial intelligence, cloud computing, digital public infrastructure and growing digital consumption are rapidly increasing India’s need for computing infrastructure. Against this backdrop, Empower […]",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/existing-data-centre-policy-well-crafted-to-spur-investment-and-protect-residential-communities-empower-india-report-calls-for-evidence-led-framework-for-sustainable-growth",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T12:30:50+00:00"
+    },
+    {
+      "id": "e3b485a43191",
+      "headline": "RoboSense Launches Space Camera, a Unified Perception Gateway for Physical AI",
+      "summary": "SHENZHEN, China, Dec. 30, 2026 /PRNewswire/ — RoboSense (HKEX: 2498), a robotics technology platform company for Physical AI, today launched its first-generation Space Camera (SC1), a palm-sized, fully solid-state camera designed to provide a unified perception gateway for robot learning, simulation and real-world deployment. As AI models become increasingly capable, two critical challenges remain in […]",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T12:11:43+00:00"
+    },
+    {
+      "id": "fff6ab3f0f9c",
+      "headline": "Indian economy shows resilience but remains exposed to AI-related risks: RBI",
+      "summary": "The Indian economy and its financial system remain exposed to geopolitical shocks as well as emerging cyber and AI-related risks that warrant continued vigilance, the Reserve Bank said on Wednesday. In its Financial Stability Report (FSR), the central bank said the economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds. […]",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/indian-economy-shows-resilience-but-remains-exposed-to-ai-related-risks-rbi",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T11:53:11+00:00"
+    },
+    {
+      "id": "a25040d175cc",
+      "headline": "Grading our 2026 AI predictions",
+      "summary": "PLUS: Turn work notes into a year-end self-review with AI",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Rundown AI",
+      "source_url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T11:00:00+00:00"
+    },
+    {
+      "id": "ecd9eea77177",
+      "headline": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
+      "summary": "System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-30T07:28:52+00:00"
+    },
     {
       "id": "87c08f838af2",
       "headline": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
@@ -357,30 +441,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-27T14:50:31+00:00"
-    },
-    {
-      "id": "509338d0fd74",
-      "headline": "India’s USD 315-bn IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs",
-      "summary": "India’s USD 315-billion technology industry is heading into 2027 at a critical inflection point, as artificial intelligence (AI) disrupts its traditional headcount-driven business model, restrictive US immigration policies threaten to raise delivery costs, and cautious client spending keeps growth expectations for major IT services companies in the low single digits. Yet, in an irony confronting […]",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/indias-usd-315-bn-it-industry-faces-ai-led-disruption-in-2027-as-growth-slows-visa-curbs-raise-costs",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-27T13:06:43+00:00"
-    },
-    {
-      "id": "86fd21d462c8",
-      "headline": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey",
-      "summary": "Companies that fail to redesign their workflows and workforce structures around artificial intelligence (AI) risk falling further behind competitors in 2027, as simply deploying AI tools is proving insufficient to deliver meaningful productivity gains, according to a McKinsey report.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-adoption-challenges/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-27T10:02:27+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
