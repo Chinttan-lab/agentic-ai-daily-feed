@@ -44,11 +44,11 @@ export const LOOKS = {
     'Handmade paper-cut scene, layered textured paper with soft real shadows, photographed from the front. A few harmonious warm and cool colors, delicate craft, generous empty space. No text, no letters, no logos, no people.',
 };
 
-export async function planScene(client, { headline, summary }) {
+export async function planScene(client, { headline, summary }, model = MODEL, effort = 'medium') {
   const response = await client.messages.create({
-    model: MODEL,
-    max_tokens: 4000,
-    output_config: { effort: 'medium' },
+    model,
+    max_tokens: 8000,
+    output_config: { effort },
     system: INSTRUCTIONS,
     messages: [{ role: 'user', content: JSON.stringify({ headline, summary }) }],
   });
@@ -62,4 +62,34 @@ export async function planScene(client, { headline, summary }) {
   return { idea, scene, usage: response.usage };
 }
 
-export const newClient = (apiKey) => new Anthropic({ apiKey, timeout: 20_000, maxRetries: 1 });
+export const newClient = (apiKey) => new Anthropic({ apiKey, timeout: 60_000, maxRetries: 1 });
+
+const CHECK = `This picture is about to go on a news story, labeled as made by AI. Look for:
+- writing of any kind: letters, numbers or marks that look like them, even garbled or partly hidden
+- a person, or a human face, hand or body (a toy robot is fine)
+- a logo, brand or flag
+- a weapon, blood or injury
+- an object so broken or misshapen that it looks like a mistake
+
+Reply OK if there is none of these. Otherwise reply NO and what you see, in a few words.`;
+
+
+/** What the checker says about a picture, and what asking cost. */
+export async function checkPicture(client, image) {
+  const response = await client.messages.create({
+    model: 'claude-haiku-5-5',
+    max_tokens: 1000,
+    output_config: { effort: 'low' },
+    messages: [
+      {
+        role: 'user',
+        content: [
+          { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: image } },
+          { type: 'text', text: CHECK },
+        ],
+      },
+    ],
+  });
+  const verdict = response.content.map((block) => block.text ?? '').join('').trim();
+  return { verdict, usage: response.usage };
+}

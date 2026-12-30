@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "headline": "Can a word-guessing game keep AI under control?",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 1,
+    "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 2,
+    "headline": "AI researchers are pace-quitting over safety fears, fueling push for regulation",
+    "summary": "AI researchers are leaving their jobs out of concern that development is moving faster than safety work, a trend described as pace-quitting. The departures are feeding a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 3,
+    "headline": "DeepSeek kernel engineer's essay weighs open versus closed models and the China-US race",
+    "summary": "DeepSeek researcher Liu Shengyu published a year-end essay reflecting on the China-US AI race, open versus closed models, and his own place in it. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1. He explains why he chose to stay at DeepSeek.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 4,
+    "headline": "SomebodyGPT replaces AI answers with humans who have 60 seconds to reply",
+    "summary": "SomebodyGPT is a fake AI in which questions go to whoever is on shift, who has 60 seconds to answer in text or a drawing. Users start with 25 credits, spend them to ask and earn them by answering. No sign-up or email is required, and users receive a random name and a code for moving devices.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 5,
+    "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+    "summary": "The growing use of artificial intelligence agents that can make decisions and execute actions with limited human intervention is raising fresh concerns over accountability, customer protection and the ability of banks to supervise automated systems, the Reserve Bank of India (RBI) has said.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 6,
+    "headline": "Verge reviewer says AI agents flagged overlooked emails and he is ready to delegate",
+    "summary": "A Verge writer says AI agents he tested this summer flagged a couple of interesting emails that would otherwise have slipped through the cracks. He argues the time is near when people will not need to engage with an email platform directly, and says that moment cannot come soon enough given how tedious inbox management has become.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 7,
+    "headline": "Rogue tool strips refusals from open-weight models by rotating MLP neurons",
+    "summary": "Rogue edits open-weight language models by finding the MLP neurons active when a model refuses and turning each one by 90 degrees. It needs no refusal vector, fine-tuning or gradient, and outputs a normal Hugging Face checkpoint. Version 0.1.1 requires users to supply their own prompt sets, and the evaluation uses 156 held-out harmful prompts.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high"
+    ]
+  },
+  {
+    "index": 8,
+    "headline": "Frontier AI labs need clear limits on user monitoring, independent oversight: Debjani Ghosh",
+    "summary": "Technology companies developing advanced artificial intelligence systems must follow clear rules on user consent, data privacy and independent oversight as their tools gain access to increasingly sensitive personal and business information, Debjani Ghosh, Distinguished Fellow at NITI Aayog, has said.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high",
+      "sonnet-medium"
+    ]
+  },
+  {
+    "index": 9,
+    "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high",
+      "sonnet-medium"
+    ]
+  },
+  {
+    "index": 10,
+    "headline": "Taiwan overtakes China as third-largest US import source for first time in 34 years",
+    "summary": "Taiwan has overtaken China as the third-largest source of goods imported by the United States for the first time in 34 years, as rising demand for artificial intelligence chips and computing hardware drives a sharp increase in Taiwanese exports, according to a news report by Focus Taiwan.",
+    "setups": [
+      "haiku-medium",
+      "haiku-high",
+      "sonnet-medium"
+    ]
+  },
+  {
+    "index": 11,
+    "headline": "Simpliigence, an AI and Automation Consulting Partner for Enterprise Applications, Projects 200%+ Revenue Growth for 2027",
+    "summary": "Opens its Global Headquarters in New Jersey after a successful 2026, to further strengthen its expansion and growth plans Bengaluru (Karnataka) [India], December 28: Simpliigence, an AI and automation consulting partner for enterprise applications with a specific focus on Salesforce, has opened its global headquarters in Somerset, New Jersey, USA, marking a significant milestone in […]",
+    "setups": [
+      "haiku-medium",
+      "haiku-high",
+      "sonnet-medium"
+    ]
+  }
+]

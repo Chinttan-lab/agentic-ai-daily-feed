@@ -1,24 +1,12 @@
-// Makes 8 sample pictures for live stories, to judge before any of this goes live.
+// Makes sample pictures with a cheaper and the current model, to judge before any of this goes live.
 // Prints them as text, because the place GitHub keeps files can't be reached from everywhere.
 
-import { LOOKS, newClient, planScene } from './picture.js';
+import { readFileSync } from 'node:fs';
+import { checkPicture, LOOKS, newClient, planScene } from './picture.js';
+
+const STORIES = JSON.parse(readFileSync(new URL('./samples/stories.json', import.meta.url)));
 
 const { ANTHROPIC_API_KEY, SAMPLES_URL, SAMPLES_KEY } = process.env;
-const FEEDS = [
-  'https://agentic-ai-daily-news.agenticaidaily.workers.dev/hourly.json',
-  'https://raw.githubusercontent.com/Chinttan-lab/agentic-ai-daily-feed/main/feed.json',
-];
-const WANTED = [
-  [/word-guessing game/, ['still']],
-  [/cheaper to use, and pricier/, ['still']],
-  [/pace-quitting/, ['still']],
-  [/open versus closed/, ['still']],
-  [/replaces AI answers with humans/, ['still']],
-  [/autonomous AI agents gain ground in banking/, ['still']],
-  [/flagged overlooked emails/, ['still']],
-  [/Rogue tool strips refusals/, ['still']],
-];
-
 async function draw(prompt) {
   const response = await fetch(SAMPLES_URL, {
     method: 'POST',
@@ -30,28 +18,27 @@ async function draw(prompt) {
   return answer.image;
 }
 
-const feeds = await Promise.all(FEEDS.map(async (url) => (await fetch(url)).json()));
-const all = feeds.flatMap(({ stories }) => stories);
+const MODELS = { haiku: 'claude-haiku-5-5', sonnet: 'claude-sonnet-5-6' };
 const client = newClient(ANTHROPIC_API_KEY);
 let failed = 0;
 await Promise.all(
-  WANTED.map(async ([words, looks], index) => {
-    const story = all.find(({ headline }) => words.test(headline));
-    if (!story) return console.log(`GONE ${words}`);
-    try {
-      const { idea, scene, usage } = await planScene(client, story);
-      const { headline, category } = story;
-      console.log(`STORY ${JSON.stringify({ index, headline, category, idea, scene, usage })}`);
-      for (const look of looks) {
-        const image = await draw(`${scene} ${LOOKS[look]}`);
+  STORIES.flatMap(({ index, setups, ...story }) =>
+    setups.map(async (setup) => {
+      const [name, effort] = setup.split('-');
+      try {
+        const { idea, scene, usage } = await planScene(client, story, MODELS[name], effort);
+        const image = await draw(`${scene} ${LOOKS.still}`);
+        const check = await checkPicture(client, image);
+        const { headline } = story;
+        console.log(`STORY ${JSON.stringify({ index, setup, headline, idea, scene, usage, check })}`);
         for (let at = 0; at < image.length; at += 8000) {
-          console.log(`IMG ${index}-${look} ${at / 8000} ${image.slice(at, at + 8000)}`);
+          console.log(`IMG ${index}-${setup} ${at / 8000} ${image.slice(at, at + 8000)}`);
         }
+      } catch (reason) {
+        failed += 1;
+        console.error(`FAILED ${index}-${setup} ${reason.message}`);
       }
-    } catch (reason) {
-      failed += 1;
-      console.error(`FAILED ${index} ${reason.message}`);
-    }
-  }),
+    }),
+  ),
 );
 if (failed) process.exitCode = 1;

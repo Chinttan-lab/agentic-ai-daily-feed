@@ -8,8 +8,8 @@ export default {
     if (!prompt) return new Response('Ready', { status: 400 });
     const form = new FormData();
     form.append('prompt', prompt);
-    form.append('width', '1248');
-    form.append('height', '832');
+    form.append('width', '960');
+    form.append('height', '640');
     const packed = new Response(form);
     try {
       const { image } = await env.AI.run('@cf/black-forest-labs/flux-2-klein-4b', {
