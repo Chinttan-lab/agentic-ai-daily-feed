@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-31T16:15:38+00:00",
+  "updated_at": "2026-12-31T21:58:40+00:00",
   "edition": "hourly",
-  "total_stories": 49,
+  "total_stories": 51,
   "stories": [
+    {
+      "id": "0a9da094656c",
+      "headline": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "id": "34c9f6034f0e",
+      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "id": "445365cd8c03",
+      "headline": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
+      "summary": "US stock markets traded lower on Thursday, the final trading day of 2026, as a sharp surge in crude oil prices amid escalating geopolitical tensions weighed on investor sentiment, with Wall Street heading towards a four-day losing streak despite annual gains.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/artificial-intelligence-trade-concerns/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T15:27:40+00:00"
+    },
     {
       "id": "653aab25cb3c",
       "headline": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
@@ -21,6 +57,18 @@
         "lead": "",
         "valuation": ""
       }
+    },
+    {
+      "id": "bf4a9d6181fc",
+      "headline": "India’s semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+      "summary": "India’s semiconductor and artificial intelligence (AI) investment drive gathered momentum in 2026, with manufacturing facilities beginning commercial production, the government approving a new semiconductor policy phase and global technology companies announcing large investments in data centres and computing infrastructure. The focus in 2027, however, will shift towards execution, capacity utilisation and the development of commercially viable Indian technologies, industry experts said.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-investments-2026/indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T14:47:32+00:00"
     },
     {
       "id": "4b5ea4ed3340",
@@ -472,30 +520,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "id": "f1ea883f1206",
-      "headline": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T21:27:00+00:00"
-    },
-    {
-      "id": "20ef8f16fc8b",
-      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T20:33:01+00:00"
     },
     {
       "id": "788f99d49942",
