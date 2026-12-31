@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-30T14:46:17+00:00",
-  "edition": "evening_wrap",
+  "updated_at": "2026-12-31T01:47:57+00:00",
+  "edition": "morning_brief",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "1e753c59111c",
+      "headline": "Recording shows Meta AI chief Alexandr Wang predicting AI will outrun humans",
+      "summary": "Alexandr Wang, Meta's 29-year-old chief AI officer, told startup founders at a private event this year that AI being developed by Meta and others would obviously outrun human capabilities at some point. A recording obtained by The New York Times captured him saying AI will be better at building businesses than humans. His tone differs from how Meta and Mark Zuckerberg portray their AI goals publicly.",
+      "why_it_matters": "Leadership at a major AI lab is describing AI capabilities more starkly in private than in public, which is worth weighing when assessing vendor roadmaps and messaging. Teams planning around Meta's AI offerings may want to read its public claims with that gap in mind.",
+      "category": "Models",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9db5",
+      "edition": "morning_brief",
+      "published_at": "2026-12-31T01:47:57+00:00"
+    },
+    {
+      "id": "fd4f1e2541cf",
+      "headline": "How to turn off Gemini pop-ups and AI features in Google Docs",
+      "summary": "A guide explains how to remove the \"write with Gemini\" pop-up in Google Docs. It also shows how to disable smart features across Google's workspace through a menu located in Gmail. For a broader fix, it points to Bye Bye Gemini, a free Chrome extension that uses CSS to hide AI elements in Search, Gmail, YouTube, Drive, Docs, Sheets, Meet and Maps. A pro version toggles individual features.",
+      "why_it_matters": "Administrators and employees who find embedded AI prompts disruptive have a way to switch them off centrally or per user. Teams with data-handling or workflow concerns can use the same controls to limit AI features in daily tools.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9db5",
+      "edition": "morning_brief",
+      "published_at": "2026-12-31T01:47:57+00:00"
+    },
     {
       "id": "8fc32d896660",
       "headline": "FBI Reportedly Investigates Cyberattack That Stole Code From Two Gemini Models",
@@ -578,30 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
       "edition": "morning_brief",
       "published_at": "2026-12-26T01:47:27+00:00"
-    },
-    {
-      "id": "977dd5f6b313",
-      "headline": "Developers question whether Anthropic uses opted-out Claude traces to build RL environments",
-      "summary": "A user asked whether Anthropic can still use opted-out Claude traces to build reinforcement learning environments, pointing to privacy policy language that allows research use excluding model training. Commenters also debated whether subscriptions are subsidized relative to API pricing, with one reporting team members using 20-30x their seat cost in API-equivalent tokens.",
-      "why_it_matters": "Enterprises weighing data-handling terms need clarity on what opt-outs cover. The pricing debate also bears on how sustainable current subscription economics are.",
-      "category": "Enterprise",
-      "source_name": "news.ycombinator.com",
-      "source_url": "https://news.ycombinator.com/item?id=51050528",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-8f9f",
-      "edition": "morning_brief",
-      "published_at": "2026-12-26T01:47:27+00:00"
-    },
-    {
-      "id": "ffe6db58d84e",
-      "headline": "Nvidia's board reinstates Jensen Huang as chief, then his congressional testimony draws criticism",
-      "summary": "Nvidia's board put Jensen Huang back in charge of the company after he said he was willing to return. Employees gave him a hero's welcome on his first day back. Days later, his congressional testimony drew sharp criticism from a commentator, who said he had dug a deeper hole for himself. Nvidia was founded in 1993.",
-      "why_it_matters": "Leadership changes at the leading AI chip supplier can affect confidence in the company that many AI teams depend on. Readers who rely on Nvidia hardware may want to watch how the governance questions develop.",
-      "category": "Enterprise",
-      "source_name": "The Verge AI",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-c3c5",
-      "edition": "evening_wrap",
-      "published_at": "2026-12-25T14:46:31+00:00"
     }
   ]
 }
