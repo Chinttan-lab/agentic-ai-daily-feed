@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-31T01:19:27+00:00",
+  "updated_at": "2026-12-31T08:02:48+00:00",
   "edition": "hourly",
-  "total_stories": 44,
+  "total_stories": 48,
   "stories": [
+    {
+      "id": "adfc0841a68a",
+      "headline": "India to gain from shift in global investments away from US AI stocks in 2027: SBI Funds",
+      "summary": "India could benefit from a potential shift in global investment flows in 2027, supported by a weaker US dollar, lower crude oil prices and a gradual cooling of investments in US artificial intelligence (AI) stocks, according to a report by SBI Funds.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/global-capital-shift-emerging-markets/india-to-gain-from-shift-in-global-investments-away-from-us-ai-stocks-in-2027-sbi-funds",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T05:42:35+00:00"
+    },
+    {
+      "id": "2692b42912aa",
+      "headline": "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh",
+      "summary": "Competition in the global artificial intelligence (AI) industry is expected to increasingly revolve around cybersecurity, intellectual property rights and access to computing power in 2027, moving beyond the traditional focus on developing more advanced AI models, Debjani Ghosh, Distinguished Fellow at NITI Aayog, said.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-competition-2027/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-property-and-computing-access-debjani-ghosh",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T05:22:48+00:00"
+    },
+    {
+      "id": "6f2d3fe410df",
+      "headline": "CGC University, Mohali Announces inr 100 Crore CGCUET Scholarship for Academic Session 2027–28",
+      "summary": "New Delhi [India], December 31: CGC University, Mohali, has launched its ₹100 Crore CGCUET Scholarship for 2027–28, offering eligible students scholarships of up to 100 percent based on merit and exam performance, while advancing AI-integrated and industry-oriented education.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/accessible-education/cgc-university-mohali-announces-inr-100-crore-cgcuet-scholarship-for-academic-session-2027-28",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T05:22:37+00:00"
+    },
+    {
+      "id": "d0c6713ec58e",
+      "headline": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
+      "summary": "The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research laboratories could weaken some of the methods currently used to protect sensitive digital information.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/cisa-advisory/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T02:47:39+00:00"
+    },
+    {
+      "id": "55c592c988a9",
+      "headline": "Nvidia employee ‘paid off’ to ignore evidence of Chip smuggling to China: Report",
+      "summary": "CBS News said that Super Micro Computer, a California server maker and major Nvidia customer, has been accused of misleading investors and violating securities laws.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/advanced-ai/nvidia-employee-paid-off-to-ignore-evidence-of-chip-smuggling-to-china-report",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T02:42:30+00:00"
+    },
+    {
+      "id": "710e9c5a7d5e",
+      "headline": "EU gets five bids for up to three AI gigafactories, with only first-phase public money firm",
+      "summary": "Five consortia from four countries want to host the EU's largest AI computing sites, but public money for the bigger second phase hangs on a budget not yet adopted.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "Silicon Canals",
+      "source_url": "https://siliconcanals.com/eu-ai-gigafactory-five-bids-phase-one-funding/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T01:42:50+00:00"
+    },
     {
       "id": "694720c6ca83",
       "headline": "“Making security top priority”: Anthropic CEO Dario Amodei says AI security a must even if development slows down",
@@ -400,18 +472,6 @@
       "published_at": "2026-12-28T10:00:00+00:00"
     },
     {
-      "id": "759983cb292a",
-      "headline": "Taiwan overtakes China as third-largest US import source for first time in 34 years",
-      "summary": "Taiwan has overtaken China as the third-largest source of goods imported by the United States for the first time in 34 years, as rising demand for artificial intelligence chips and computing hardware drives a sharp increase in Taiwanese exports, according to a news report by Focus Taiwan.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-chips-demand/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T07:57:44+00:00"
-    },
-    {
       "id": "788f99d49942",
       "headline": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
       "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came from Innovation Norway and investors in Norway, Finland, and Sweden. Finnish investors include Random Ventures; Angry Birds’ founder Peter Vesterbacka; Kustaa Valtonen; Parepak Finland Oy, […]",
@@ -429,18 +489,6 @@
         "lead": "",
         "valuation": ""
       }
-    },
-    {
-      "id": "9c39e099b685",
-      "headline": "Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S",
-      "summary": "Wenge AI is pursuing two avenues of international growth — AI for Decision and AI for Science — to reshape business and financial decisions and advance scientific discovery. SHENZHEN, China, Dec. 27, 2026 /PRNewswire/ — Wenge AI (1956.HK) has launched its new English-language website at https://en.wenge.com/, marking a new phase of accelerated global expansion. The […]",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/wenge-ai-launches-new-english-website-accelerating-global-expansion-in-enterprise-ai-and-ai4s",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T06:41:48+00:00"
     },
     {
       "id": "d3cd5d84a6bb",
