@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-31T08:02:48+00:00",
+  "updated_at": "2026-12-31T16:15:38+00:00",
   "edition": "hourly",
-  "total_stories": 48,
+  "total_stories": 49,
   "stories": [
+    {
+      "id": "653aab25cb3c",
+      "headline": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+      "summary": "London-based CleanTech startup Arenko, which develops software to optimise battery energy storage and renewable energy assets, has raised approximately €3.8 million (£3.24 million) through a new share issuance, according to filings reviewed by EU-Startups. Documents submitted to Companies House confirm that the company allotted 308,547 new ordinary shares on 30 December 2026 at £10.50 per […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T14:52:21+00:00",
+      "deal": {
+        "amount": "€3.8M",
+        "amount_note": "",
+        "round": "",
+        "lead": "",
+        "valuation": ""
+      }
+    },
+    {
+      "id": "4b5ea4ed3340",
+      "headline": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+      "summary": "Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Abac Capital, with participation from 4Founders Capital and Athos Capital. “The first big wave of artificial intelligence […]",
+      "why_it_matters": "",
+      "category": "Funding",
+      "source_name": "EU-Startups",
+      "source_url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T12:06:06+00:00",
+      "deal": {
+        "amount": "€1.3M",
+        "amount_note": "",
+        "round": "Pre-seed",
+        "lead": "Abac Nest Ventures and others",
+        "valuation": ""
+      }
+    },
+    {
+      "id": "0d8927cf285c",
+      "headline": "The Rundown's 2026 year in review",
+      "summary": "PLUS: Run a whole project with AI",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Rundown AI",
+      "source_url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2026-12-31T11:00:00+00:00"
+    },
     {
       "id": "adfc0841a68a",
       "headline": "India to gain from shift in global investments away from US AI stocks in 2027: SBI Funds",
@@ -446,30 +496,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-28T20:33:01+00:00"
-    },
-    {
-      "id": "2962f1a0774c",
-      "headline": "6 ways to stick to your 2027 resolutions with Search",
-      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "Google",
-      "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "id": "11de23872692",
-      "headline": "AI’s wildest year, rewound",
-      "summary": "PLUS: Find the reply you owe with Copilot in Outlook",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Rundown AI",
-      "source_url": "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T10:00:00+00:00"
     },
     {
       "id": "788f99d49942",
