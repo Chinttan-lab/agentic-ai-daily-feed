@@ -1,8 +1,32 @@
 {
-  "updated_at": "2027-01-01T06:47:02+00:00",
-  "edition": "midday_flash",
+  "updated_at": "2027-01-01T14:46:21+00:00",
+  "edition": "evening_wrap",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "739a2bee4202",
+      "headline": "New US state laws on AI chatbots, frontier models and deepfakes take effect",
+      "summary": "Many US states began enforcing new rules on AI and social media, most taking effect on January 1st. The laws ban algorithmic social media feeds for kids, require transparency from frontier AI model companies, and restrict how AI chatbots interact with children. New York's algorithmic feed rules start January 25th. They also target undisclosed AI deepfakes, rising energy costs and online mental health harms.",
+      "why_it_matters": "Teams shipping chatbots or serving frontier models in these states now face compliance obligations around transparency, disclosure and child interactions. New York's algorithmic feed rules start on January 25th, so product and legal teams have a short window to prepare.",
+      "category": "Enterprise",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-0377",
+      "edition": "evening_wrap",
+      "published_at": "2027-01-01T14:46:21+00:00"
+    },
+    {
+      "id": "4d7a162c8dec",
+      "headline": "Anthropic does not let users change the email address on Claude accounts",
+      "summary": "Anthropic's support documentation says it is not possible to change the email address associated with a Claude account at this time. Users on a Hacker News thread called the policy hostile, noting that most providers allow multiple addresses. Commenters debated whether privacy laws in the EU, UK and Australia require providers to correct personal data such as email on request.",
+      "why_it_matters": "Teams that register Claude accounts under employee or company emails risk losing access or control when people leave. Administrators should consider which addresses they tie to accounts, and watch for possible regulatory pressure on this limitation.",
+      "category": "Enterprise",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51145835",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-0377",
+      "edition": "evening_wrap",
+      "published_at": "2027-01-01T14:46:21+00:00"
+    },
     {
       "id": "ee58eba2192a",
       "headline": "Hack Hacker News app adds iPhone Duo Split View and AI post blocker",
@@ -578,30 +602,6 @@
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-2330",
       "edition": "evening_wrap",
       "published_at": "2026-12-28T14:46:25+00:00"
-    },
-    {
-      "id": "20ffc8394e14",
-      "headline": "Google adds guardrails to stop Gemini from weakening widely used cryptography",
-      "summary": "Google is updating its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography. It is also updating its latest Gemini models, starting with Carbon and Neon, to block attempts to break cryptographic schemes, weaken hardness assumptions, or reduce gaps between computational complexity classes in ways that affect cryptography.",
-      "why_it_matters": "Teams building security or cryptography-related workflows on Gemini may hit new refusals and policy limits. The move also signals that major labs are restricting model capabilities in response to government engagement and market jitters.",
-      "category": "Security",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-28T01:47:38+00:00"
-    },
-    {
-      "id": "460595537776",
-      "headline": "Nvidia AI chips used an estimated 6 to 9% of world EUV capacity",
-      "summary": "Epoch estimates Nvidia's AI chips used 6 to 9% of world EUV lithography capacity in 2026, up from about 1% in 2023. Exposures rose from about 0.7 million to 13 million, with about 60% of the increase from high-bandwidth memory. Nvidia's EUV use grew an estimated 1.7 times in 2026, versus 1.25 times for world capacity.",
-      "why_it_matters": "AI chip production increasingly depends on how fast global EUV capacity can grow, which is a supply constraint for anyone planning large compute purchases. Capacity limits could affect hardware availability and pricing.",
-      "category": "Enterprise",
-      "source_name": "epoch.ai",
-      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-28T01:47:38+00:00"
     }
   ]
 }
