@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T21:58:40+00:00",
+  "updated_at": "2027-01-01T02:35:55+00:00",
   "edition": "hourly",
-  "total_stories": 51,
+  "total_stories": 50,
   "stories": [
     {
       "id": "0a9da094656c",
@@ -508,18 +508,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-29T07:42:48+00:00"
-    },
-    {
-      "id": "758f553da310",
-      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-28T22:30:28+00:00"
     },
     {
       "id": "788f99d49942",
