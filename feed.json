@@ -1,8 +1,20 @@
 {
-  "updated_at": "2027-01-01T01:47:32+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2027-01-01T06:47:02+00:00",
+  "edition": "midday_flash",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "ee58eba2192a",
+      "headline": "Hack Hacker News app adds iPhone Duo Split View and AI post blocker",
+      "summary": "The developer of Hack, a Hacker News app for iOS, macOS and Android, released an update after more than 9 years of maintenance. It is optimized for iPhone Duo with a Split View showing posts in one column and comments in the other. A new Block AI Posts toggle hides AI-related titles, which some days make up almost 35% of blocked titles. A toggle also disables infinite scrolling.",
+      "why_it_matters": "The developer says that on some days almost 35% of the post titles the filter blocks are about AI, which shows how much of the feed AI now takes up. Teams that want less AI noise in their reading can filter it out, though the story is of limited business significance.",
+      "category": "Open Source",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51121498",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-dc06",
+      "edition": "midday_flash",
+      "published_at": "2027-01-01T06:47:02+00:00"
+    },
     {
       "id": "0a9da094656c",
       "headline": "OpenAI agents reportedly crack Riemann hypothesis with new tensor geometry method",
@@ -587,18 +599,6 @@
       "category": "Enterprise",
       "source_name": "epoch.ai",
       "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-28T01:47:38+00:00"
-    },
-    {
-      "id": "7f5263816587",
-      "headline": "Message on behalf of Trump reportedly warns Republicans over chip export bill",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls could end up, literally, in World War III. The warning was aimed at a chip export bill under consideration in Congress, and the report frames it as tied to the risk of an attack on Taiwan.",
-      "why_it_matters": "Export control policy directly affects access to AI hardware and the planning of companies that depend on global chip supply chains. Readers with exposure to chips or international compute should watch how the bill develops.",
-      "category": "Enterprise",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-9bb1",
       "edition": "morning_brief",
       "published_at": "2026-12-28T01:47:38+00:00"
