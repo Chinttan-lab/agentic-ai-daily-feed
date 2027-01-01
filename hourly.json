@@ -1,8 +1,32 @@
 {
-  "updated_at": "2027-01-01T02:35:55+00:00",
+  "updated_at": "2027-01-01T10:13:59+00:00",
   "edition": "hourly",
-  "total_stories": 50,
+  "total_stories": 49,
   "stories": [
+    {
+      "id": "0553bdef40d0",
+      "headline": "10 Transformative Leaders Who Made an Impact in 2026 and Are Worth Watching in 2027",
+      "summary": "New Delhi [India], January 1: The year 2026 highlighted the power of innovation and purposeful leadership in addressing real-world challenges. From healthcare and medical technology to artificial intelligence, retail and distribution, this feature brings together transformative leaders whose achievements and forward-looking ambitions reflect the changing face of Indian enterprise and inspire continued progress into 2027.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/nutraceuticals/10-transformative-leaders-who-made-an-impact-in-2026-and-are-worth-watching-in-2027",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T04:32:30+00:00"
+    },
+    {
+      "id": "f98d9ed3908c",
+      "headline": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users",
+      "summary": "Artificial intelligence company Anthropic will introduce new user privacy principles, review its vendor relationships and reduce unnecessary data collection after disclosing two privacy incidents in the past week, as it seeks to rebuild user trust in its Claude AI products.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-privacy-practices/anthropic-to-overhaul-privacy-practices-audit-vendors-after-two-incidents-involving-claude-users",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T03:32:38+00:00"
+    },
     {
       "id": "0a9da094656c",
       "headline": "AI is coming up with math that even experts find strange",
@@ -472,42 +496,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-29T10:17:50+00:00"
-    },
-    {
-      "id": "ec625fee365a",
-      "headline": "AI’s year of math breakthroughs",
-      "summary": "PLUS: Explain a confusing business metric with AI",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Rundown AI",
-      "source_url": "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T10:00:00+00:00"
-    },
-    {
-      "id": "592b9065d16d",
-      "headline": "Nearly 40% of India’s data centre capacity is concentrated in water-stressed states: Report",
-      "summary": "The report, titled 'Data Centres & Communities: Enabling India's Digital Growth Through Responsible Coexistence', found that 39.2 per cent of the country's tracked data centre capacity and 41.8 per cent of its estimated water requirement are concentrated in highly water-stressed regions, including Tamil Nadu, Telangana, Uttar Pradesh, Karnataka and Delhi.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-cloud-computing/nearly-40-of-indias-data-centre-capacity-is-concentrated-in-water-stressed-states-report",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T09:52:48+00:00"
-    },
-    {
-      "id": "98c3e913423c",
-      "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-      "summary": "The growing use of artificial intelligence agents that can make decisions and execute actions with limited human intervention is raising fresh concerns over accountability, customer protection and the ability of banks to supervise automated systems, the Reserve Bank of India (RBI) has said.",
-      "why_it_matters": "",
-      "category": "Agents",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T07:42:48+00:00"
     },
     {
       "id": "788f99d49942",
