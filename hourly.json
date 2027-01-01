@@ -1,8 +1,44 @@
 {
-  "updated_at": "2027-01-01T10:13:59+00:00",
+  "updated_at": "2027-01-01T18:20:47+00:00",
   "edition": "hourly",
-  "total_stories": 49,
+  "total_stories": 44,
   "stories": [
+    {
+      "id": "7faab1fdfca2",
+      "headline": "AI-driven cyber threats, DPDP compliance deadline to accelerate India’s cybersecurity spending in 2027",
+      "summary": "Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending, creating fresh opportunities for domestic security service providers, according to a research report by SOIC.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-driven-cyber-threats/ai-driven-cyber-threats-dpdp-compliance-deadline-to-accelerate-indias-cybersecurity-spending-in-2027",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T15:37:35+00:00"
+    },
+    {
+      "id": "a21f6f6c98cc",
+      "headline": "Microsoft introduces MAI Cyber 2 Flash to cut AI-powered cybersecurity costs, expand vulnerability detection",
+      "summary": "Microsoft has introduced MAI Cyber 2 Flash, a specialised artificial intelligence model designed to help organisations identify software vulnerabilities and strengthen cybersecurity defences at significantly lower costs, as AI-powered cyberattacks increase pressure on businesses to expand security coverage.",
+      "why_it_matters": "",
+      "category": "Security",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-cybersecurity/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T15:27:40+00:00"
+    },
+    {
+      "id": "94acecf4cbc6",
+      "headline": "The Rundown’s 2027 AI predictions",
+      "summary": "PLUS: Anthropic’s hidden Claude checks cause backlash",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Rundown AI",
+      "source_url": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T11:00:00+00:00"
+    },
     {
       "id": "0553bdef40d0",
       "headline": "10 Transformative Leaders Who Made an Impact in 2026 and Are Worth Watching in 2027",
@@ -390,90 +426,6 @@
       "published_at": "2026-12-29T16:05:00+00:00"
     },
     {
-      "id": "74533c66aa4e",
-      "headline": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "why_it_matters": "",
-      "category": "Open Source",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T15:45:00+00:00"
-    },
-    {
-      "id": "ecc8e82112ee",
-      "headline": "US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions",
-      "summary": "US equity markets traded lower on Tuesday amid impending restrictions on advanced artificial intelligence (AI) chip exports to China, rising Treasury yields and geopolitical tensions between the United States and Cuba.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/dow-jones-industrial-average/us-markets-trade-lower-amid-ai-chip-export-concerns-rising-treasury-yields-and-geopolitical-tensions",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T15:27:46+00:00"
-    },
-    {
-      "id": "01753b2757b3",
-      "headline": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed",
-      "summary": "Google suffered a cyberattack on December 24 and 25, 2026, in which an attacker obtained copies of code from two of its widely available Gemini artificial intelligence (AI) models by exploiting a vulnerability involving an employee credential, parent company Alphabet Inc. disclosed in a regulatory filing on Tuesday.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-model-theft/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T15:13:01+00:00"
-    },
-    {
-      "id": "cfa353ab78cf",
-      "headline": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "id": "e69ef195ac7c",
-      "headline": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "id": "d8c3b5ec7b01",
-      "headline": "Parliamentary panel calls for AI-based surveillance, time-bound action to curb illegal mining",
-      "summary": "A Parliamentary Standing Committee has recommended strengthening India's mining surveillance mechanism through artificial intelligence (AI)-based change detection, satellite imagery and automated monitoring to ensure faster identification and enforcement action against illegal mining across the country.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-based-surveillance/parliamentary-panel-calls-for-ai-based-surveillance-time-bound-action-to-curb-illegal-mining",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T14:57:40+00:00"
-    },
-    {
-      "id": "2bd5854aae65",
-      "headline": "India’s limited exposure to AI stocks could become an advantage in 2027, but a global AI crash remains a risk: SBI MF",
-      "summary": "India's limited exposure to artificial intelligence (AI)-linked stocks, which contributed to the underperformance of its equity markets in 2026, could turn into an advantage in 2027 as global investors diversify away from technology stocks, according to a report by SBI Mutual Fund.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-investment-boom-risks/indias-limited-exposure-to-ai-stocks-could-become-an-advantage-in-2027-but-a-global-ai-crash-remains-a-risk-sbi-mf",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T13:27:49+00:00"
-    },
-    {
       "id": "900408b2c0b8",
       "headline": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
       "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just […]",
@@ -484,18 +436,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-29T11:43:05+00:00"
-    },
-    {
-      "id": "8e994a8a2e4d",
-      "headline": "AI, digital lending and 5G to shape India’s technology sector in 2027 as focus shifts to business value",
-      "summary": "India's technology sector is set to enter 2027 with a sharper focus on translating technological advancements into measurable business outcomes, as artificial intelligence (AI), digital lending, telecom infrastructure and data-driven services reshape industries and business operations.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/5g-technology-india/ai-digital-lending-and-5g-to-shape-indias-technology-sector-in-2027-as-focus-shifts-to-business-value",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T10:17:50+00:00"
     },
     {
       "id": "788f99d49942",
