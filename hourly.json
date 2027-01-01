@@ -1,8 +1,20 @@
 {
-  "updated_at": "2027-01-01T18:20:47+00:00",
+  "updated_at": "2027-01-01T23:52:56+00:00",
   "edition": "hourly",
-  "total_stories": 44,
+  "total_stories": 43,
   "stories": [
+    {
+      "id": "ab2c18cb3db2",
+      "headline": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-01T18:00:00+00:00"
+    },
     {
       "id": "7faab1fdfca2",
       "headline": "AI-driven cyber threats, DPDP compliance deadline to accelerate India’s cybersecurity spending in 2027",
@@ -388,30 +400,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-30T00:02:26+00:00"
-    },
-    {
-      "id": "38c697830291",
-      "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T23:23:56+00:00"
-    },
-    {
-      "id": "05ae997afa85",
-      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-29T20:15:00+00:00"
     },
     {
       "id": "1b541ee49c95",
