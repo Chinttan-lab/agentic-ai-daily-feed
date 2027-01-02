@@ -1,8 +1,44 @@
 {
-  "updated_at": "2027-01-02T01:47:46+00:00",
-  "edition": "morning_brief",
+  "updated_at": "2027-01-02T06:47:07+00:00",
+  "edition": "midday_flash",
   "total_stories": 50,
   "stories": [
+    {
+      "id": "aafb8bd68d2a",
+      "headline": "Year-end review names tool-driving loops the defining LLM capability of 2026",
+      "summary": "A year-end review argues that driving tools in a loop toward a goal over many rounds of conversation became the most important LLM capability. It calls GPT-5.1 and Claude Opus 4.5, released in November 2025, the first agent-class models, and says later goal-class models such as Claude Opus 5.5 and GPT-6 Astra can reach goals through brute force.",
+      "why_it_matters": "Teams choosing models for agent products should weigh goal persistence across long tool-driven sessions, since an agent that loses track of its goal halfway is far less likely to deliver useful results. The review also says it is no longer surprising for most of a codebase to be written by AI, which affects how engineering work is planned.",
+      "category": "Models",
+      "source_name": "simonwillison.net",
+      "source_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-97e5",
+      "edition": "midday_flash",
+      "published_at": "2027-01-02T06:47:07+00:00"
+    },
+    {
+      "id": "6eb3248358fc",
+      "headline": "Developers debate limits of AI replacing programmers, citing weak writing, creativity and UX",
+      "summary": "In a developer discussion, commenters argue that the reinforcement learning approach behind superhuman results applies to a narrow set of problems. They say AI works best on enterprise CRUD code, small vertical slices of functionality, and brute-forcing problems with testable outcomes, while it struggles with making games fun, producing good user interfaces, and writing well.",
+      "why_it_matters": "Engineering leaders can expect AI gains to be strongest in testable, well-specified work, with human judgment and domain knowledge still needed for product decisions. This supports investing in domain expertise and reasoning skills alongside AI tooling.",
+      "category": "Enterprise",
+      "source_name": "news.ycombinator.com",
+      "source_url": "https://news.ycombinator.com/item?id=51146328",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-97e5",
+      "edition": "midday_flash",
+      "published_at": "2027-01-02T06:47:07+00:00"
+    },
+    {
+      "id": "ab2c18cb3db2",
+      "headline": "Guide offers steps to reclaim social media feeds without quitting platforms",
+      "summary": "A guide acknowledges that quitting social media is easier said than done for many people. It says users who are tired of their feeds but not ready to give up social media altogether can take steps to reclaim their feed and make it work for them again.",
+      "why_it_matters": "Product teams building feed-driven or AI-curated experiences should expect users to want more control over what they see.",
+      "category": "Enterprise",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-97e5",
+      "edition": "midday_flash",
+      "published_at": "2027-01-02T06:47:07+00:00"
+    },
     {
       "id": "866a936d2cbc",
       "headline": "Plaud confirms hacker accessed user recordings and summaries after December 15 cybersecurity incident",
@@ -563,42 +599,6 @@
       "category": "Enterprise",
       "source_name": "The Verge AI",
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-b3a1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-29T01:47:35+00:00"
-    },
-    {
-      "id": "f1ea883f1206",
-      "headline": "Perplexity proposed to pace frontier AI, but researchers find blind spots",
-      "summary": "OpenAI chief scientist Jakub Pachocki proposed in November that AI companies agree on shared limits based on perplexity, a measure of how well a model predicts the next text. METR's preliminary analysis found the base models behind GPT-4o and o1 had identical perplexity despite clear differences in reasoning ability. Anthropic published its own figures less than two weeks later.",
-      "why_it_matters": "If labs adopt shared capability limits, the metric chosen will shape how fast frontier models can advance. Flaws in the measure make it a weak basis for such limits today.",
-      "category": "Models",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-b3a1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-29T01:47:35+00:00"
-    },
-    {
-      "id": "098daeb30475",
-      "headline": "DeepSeek kernel engineer's essay weighs open versus closed models and the China-US race",
-      "summary": "DeepSeek researcher Liu Shengyu published a year-end essay reflecting on the China-US AI race, open versus closed models, and his own place in it. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1. He explains why he chose to stay at DeepSeek.",
-      "why_it_matters": "The essay offers a view into how engineers at a leading open model developer see competition with closed labs such as Anthropic. It is useful context for teams weighing open and closed model strategies.",
-      "category": "Open Source",
-      "source_name": "fredgao.com",
-      "source_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-b3a1",
-      "edition": "morning_brief",
-      "published_at": "2026-12-29T01:47:35+00:00"
-    },
-    {
-      "id": "20ef8f16fc8b",
-      "headline": "Investors and executives share five lessons for AI founders as OpenAI and Anthropic expand",
-      "summary": "A venture capitalist and two tech executives shared five lessons for AI startup founders as OpenAI and Anthropic expand into new markets. The advice focuses on how founders can stay competitive and succeed in 2027.",
-      "why_it_matters": "Startups building on top of model providers face the risk that those providers ship competing products. Founders should plan their positioning with that in mind.",
-      "category": "Funding",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "beehiiv_url": "https://agentic-ais-newsletter.beehiiv.com/p/new-post-b3a1",
       "edition": "morning_brief",
       "published_at": "2026-12-29T01:47:35+00:00"
