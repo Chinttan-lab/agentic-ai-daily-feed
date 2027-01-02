@@ -1,8 +1,20 @@
 {
-  "updated_at": "2027-01-01T23:52:56+00:00",
+  "updated_at": "2027-01-02T05:48:25+00:00",
   "edition": "hourly",
-  "total_stories": 43,
+  "total_stories": 42,
   "stories": [
+    {
+      "id": "6ba9ab4a4847",
+      "headline": "Alice & Bob cuts estimate for breaking RSA-2048 to 1,388 logical qubits from 1,432",
+      "summary": "A preprint from the Paris company trims the theoretical cost of breaking RSA-2048, with 16 per cent fewer operations, but assumes an error-free quantum computer that does not exist.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "Silicon Canals",
+      "source_url": "https://siliconcanals.com/alice-bob-rsa-2048-logical-qubits/",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-02T02:04:40+00:00"
+    },
     {
       "id": "ab2c18cb3db2",
       "headline": "How to regain control of your feed if you’re sticking with social media",
@@ -376,30 +388,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-30T07:28:52+00:00"
-    },
-    {
-      "id": "87c08f838af2",
-      "headline": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
-      "summary": "Artificial intelligence could become more capable than humans by the end of 2027, with advanced systems also expected to take over most tasks performed by digital knowledge workers within months, Microsoft AI CEO Mustafa Suleyman has predicted, while calling for greater global cooperation to ensure the technology remains safe.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-capabilities-2027/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T02:27:33+00:00"
-    },
-    {
-      "id": "307960b2b700",
-      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T00:02:26+00:00"
     },
     {
       "id": "1b541ee49c95",
