@@ -1,8 +1,44 @@
 {
-  "updated_at": "2027-01-02T05:48:25+00:00",
+  "updated_at": "2027-01-02T13:26:37+00:00",
   "edition": "hourly",
-  "total_stories": 42,
+  "total_stories": 40,
   "stories": [
+    {
+      "id": "47492c28175b",
+      "headline": "Go Anytime to develop captive data-centre-run world models for remote-driven and semi-autonomous systems",
+      "summary": "",
+      "why_it_matters": "",
+      "category": "Models",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/3d-geometry-recovery/go-anytime-to-develop-captive-data-centre-run-world-models-for-remote-driven-and-semi-autonomous-systems",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-02T11:42:54+00:00"
+    },
+    {
+      "id": "29c8a3da631f",
+      "headline": "After 900,000+ AI Interviews, Hyring Expands into Transparent Time Tracking with Hyring Insight",
+      "summary": "The Chennai-based AI hiring company with an office in San Francisco, founded in 2022, reports tenfold growth for its newest product within 90 days of launch Chennai, Tamil Nadu, India (NewsVoir) Hyring, an AI hiring company, known for its AI video interviewer, today announced that its newest product, Hyring Insight, has grown 10x in a […]",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/business/after-900000-ai-interviews-hyring-expands-into-transparent-time-tracking-with-hyring-insight-2-2",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-02T08:30:39+00:00"
+    },
+    {
+      "id": "4eefd1bdd2e4",
+      "headline": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
+      "summary": "Availability of electricity and limitations in grid infrastructure are emerging as major constraints on the expansion of artificial intelligence, as rising demand from data centres, computing systems and industrial automation puts pressure on existing power networks, according to a Goldman Sachs report.",
+      "why_it_matters": "",
+      "category": "Enterprise",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/ai-expansion-power-shortage/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs",
+      "beehiiv_url": null,
+      "edition": "hourly",
+      "published_at": "2027-01-02T08:17:34+00:00"
+    },
     {
       "id": "6ba9ab4a4847",
       "headline": "Alice & Bob cuts estimate for breaking RSA-2048 to 1,388 logical qubits from 1,432",
@@ -316,66 +352,6 @@
       "beehiiv_url": null,
       "edition": "hourly",
       "published_at": "2026-12-30T13:47:30+00:00"
-    },
-    {
-      "id": "f72059ff98bd",
-      "headline": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
-      "summary": "The Reserve Bank of India (RBI) has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced Artificial Intelligence (AI) tools, according to a Reuters report.",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/ai-led-threats/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T12:58:40+00:00"
-    },
-    {
-      "id": "048e988d0071",
-      "headline": "Existing Data Centre Policy Well-Crafted to Spur Investment and Protect Residential Communities: Empower India Report Calls for Evidence-Led Framework for Sustainable Growth",
-      "summary": "The study maps 290 data-centre facilities across 13 states, highlights the need for an evidence-led framework and recommends a phased approach to balancing infrastructure growth with community interests National, 30 December 2026: Artificial intelligence, cloud computing, digital public infrastructure and growing digital consumption are rapidly increasing India’s need for computing infrastructure. Against this backdrop, Empower […]",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/existing-data-centre-policy-well-crafted-to-spur-investment-and-protect-residential-communities-empower-india-report-calls-for-evidence-led-framework-for-sustainable-growth",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T12:30:50+00:00"
-    },
-    {
-      "id": "e3b485a43191",
-      "headline": "RoboSense Launches Space Camera, a Unified Perception Gateway for Physical AI",
-      "summary": "SHENZHEN, China, Dec. 30, 2026 /PRNewswire/ — RoboSense (HKEX: 2498), a robotics technology platform company for Physical AI, today launched its first-generation Space Camera (SC1), a palm-sized, fully solid-state camera designed to provide a unified perception gateway for robot learning, simulation and real-world deployment. As AI models become increasingly capable, two critical challenges remain in […]",
-      "why_it_matters": "",
-      "category": "Models",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T12:11:43+00:00"
-    },
-    {
-      "id": "fff6ab3f0f9c",
-      "headline": "Indian economy shows resilience but remains exposed to AI-related risks: RBI",
-      "summary": "The Indian economy and its financial system remain exposed to geopolitical shocks as well as emerging cyber and AI-related risks that warrant continued vigilance, the Reserve Bank said on Wednesday. In its Financial Stability Report (FSR), the central bank said the economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds. […]",
-      "why_it_matters": "",
-      "category": "Security",
-      "source_name": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/business/indian-economy-shows-resilience-but-remains-exposed-to-ai-related-risks-rbi",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T11:53:11+00:00"
-    },
-    {
-      "id": "a25040d175cc",
-      "headline": "Grading our 2026 AI predictions",
-      "summary": "PLUS: Turn work notes into a year-end self-review with AI",
-      "why_it_matters": "",
-      "category": "Enterprise",
-      "source_name": "The Rundown AI",
-      "source_url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
-      "beehiiv_url": null,
-      "edition": "hourly",
-      "published_at": "2026-12-30T11:00:00+00:00"
     },
     {
       "id": "ecd9eea77177",
